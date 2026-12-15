@@ -260,5 +260,6 @@ select, input[type="search"], textarea { border: 1px solid var(--line); backgrou
 .grid .wrong { background: var(--bad); border-color: var(--bad); color: #fff; }
 .grid .blank { border-style: dashed; color: var(--muted); }
 .grid .none { opacity: .5; }
+.paper { margin: .8rem 0 -.4rem; }
 .about ol, .about ul { padding-left: 1.3rem; }
 .about li { margin: .3rem 0; }

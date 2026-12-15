@@ -150,13 +150,18 @@ function Result({ r }: { r: MockResult }) {
       </table>
       <p className="muted small">Taken {new Date(r.at).toLocaleString()} in {span(r.took)}. {marks.filter(x => x === undefined).length > 0 && 'A question the ministry left out of the marking counts for nothing.'}</p>
       <h2>Question by question</h2>
-      {qs instanceof Error ? <p className="verdict bad">{qs.message}</p> : !qs ? <p className="muted">Reading…</p> : (
-        <ol className="grid review">
-          {qs.map((q, i) => (
-            <li key={q.id}><a className={marks[i] === undefined ? 'none' : marks[i] ? 'right' : r.given[q.id]?.length ? 'wrong' : 'blank'} href={`#q/${q.id}`} title={`${shortName(q.id)}: ${marks[i] === undefined ? 'not marked' : marks[i] ? 'right' : r.given[q.id]?.length ? 'wrong' : 'not answered'}`}>{q.id[3] === 'B' && r.kind !== 'B' ? 'P' : ''}{q.no}</a></li>
-          ))}
-        </ol>
-      )}
+      {qs instanceof Error ? <p className="verdict bad">{qs.message}</p> : !qs ? <p className="muted">Reading…</p> : (['A', 'B'] as const).map(paper => {
+        const mine = qs.map((q, i) => [q, i] as const).filter(([q]) => q.paper === paper)
+        if (!mine.length) return null
+        return <div key={paper}>
+          {new Set(qs.map(q => q.paper)).size > 1 && <p className="small muted paper" lang="ja">{paper === 'A' ? '午前' : '午後'}</p>}
+          <ol className="grid review">
+            {mine.map(([q, i]) => (
+              <li key={q.id}><a className={marks[i] === undefined ? 'none' : marks[i] ? 'right' : r.given[q.id]?.length ? 'wrong' : 'blank'} href={`#q/${q.id}`} title={`${shortName(q.id)}: ${marks[i] === undefined ? 'not marked' : marks[i] ? 'right' : r.given[q.id]?.length ? 'wrong' : 'not answered'}`}>{q.no}</a></li>
+            ))}
+          </ol>
+        </div>
+      })}
       <p className="small muted">Green: right. Red: wrong. Outlined: not answered. Tap a number for the question and its explanation.</p>
       <div className="buttons"><a className="button" href="#mock">Mock exams</a></div>
     </section>
