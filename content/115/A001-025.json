@@ -19,7 +19,7 @@
         { "label": "国立社会保障・人口問題研究所「日本の将来推計人口（令和5年推計）推計結果の概要」（厚生労働省 社会保障審議会人口部会 資料）", "url": "https://www.mhlw.go.jp/content/12601000/001091141.pdf" },
         { "label": "内閣府「令和6年版高齢社会白書」第1章第1節 図1-1-2 高齢化の推移と将来推計（2060年 9,615万人）", "url": "https://www8.cao.go.jp/kourei/whitepaper/w-2024/zenbun/pdf/1s1s_01.pdf" }
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115A002",
@@ -39,7 +39,7 @@
       "refs": [
         { "label": "厚生労働省自殺対策推進室・警察庁生活安全局生活安全企画課「令和4年中における自殺の状況」（令和5年3月14日）", "url": "https://www.mhlw.go.jp/content/R4kakutei01.pdf" }
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115A003",
@@ -55,7 +55,7 @@
         "Incorrect: Heat loss through skin vessels and sweating rises as non-REM sleep begins, lowering core temperature; in REM sleep temperature regulation is weak.",
         "Incorrect: The cortex is active in REM sleep and dreams occur; reduced cortical activity with slow waves is typical of deep non-REM sleep."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115A004",
@@ -71,8 +71,8 @@
         "Correct: Spores of 破傷風菌 live in soil and infect through wounds.",
         "Incorrect: カンピロバクター lives in the intestines of poultry and livestock and causes food poisoning, typically from undercooked chicken."
       ],
-      "japan": "Under the 感染症法 (Infectious Diseases Control Act), tuberculosis is a category 2 infection (二類感染症), cholera category 3 (三類感染症) and tetanus category 5 (五類感染症); doctors must report all three. Tetanus toxoid is part of the routine childhood combination vaccine (定期接種) under the 予防接種法 (Immunization Act).",
-      "check": { "reviewed": false }
+      "japan": "Under the 感染症法 (Infectious Diseases Control Act), tuberculosis is a category 2 infection (二類感染症), cholera category 3 (三類感染症) and tetanus category 5 (五類感染症); doctors must report all three. Tetanus toxoid is given to children as part of 定期接種 (routine immunization) under the 予防接種法 (Immunization Act), in combination vaccines.",
+      "check": { "reviewed": true, "note": "Reviewer: corrected the gloss in japan; 定期接種 means routine immunization, not combination vaccine." }
     },
     {
       "id": "115A005",
@@ -88,8 +88,8 @@
         "Correct: The 介護支援専門員 (care manager) assesses needs, writes the care plan and coordinates services.",
         "Incorrect: A 精神保健福祉士 (mental health social worker) supports people with mental disorders in daily life and return to society."
       ],
-      "japan": "介護保険法 (Long-Term Care Insurance Act): a person certified as 要介護 (needing long-term care) uses home services according to a care plan, normally written by a care manager at a 居宅介護支援事業所 (home care support office). 介護支援専門員 is a qualification registered with the prefecture: nurses, care workers, social workers and others with at least five years of practice pass an examination and complete training. In daily speech they are called ケアマネジャー or ケアマネ.",
-      "check": { "reviewed": false }
+      "japan": "介護保険法 (Long-Term Care Insurance Act): a person certified as 要介護 (needing long-term care) uses home services according to a care plan, normally written by a care manager at a 居宅介護支援事業所 (home care support office). 介護支援専門員 is a qualification registered with the prefecture: nurses, certified care workers, social workers and others with at least five years of practice pass an examination and complete training. In daily speech they are called ケアマネジャー or ケアマネ.",
+      "check": { "reviewed": true, "note": "Reviewer: japan now says certified care workers (介護福祉士), the national qualification that counts towards care manager eligibility, rather than care workers in general." }
     },
     {
       "id": "115A006",
@@ -105,7 +105,7 @@
         "Incorrect: 自己実現の欲求 (self-actualization needs), the top level, is the wish to realize one's own potential.",
         "Correct: 所属と愛の欲求 (belongingness and love needs) is the wish to belong to a group and be accepted in it."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115A007",
@@ -121,7 +121,7 @@
         "Incorrect: An extra chromosome 18 causes 18トリソミー (trisomy 18, Edwards syndrome).",
         "Correct: An extra chromosome 21 (21トリソミー, trisomy 21) causes Down syndrome."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115A008",
@@ -137,7 +137,7 @@
         "Correct: Holding a rattle placed in the hand is possible at about 3 to 4 months, the earliest of the four.",
         "Incorrect: Building a tower of two blocks comes at about 1 year to 1 year 6 months."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115A009",
@@ -153,7 +153,7 @@
         "Incorrect: 膀胱容量 (bladder capacity) increases with growth, and the child passes urine less often.",
         "Incorrect: Infants already breathe abdominally; the change is away from it, towards thoracic breathing by school age."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115A010",
@@ -174,7 +174,7 @@
         { "label": "厚生労働省「2022（令和4）年 国民生活基礎調査の概況」結果の概要 I 世帯数と世帯人員の状況", "url": "https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa22/dl/02.pdf" },
         { "label": "厚生労働省「2022（令和4）年 国民生活基礎調査の概況」用語の説明（世帯構造、核家族世帯の定義）", "url": "https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa22/dl/07.pdf" }
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115A011",
@@ -183,14 +183,14 @@
         "stem": "Which has a hemostatic mechanism?",
         "options": ["Plasma", "Intracellular fluid", "Cerebrospinal fluid", "Lymph"]
       },
-      "why": "止血 (hemostasis, the stopping of bleeding) is a function of blood: platelets plug the injured vessel, and the coagulation factors dissolved in 血漿 (plasma) act in sequence until fibrinogen becomes fibrin and makes the clot firm. Plasma is the liquid part of blood; plasma that has lost its fibrinogen through clotting is 血清 (serum). Of the four body fluids listed, only plasma carries this clotting system. 止血機構 means 'mechanism of hemostasis'; 有する means 'has'.",
+      "why": "止血 (hemostasis, the stopping of bleeding) is a function of blood: platelets plug the injured vessel, and the coagulation factors dissolved in 血漿 (plasma) act in sequence until fibrinogen becomes fibrin and makes the clot firm. Plasma is the liquid part of blood; plasma that has lost its fibrinogen through clotting is 血清 (serum). Of the four body fluids listed, only plasma takes part in stopping bleeding. 止血機構 means 'mechanism of hemostasis'; 有する means 'has'.",
       "each": [
         "Correct: Plasma contains fibrinogen and the other coagulation factors that form a fibrin clot.",
         "Incorrect: 細胞内液 (intracellular fluid) is the fluid inside cells, rich in potassium; it plays no part in clotting.",
         "Incorrect: 脳脊髄液 (cerebrospinal fluid) cushions the brain and spinal cord; it is clear, with very little protein and few cells.",
         "Incorrect: リンパ液 (lymph) returns tissue fluid to the veins and carries lymphocytes; stopping bleeding is not its role."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true, "note": "Reviewer: why said only plasma carries the clotting system, but lymph also contains some clotting factors; reworded to say only plasma takes part in stopping bleeding." }
     },
     {
       "id": "115A012",
@@ -206,7 +206,7 @@
         "Incorrect: アンモニア臭 (ammonia odor) is described for the breath in uremia and severe liver failure, not for vomited blood.",
         "Correct: Blood altered by gastric acid turns dark brown and looks like coffee grounds."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115A013",
@@ -217,12 +217,12 @@
       },
       "why": "The 胆囊 (gallbladder) lies under the liver in the right upper abdomen, so 胆囊炎 (cholecystitis) typically causes pain in the 右季肋部 (right hypochondrium), just below the right rib margin, often spreading to the right shoulder or back. The figure is drawn facing the patient, so the patient's right is on the left side of the picture: ① marks the right hypochondrium. 腹痛 means 'abdominal pain'; 典型的な部位 means 'typical site'.",
       "each": [
-        "Correct: ① is the right hypochondrium (右季肋部), over the liver and gallbladder; pressing here during a deep breath causes pain (Murphy sign).",
+        "Correct: ① is the right hypochondrium (右季肋部), over the liver and gallbladder; pain on pressure here cuts short a deep breath (Murphy sign).",
         "Incorrect: ② is the left hypochondrium (左季肋部), over the stomach, spleen and tail of the pancreas.",
         "Incorrect: ③ is the patient's left lower abdomen (左下腹部), over the sigmoid colon; pain here suggests colonic disease such as diverticulitis.",
         "Incorrect: ④ is the patient's right lower abdomen (右下腹部), the typical site of pain in 虫垂炎 (appendicitis)."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true, "note": "Reviewer: made the Murphy sign line accurate (pain on pressure under the right rib margin cuts short a deep breath)." }
     },
     {
       "id": "115A014",
@@ -239,7 +239,7 @@
         "Incorrect: るいそう (emaciation, marked thinness) is not a risk factor; 肥満 (obesity) is."
       ],
       "japan": "In Japan pulmonary embolism from a leg vein thrombus is widely known as エコノミークラス症候群 (economy class syndrome), and it is a recurring concern after large earthquakes, among evacuees who sleep in cars (車中泊). In hospital it is prevented by early ambulation, 弾性ストッキング (elastic stockings) and 間欠的空気圧迫法 (intermittent pneumatic compression).",
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115A015",
@@ -255,7 +255,7 @@
         "Incorrect: グルコース (glucose) is the brain's fuel; very low or very high levels disturb consciousness in other ways, not as hepatic encephalopathy.",
         "Incorrect: トリグリセライド (triglyceride, neutral fat) is linked to dyslipidemia, fatty liver and pancreatitis."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115A016",
@@ -271,7 +271,7 @@
         "Incorrect: Picture 3 is 腹臥位 (prone position); the spine is not flexed, so the spaces between the vertebrae stay narrow.",
         "Incorrect: Picture 4 is a half-prone position (シムス位, Sims position); the trunk is twisted and the back is not rounded."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115A017",
@@ -287,7 +287,7 @@
         "Incorrect: ヒト免疫グロブリン (human immunoglobulin) supplies antibodies, so it supports immunity passively.",
         "Correct: Corticosteroids have strong anti-inflammatory and immunosuppressive actions."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115A018",
@@ -303,8 +303,8 @@
         "Correct: Flexing the neck forward during the meal protects the airway on swallowing.",
         "Incorrect: Lying supine straight after eating invites reflux of stomach contents and aspiration; keep the upper body raised for a while."
       ],
-      "japan": "きざみ食 is a standard texture category in Japanese hospital and care-home kitchens: ordinary dishes cut into small pieces, meant for people who chew poorly. For people who swallow poorly, liquids thickened with とろみ (thickener) and jelly or paste forms, the 嚥下調整食 (dysphagia diet), are used instead.",
-      "check": { "reviewed": false }
+      "japan": "きざみ食 is a standard texture category in Japanese hospital and care-home kitchens: ordinary dishes cut into small pieces, meant for people who chew poorly. For people who swallow poorly, liquids given とろみ (a thickened consistency) with a thickening agent, and jelly or paste forms, the 嚥下調整食 (dysphagia diet), are used instead.",
+      "check": { "reviewed": true, "note": "Reviewer: corrected the gloss in japan; とろみ means a thickened consistency, not the thickener itself." }
     },
     {
       "id": "115A019",
@@ -320,7 +320,7 @@
         "Correct: Repeating back and confirming closes the loop and catches mishearing.",
         "Incorrect: 質問は控える (holding back questions) leaves doubts unresolved; unclear points must be asked about."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115A020",
@@ -336,7 +336,7 @@
         "Incorrect: ゴーグル (goggles) protect the eyes from splashes of blood or body fluid; they are not specific to contact precautions.",
         "Incorrect: An N95 mask is worn by staff for airborne precautions."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115A021",
@@ -352,7 +352,7 @@
         "Incorrect: 皮下血腫 (subcutaneous hematoma) is prevented by firm pressure on the site after the needle is removed, without rubbing.",
         "Incorrect: 血管迷走神経反応 (vasovagal reaction) shows as pallor, cold sweat and nausea; it is prevented by easing anxiety and sampling with the patient lying down."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115A022",
@@ -368,7 +368,7 @@
         "Incorrect: Picture 3, ベンチュリーマスク (Venturi mask): a set concentration of about 24 to 50 %, stable whatever the breathing pattern.",
         "Correct: Picture 4, リザーバー付きマスク (reservoir mask): 60 % or more at 6 L/min or above, with the bag kept inflated."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115A023",
@@ -384,7 +384,7 @@
         "Incorrect: 全身倦怠感 (general malaise) is a whole-body symptom unrelated to local compression.",
         "Incorrect: The 上腕動脈 (brachial artery) is proximal to a forearm bandage; circulation is judged distally, at the radial pulse and fingers."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115A024",
@@ -402,7 +402,7 @@
         "Incorrect: アセトアミノフェン (acetaminophen, paracetamol) is a non-opioid analgesic and antipyretic."
       ],
       "japan": "In Japan strong opioids are 医療用麻薬 (medical narcotics) under the 麻薬及び向精神薬取締法 (Narcotics and Psychotropics Control Act): on the ward they are kept in a locked, fixed safe, every dose is recorded, and leftover drug and empty ampoules are returned to the narcotics manager, not thrown away on the ward. ロキソプロフェン (brand name ロキソニン) is one of the most commonly used NSAIDs in Japan but is unfamiliar in many other countries.",
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115A025",
@@ -419,7 +419,7 @@
         "Incorrect: The 外転神経 (abducens nerve, VI) turns the eye outward through the lateral rectus muscle.",
         "Incorrect: The 顔面神経 (facial nerve, VII) moves the muscles of facial expression and closes the eyelid in the corneal reflex."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     }
   ],
   "scenarios": []

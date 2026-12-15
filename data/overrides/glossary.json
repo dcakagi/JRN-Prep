@@ -1,1 +1,219 @@
-[]
+[
+ {
+  "term": "与薬",
+  "read": "よやく",
+  "en": "administration",
+  "source": "Life Science Dictionary (DBCLS)",
+  "url": "https://lsd-project.jp/bin/ejdic.pl?query=%E4%B8%8E%E8%96%AC"
+ },
+ {
+  "term": "係蹄",
+  "read": "けいてい",
+  "en": "loop; ansa",
+  "source": "Life Science Dictionary (DBCLS)",
+  "url": "https://lsd-project.jp/bin/ejdic.pl?query=%E4%BF%82%E8%B9%84"
+ },
+ {
+  "term": "膝胸位",
+  "read": "しつきょうい",
+  "en": "knee-chest position",
+  "source": "Life Science Dictionary (DBCLS)",
+  "url": "https://lsd-project.jp/bin/ejdic.pl?query=%E8%86%9D%E8%83%B8%E4%BD%8D"
+ },
+ {
+  "term": "腹臥位",
+  "read": "ふくがい",
+  "en": "prone position",
+  "source": "Life Science Dictionary (DBCLS)",
+  "url": "https://lsd-project.jp/bin/ejdic.pl?query=%E8%85%B9%E8%87%A5%E4%BD%8D"
+ },
+ {
+  "term": "労作時",
+  "read": "ろうさじ",
+  "en": "exercise-induced; on exercise",
+  "source": "Life Science Dictionary (DBCLS)",
+  "url": "https://lsd-project.jp/bin/ejdic.pl?query=%E5%8A%B4%E4%BD%9C%E6%99%82"
+ },
+ {
+  "term": "肺野",
+  "read": "はいや",
+  "en": "lung field",
+  "source": "Life Science Dictionary (DBCLS)",
+  "url": "https://lsd-project.jp/bin/ejdic.pl?query=%E8%82%BA%E9%87%8E"
+ },
+ {
+  "term": "手関節",
+  "read": "しゅかんせつ",
+  "en": "wrist; wrist joint",
+  "source": "Life Science Dictionary (DBCLS)",
+  "url": "https://lsd-project.jp/bin/ejdic.pl?query=%E6%89%8B%E9%96%A2%E7%AF%80"
+ },
+ {
+  "term": "トリグリセライド",
+  "read": "とりぐりせらいど",
+  "en": "triglyceride",
+  "source": "Life Science Dictionary (DBCLS)",
+  "url": "https://lsd-project.jp/bin/ejdic.pl?query=%E3%83%88%E3%83%AA%E3%82%B0%E3%83%AA%E3%82%BB%E3%83%A9%E3%82%A4%E3%83%89"
+ },
+ {
+  "term": "対光反射",
+  "read": "たいこうはんしゃ",
+  "en": "light reflex",
+  "source": "Life Science Dictionary (DBCLS)",
+  "url": "https://lsd-project.jp/bin/ejdic.pl?query=%E5%AF%BE%E5%85%89%E5%8F%8D%E5%B0%84"
+ },
+ {
+  "term": "ミオシンフィラメント",
+  "read": "みおしんふぃらめんと",
+  "en": "myosin filament",
+  "source": "Life Science Dictionary (DBCLS)",
+  "url": "https://lsd-project.jp/bin/ejdic.pl?query=%E3%83%9F%E3%82%AA%E3%82%B7%E3%83%B3%E3%83%95%E3%82%A3%E3%83%A9%E3%83%A1%E3%83%B3%E3%83%88"
+ },
+ {
+  "term": "ダイマー",
+  "read": "だいまー",
+  "en": "dimer",
+  "source": "Life Science Dictionary (DBCLS)",
+  "url": "https://lsd-project.jp/bin/ejdic.pl?query=%E3%83%80%E3%82%A4%E3%83%9E%E3%83%BC"
+ },
+ {
+  "term": "鼓音",
+  "read": "こおん",
+  "en": "tympania; tympanic resonance",
+  "source": "Life Science Dictionary (DBCLS)",
+  "url": "https://lsd-project.jp/bin/ejdic.pl?query=%E9%BC%93%E9%9F%B3"
+ },
+ {
+  "term": "アドヒアランス",
+  "read": "あどひあらんす",
+  "en": "adherence",
+  "source": "Life Science Dictionary (DBCLS)",
+  "url": "https://lsd-project.jp/bin/ejdic.pl?query=%E3%82%A2%E3%83%89%E3%83%92%E3%82%A2%E3%83%A9%E3%83%B3%E3%82%B9"
+ },
+ {
+  "term": "ナルコーシス",
+  "read": "なるこーしす",
+  "en": "narcosis",
+  "source": "Life Science Dictionary (DBCLS)",
+  "url": "https://lsd-project.jp/bin/ejdic.pl?query=%E3%83%8A%E3%83%AB%E3%82%B3%E3%83%BC%E3%82%B7%E3%82%B9"
+ },
+ {
+  "term": "ヘンレ",
+  "read": "へんれ",
+  "en": "Henle",
+  "source": "Life Science Dictionary (DBCLS)",
+  "url": "https://lsd-project.jp/bin/ejdic.pl?query=%E3%83%98%E3%83%B3%E3%83%AC"
+ },
+ {
+  "term": "誤食",
+  "read": "ごしょく",
+  "en": "accidental ingestion",
+  "source": "Life Science Dictionary (DBCLS)",
+  "url": "https://lsd-project.jp/bin/ejdic.pl?query=%E8%AA%A4%E9%A3%9F"
+ },
+ {
+  "term": "胸式呼吸",
+  "read": "きょうしきこきゅう",
+  "en": "thoracic respiration",
+  "source": "Life Science Dictionary (DBCLS)",
+  "url": "https://lsd-project.jp/bin/ejdic.pl?query=%E8%83%B8%E5%BC%8F%E5%91%BC%E5%90%B8"
+ },
+ {
+  "term": "臍静脈",
+  "read": "さいじょうみゃく",
+  "en": "umbilical vein",
+  "source": "Life Science Dictionary (DBCLS)",
+  "url": "https://lsd-project.jp/bin/ejdic.pl?query=%E8%87%8D%E9%9D%99%E8%84%88"
+ },
+ {
+  "term": "体性感覚野",
+  "read": "たいせいかんかくや",
+  "en": "somatosensory area",
+  "source": "Life Science Dictionary (DBCLS)",
+  "url": "https://lsd-project.jp/bin/ejdic.pl?query=%E4%BD%93%E6%80%A7%E6%84%9F%E8%A6%9A%E9%87%8E"
+ },
+ {
+  "term": "ウェルニッケ",
+  "read": "うぇるにっけ",
+  "en": "Wernicke",
+  "source": "Life Science Dictionary (DBCLS)",
+  "url": "https://lsd-project.jp/bin/ejdic.pl?query=%E3%82%A6%E3%82%A7%E3%83%AB%E3%83%8B%E3%83%83%E3%82%B1"
+ },
+ {
+  "term": "トロポニン",
+  "read": "とろぽにん",
+  "en": "troponin",
+  "source": "Life Science Dictionary (DBCLS)",
+  "url": "https://lsd-project.jp/bin/ejdic.pl?query=%E3%83%88%E3%83%AD%E3%83%9D%E3%83%8B%E3%83%B3"
+ },
+ {
+  "term": "舌",
+  "read": "ぜつ",
+  "en": "tongue",
+  "source": "Life Science Dictionary (DBCLS)",
+  "url": "https://lsd-project.jp/bin/ejdic.pl?query=%E8%88%8C"
+ },
+ {
+  "term": "オキシコドン",
+  "read": "おきしこどん",
+  "en": "oxycodone",
+  "source": "Life Science Dictionary (DBCLS)",
+  "url": "https://lsd-project.jp/bin/ejdic.pl?query=%E3%82%AA%E3%82%AD%E3%82%B7%E3%82%B3%E3%83%89%E3%83%B3"
+ },
+ {
+  "term": "レスパイトケア",
+  "read": "れすぱいとけあ",
+  "en": "respite care",
+  "source": "Life Science Dictionary (DBCLS)",
+  "url": "https://lsd-project.jp/bin/ejdic.pl?query=%E3%83%AC%E3%82%B9%E3%83%91%E3%82%A4%E3%83%88%E3%82%B1%E3%82%A2"
+ },
+ {
+  "term": "パルボウイルス",
+  "read": "ぱるぼういるす",
+  "en": "parvovirus",
+  "source": "Life Science Dictionary (DBCLS)",
+  "url": "https://lsd-project.jp/bin/ejdic.pl?query=%E3%83%91%E3%83%AB%E3%83%9C%E3%82%A6%E3%82%A4%E3%83%AB%E3%82%B9"
+ },
+ {
+  "term": "頻呼吸",
+  "read": "ひんこきゅう",
+  "en": "tachypnea",
+  "source": "Life Science Dictionary (DBCLS)",
+  "url": "https://lsd-project.jp/bin/ejdic.pl?query=%E9%A0%BB%E5%91%BC%E5%90%B8"
+ },
+ {
+  "term": "初発症状",
+  "read": "しょはつしょうじょう",
+  "en": "initial presentation; initial symptom",
+  "source": "Life Science Dictionary (DBCLS)",
+  "url": "https://lsd-project.jp/bin/ejdic.pl?query=%E5%88%9D%E7%99%BA%E7%97%87%E7%8A%B6"
+ },
+ {
+  "term": "大泉門",
+  "read": "だいせんもん",
+  "en": "anterior fontanelle",
+  "source": "Life Science Dictionary (DBCLS)",
+  "url": "https://lsd-project.jp/bin/ejdic.pl?query=%E5%A4%A7%E6%B3%89%E9%96%80"
+ },
+ {
+  "term": "気腹法",
+  "read": "きふくほう",
+  "en": "pneumoperitoneum",
+  "source": "Life Science Dictionary (DBCLS)",
+  "url": "https://lsd-project.jp/bin/ejdic.pl?query=%E6%B0%97%E8%85%B9%E6%B3%95"
+ },
+ {
+  "term": "ロキソプロフェン",
+  "read": "ろきそぷろふぇん",
+  "en": "loxoprofen",
+  "source": "Life Science Dictionary (DBCLS)",
+  "url": "https://lsd-project.jp/bin/ejdic.pl?query=%E3%83%AD%E3%82%AD%E3%82%BD%E3%83%97%E3%83%AD%E3%83%95%E3%82%A7%E3%83%B3"
+ },
+ {
+  "term": "強",
+  "read": "きょう",
+  "en": "strong",
+  "source": "Life Science Dictionary (DBCLS)",
+  "url": "https://lsd-project.jp/bin/ejdic.pl?query=%E5%BC%B7"
+ }
+]
