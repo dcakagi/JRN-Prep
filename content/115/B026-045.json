@@ -14,7 +14,7 @@
         "Incorrect: 大きい音 (loud sound) is a matter of intensity; loudness is coded by how strongly the hair cells and nerve respond, not by position.",
         "Incorrect: 小さい音 (quiet sound) is also a matter of intensity, not of a place along the cochlea."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115B027",
@@ -30,7 +30,7 @@
         "Correct: 酸味 (sourness) is caused by hydrogen ions released from acids.",
         "Incorrect: うま味 (umami) is the taste of amino acids such as glutamate and of nucleotides such as inosinate."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115B028",
@@ -39,7 +39,7 @@
         "stem": "The table shows the results of forward typing and reverse typing in the ABO blood group system.\nIn the table, + indicates agglutination and - indicates no agglutination.\nWhich one gives type AB as the result of the blood type determination?",
         "options": ["①", "②", "③", "④"]
       },
-      "why": "The table has four columns: 抗A血清 and 抗B血清 (anti-A and anti-B serum) for オモテ検査 (forward typing, which tests the patient's red cells for antigens), then A型血球 and B型血球 (type A and type B red cells) for ウラ検査 (reverse typing, which tests the patient's serum for antibodies). Type AB red cells carry both A and B antigens, so they show 凝集 (agglutination) with both antisera; type AB serum has neither anti-A nor anti-B, so it agglutinates neither test cell. The row reading +, +, -, - is ④.",
+      "why": "The table has four result columns: 抗A血清 and 抗B血清 (anti-A and anti-B serum) for オモテ検査 (forward typing, which tests the patient's red cells for antigens), then A型血球 and B型血球 (type A and type B red cells) for ウラ検査 (reverse typing, which tests the patient's serum for antibodies). Type AB red cells carry both A and B antigens, so they show 凝集 (agglutination) with both antisera; type AB serum has neither anti-A nor anti-B, so it agglutinates neither test cell. The row reading +, +, -, - is ④.",
       "each": [
         "Incorrect: Row ① reads +, -, -, +. Cells react only with anti-A and serum only with B cells: A antigen and anti-B antibody, so type A.",
         "Incorrect: Row ② reads -, +, +, -. Cells react only with anti-B and serum only with A cells: B antigen and anti-A antibody, so type B.",
@@ -47,7 +47,7 @@
         "Correct: Row ④ reads +, +, -, -. Cells react with both antisera and serum with neither cell: both antigens, no antibodies, so type AB."
       ],
       "japan": "Japanese laboratories call forward typing オモテ検査 (literally the front test; 患者血球使用 means the patient's red cells are used) and reverse typing ウラ検査 (the back test; 患者血清使用 means the patient's serum is used). The blood type is decided only when the two tests agree.",
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115B029",
@@ -63,7 +63,7 @@
         "Incorrect: 食道癌 (esophageal cancer) in Japan is mostly squamous cell carcinoma, linked to smoking and alcohol.",
         "Correct: 上咽頭癌 (epipharyngeal cancer, nasopharyngeal carcinoma) is the head and neck cancer associated with Epstein-Barr virus."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115B030",
@@ -79,7 +79,7 @@
         "Correct: The 側頭葉 (temporal lobe), with the limbic system, is where herpes simplex encephalitis typically occurs.",
         "Incorrect: The 頭頂葉 (parietal lobe), which handles body sensation and spatial awareness, is not the usual site."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115B031",
@@ -93,20 +93,21 @@
           "The operating standards of home-visit nursing stations are prescribed by the Medical Care Act."
         ]
       },
-      "why": "医療法施行規則 (the Enforcement Regulations of the Medical Care Act) sets the standard number of nurses and assistant nurses by type of bed: one for every 3 inpatients in 一般病床 (general beds) and 感染症病床 (infectious disease beds), and one for every 4 in long-term care, psychiatric and tuberculosis beds. 人員配置基準 means staffing standard, and 3：1 means three inpatients to one nurse, so option 1 is correct. Each of the other options attaches a real requirement to the wrong facility or the wrong law.",
+      "why": "医療法施行規則 (the Enforcement Regulations of the Medical Care Act) sets the standard number of nurses and assistant nurses by type of bed: one for every 3 inpatients in 一般病床 (general beds) and 感染症病床 (infectious disease beds), and one for every 4 in long-term care, tuberculosis and most psychiatric beds. 人員配置基準 means staffing standard, and 3：1 means three inpatients to one nurse, so option 1 is correct. Each of the other options attaches a real requirement to the wrong facility or the wrong law.",
       "each": [
         "Correct: 感染症病床 (infectious disease beds) have the same 3:1 nurse standard as general beds.",
         "Incorrect: 共同利用 (shared use) of facilities and equipment is required of a 地域医療支援病院 (regional medical care support hospital); a 特定機能病院 provides and develops advanced medicine.",
         "Incorrect: A 介護医療院 gives long-term medical management, nursing and daily care to people needing prolonged 療養 (medical treatment and recuperation), not acute care.",
         "Incorrect: The standards are ministerial ordinances under 介護保険法 (Long-Term Care Insurance Act) and 健康保険法 (Health Insurance Act), not 医療法."
       ],
-      "japan": "医療法 (Medical Care Act) names as 医療提供施設: hospitals, clinics, 介護老人保健施設 (long-term care health facilities), 介護医療院, dispensing pharmacies and others. Nurse standards in 医療法施行規則: general and infectious disease beds 3:1; 療養病床 (long-term care beds), 精神病床 (psychiatric beds) and 結核病床 (tuberculosis beds) 4:1; 特定機能病院 (approved by the Minister of Health, Labour and Welfare) 2:1. A 地域医療支援病院 is approved by the prefectural governor. A 介護医療院 is a facility under 介護保険法 (Long-Term Care Insurance Act) for people certified as needing care who need long-term medical treatment. The legal nurse standards are separate from the 7対1 or 10対1 nurse ratios of the medical fee schedule (診療報酬).",
+      "japan": "医療法 (Medical Care Act) names as 医療提供施設: hospitals, clinics, 介護老人保健施設 (long-term care health facilities), 介護医療院, dispensing pharmacies and others. Nurse standards in 医療法施行規則: general and infectious disease beds 3:1; 療養病床 (long-term care beds), 精神病床 (psychiatric beds) and 結核病床 (tuberculosis beds) 4:1, though psychiatric beds in university and large general hospitals are 3:1; 特定機能病院 (approved by the Minister of Health, Labour and Welfare) 2:1. A 地域医療支援病院 is approved by the prefectural governor. A 介護医療院 is a facility under 介護保険法 (Long-Term Care Insurance Act) for people certified as needing care who need long-term medical treatment. These legal minimums are separate from the nurse staffing levels, such as 7対1 or 10対1, that the medical fee schedule (診療報酬) requires for higher inpatient fees and counts in its own way.",
       "refs": [
-        { "label": "e-Gov law data: 医療法施行規則 第19条 (standard numbers of nurses by type of bed)", "url": "https://laws.e-gov.go.jp/api/1/articles;lawId=323M40000100050;article=19" },
-        { "label": "e-Gov law data: 医療法 第4条 (regional medical care support hospital, shared use)", "url": "https://laws.e-gov.go.jp/api/1/articles;lawId=323AC0000000205;article=4" },
-        { "label": "e-Gov law data: 介護保険法 第8条第29項 (definition of 介護医療院)", "url": "https://laws.e-gov.go.jp/api/1/articles;lawId=409AC0000000123;article=8;paragraph=29" }
+        { "label": "e-Gov 法令検索: 医療法施行規則 第19条 (standard numbers of nurses by type of bed), 第22条の2 (特定機能病院), 第43条の2 (psychiatric beds of large hospitals)", "url": "https://laws.e-gov.go.jp/law/323M40000100050" },
+        { "label": "e-Gov 法令検索: 医療法 第1条の2 (医療提供施設), 第4条 (regional medical care support hospital, shared use)", "url": "https://laws.e-gov.go.jp/law/323AC0000000205" },
+        { "label": "e-Gov 法令検索: 介護保険法 第8条第29項 (definition of 介護医療院)", "url": "https://laws.e-gov.go.jp/law/409AC0000000123" },
+        { "label": "厚生労働省 令和8年度診療報酬改定 急性期・高度急性期入院医療 (7対1 and 10対1 nurse staffing for acute inpatient fees)", "url": "https://www.mhlw.go.jp/content/12400000/001671032.pdf" }
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true, "note": "Reviewer: noted that psychiatric beds in university and large general hospitals are 3:1 (医療法施行規則 第43条の2); confirmed the 7対1 and 10対1 fee-schedule levels against the 2026 revision and reworded that sentence; e-Gov refs converted to law pages and a fee-schedule ref added." }
     },
     {
       "id": "115B032",
@@ -130,10 +131,10 @@
       "japan": "People carried by ambulance in 2023, by severity (消防庁, Fire and Disaster Management Agency, 令和6年版 救急・救助の現況): 軽症 (mild, no admission needed) 48.5%, 中等症 (moderate, admission needed) 42.9%, 重症 (severe, three weeks or more in hospital) 7.3%, 死亡 (dead at first examination) 1.3%. The 医療計画 is drawn up by each prefecture under 医療法 (Medical Care Act) and must cover emergency care; the 都道府県健康増進計画 comes from 健康増進法 (Health Promotion Act). Ambulance crews include 救急救命士 (emergency life-saving technicians).",
       "refs": [
         { "label": "消防庁「令和6年版 救急・救助の現況」の公表 (press release with table of transported persons by severity, 2023)", "url": "https://www.soumu.go.jp/main_content/000991299.pdf" },
-        { "label": "救急医療対策事業実施要綱 (MHLW notification, copy hosted by Mie Prefecture; section 第10 救急医療情報センター)", "url": "https://www.pref.mie.lg.jp/common/content/000822296.pdf" },
-        { "label": "e-Gov law data: 医療法 第30条の4 (medical care plan, emergency medical care)", "url": "https://laws.e-gov.go.jp/api/1/articles;lawId=323AC0000000205;article=30_4" }
+        { "label": "救急医療対策事業実施要綱 (MHLW notification as amended to 2018, copy hosted by Mie Prefecture; section 第10 救急医療情報センター)", "url": "https://www.pref.mie.lg.jp/common/content/000822296.pdf" },
+        { "label": "e-Gov 法令検索: 医療法 第30条の4 (medical care plan, emergency medical care)", "url": "https://laws.e-gov.go.jp/law/323AC0000000205" }
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115B033",
@@ -154,7 +155,7 @@
         "Correct: Interpreting information on the basis of 根拠 (evidence) is the core of critical thinking.",
         "Incorrect: Analysing through the nurse's own 看護観 (view of nursing) is subjective; critical thinking questions one's own assumptions."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115B034",
@@ -170,8 +171,8 @@
         "Incorrect: A 臨床工学技士 (clinical engineer) operates and maintains life-support equipment such as ventilators and dialysis machines.",
         "Incorrect: A 医療ソーシャルワーカー (medical social worker) helps with financial, social and discharge problems, not with choosing devices."
       ],
-      "japan": "作業療法士 and 理学療法士 (physical therapist) are national licences under 理学療法士及び作業療法士法: physical therapy restores basic movements such as standing and walking, occupational therapy restores applied movements and social adaptation. 義肢装具士 and 臨床工学技士 are also national licences. 医療ソーシャルワーカー is a job title, not a licence; most hold the 社会福祉士 (certified social worker) licence.",
-      "check": { "reviewed": false }
+      "japan": "作業療法士 and 理学療法士 (physical therapist) are national licences under 理学療法士及び作業療法士法: physical therapy restores basic movements such as standing and walking, occupational therapy restores applied movements and social adaptation. 義肢装具士 and 臨床工学技士 are also national licences. 医療ソーシャルワーカー is a job title, not a licence; many hold the national 社会福祉士 (certified social worker) qualification.",
+      "check": { "reviewed": true, "note": "Reviewer: softened the claim that most medical social workers hold the 社会福祉士 qualification to many, and called it a qualification rather than a licence." }
     },
     {
       "id": "115B035",
@@ -187,7 +188,7 @@
         "Incorrect: In 運動性失語 (motor aphasia, Broca) understanding is fairly preserved but producing language, including writing, is impaired; yes-no questions and pictures suit better.",
         "Incorrect: In 感覚性失語 (sensory aphasia, Wernicke) understanding of spoken and written language is impaired, and writing contains errors."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115B036",
@@ -208,7 +209,7 @@
         "Correct: A goal written so that the 成果 (outcome) can be measured or observed can be evaluated objectively.",
         "Incorrect: A goal must be achievable; an 実現不可能 (unachievable) wish is respected and reworked with the patient into a realistic goal."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115B037",
@@ -224,7 +225,7 @@
         "Incorrect: 片麻痺 (hemiplegia) is addressed by rehabilitation such as physical and occupational therapy, not by relaxation training.",
         "Incorrect: 全身麻酔の導入 (induction of general anesthesia) is done with intravenous or inhaled anesthetic drugs."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115B038",
@@ -240,7 +241,7 @@
         "Incorrect: The raised pressure prevents collapse and 閉塞 (obstruction) of the peripheral airways; it does not cause it.",
         "Incorrect: The 1回換気量 (tidal volume) increases, because more air is breathed out with each slow breath."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115B039",
@@ -257,7 +258,7 @@
         "Incorrect: A patient with 意識障害 (impaired consciousness) cannot keep the mouth closed and may bite the thermometer."
       ],
       "japan": "In Japan the routine site for taking temperature is the 腋窩 (axilla). Oral measurement is used mainly for 基礎体温, with a 婦人体温計 that shows two decimal places.",
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115B040",
@@ -273,7 +274,7 @@
         "Correct: 死戦期呼吸 (agonal breathing) is not normal breathing and is judged as cardiac arrest.",
         "Incorrect: 四肢のチアノーゼ (cyanosis of the limbs) shows poor peripheral circulation or low oxygen, not that the heart has stopped."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115B041",
@@ -294,7 +295,7 @@
         "Incorrect: The 胆囊 (gallbladder) is examined fasting; food makes it contract and increases gas in the bowel.",
         "Correct: The 膀胱 (urinary bladder) is examined full, so the patient holds urine before the examination."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115B042",
@@ -311,17 +312,17 @@
       "why": "The law on 医療的ケア児 (children requiring medical care) defines 医療的ケア as ventilator management, sputum suction and other medical acts, and such a child as one who must constantly receive this care to live daily and social life. The definition rests on the care needed, not on a list of devices, and 経管栄養 (tube feeding) through a 胃瘻 (gastrostomy) is a typical example, so option 4 is correct. Options 2 and 3 borrow a centre and a profession from the long-term care system for older people.",
       "each": [
         "Incorrect: No list of devices is fixed; the law covers ventilator management, suction and その他の医療行為 (other medical acts).",
-        "Incorrect: A 地域包括支援センター serves older people under long-term care insurance; consultation for these children is handled by the 医療的ケア児支援センター designated by the prefecture.",
-        "Incorrect: A 介護支援専門員 (care manager) plans long-term care insurance services; a child's plan is made by a 相談支援専門員 (consultation support specialist).",
+        "Incorrect: A 地域包括支援センター serves older people under long-term care insurance; consultation for these children is handled by bodies such as the prefecture's 医療的ケア児支援センター.",
+        "Incorrect: A 介護支援専門員 (care manager) plans long-term care insurance services; a child's 障害児支援利用計画 (support use plan) is drawn up by a 相談支援専門員 (consultation support specialist).",
         "Correct: Tube feeding through a 胃瘻 (gastrostomy) is medical care needed every day, so the child is covered."
       ],
-      "japan": "医療的ケア児及びその家族に対する支援に関する法律 (Act on Support for Children Requiring Medical Care and Their Families, enacted in 2021) covers children under 18 and those of 18 or over still enrolled in high school. It aims to support the family as well, including keeping parents from having to leave their jobs. The prefectural governor designates a 医療的ケア児支援センター for consultation and coordination. The ministry estimates about 20,000 such children living at home. Welfare services for these children come under 児童福祉法 (Child Welfare Act) and 障害者総合支援法 (the law on comprehensive support for persons with disabilities), with use plans written by a 相談支援専門員.",
+      "japan": "医療的ケア児及びその家族に対する支援に関する法律 (Act on Support for Children Requiring Medical Care and Their Families, enacted in 2021) covers children under 18 and those of 18 or over still enrolled in high school. It aims to support the family as well, including keeping parents from having to leave their jobs. The prefectural governor designates a 医療的ケア児支援センター for consultation and coordination, or runs that work directly. The ministry estimated about 20,000 such children aged 0 to 19 living at home in 2021. Welfare services for these children come under 児童福祉法 (Child Welfare Act) and 障害者総合支援法 (the law on comprehensive support for persons with disabilities), with use plans written by a 相談支援専門員 of a designated consultation support office.",
       "refs": [
-        { "label": "e-Gov law data: 医療的ケア児及びその家族に対する支援に関する法律 第2条 (definitions)", "url": "https://laws.e-gov.go.jp/api/1/articles;lawId=503AC0000000081;article=2" },
-        { "label": "e-Gov law data: same Act, 第14条 (医療的ケア児支援センター)", "url": "https://laws.e-gov.go.jp/api/1/articles;lawId=503AC0000000081;article=14" },
+        { "label": "e-Gov 法令検索: 医療的ケア児及びその家族に対する支援に関する法律 第1条 (purpose), 第2条 (definitions), 第14条 (医療的ケア児支援センター)", "url": "https://laws.e-gov.go.jp/law/503AC0000000081" },
+        { "label": "e-Gov 法令検索: 児童福祉法に基づく指定障害児相談支援の事業の人員及び運営に関する基準 第15条 (相談支援専門員 draws up the 障害児支援利用計画)", "url": "https://laws.e-gov.go.jp/law/424M60000100029" },
         { "label": "厚生労働省 医療的ケア児について (overview: gastrostomy, tube feeding, estimated number at home)", "url": "https://www.mhlw.go.jp/content/000981371.pdf" }
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true, "note": "Reviewer: confirmed that a 相談支援専門員 draws up the 障害児支援利用計画 and named the plan; dated the 20,000 estimate to 2021 (ages 0 to 19); noted the governor may run the support centre work directly; refs converted and merged." }
     },
     {
       "id": "115B043",
@@ -343,7 +344,7 @@
         "Incorrect: Medicines kept in 複数の場所 (several places) are hard to keep track of, leading to missed or double doses; one fixed place is better."
       ],
       "japan": "お薬手帳 is a booklet, or a smartphone application, in which the pharmacy records every medicine dispensed. Patients in Japan may attend several clinics and pharmacies freely, so one book used everywhere is the main tool against duplicate prescriptions and interactions.",
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115B044",
@@ -366,12 +367,10 @@
       ],
       "japan": "A 訪問看護ステーション is an office from which nurses visit patients at home on a physician's written instruction (訪問看護指示書). Its standards are two ministerial ordinances with matching rules: 指定居宅サービス等の事業の人員、設備及び運営に関する基準 under 介護保険法 (Long-Term Care Insurance Act) and 指定訪問看護の事業の人員及び運営に関する基準 under 健康保険法 (Health Insurance Act); the second also allows a 助産師 (midwife) as manager. A station needs nursing staff equal to at least 2.5 full-time workers (常勤換算2.5人以上).",
       "refs": [
-        { "label": "e-Gov law data: 指定訪問看護の事業の人員及び運営に関する基準 第22条 (training opportunities)", "url": "https://laws.e-gov.go.jp/api/1/articles;lawId=412M50000100080;article=22" },
-        { "label": "e-Gov law data: same standard, 第3条 (manager)", "url": "https://laws.e-gov.go.jp/api/1/articles;lawId=412M50000100080;article=3" },
-        { "label": "e-Gov law data: same standard, 第5条 (explanation of important matters and consent)", "url": "https://laws.e-gov.go.jp/api/1/articles;lawId=412M50000100080;article=5" },
-        { "label": "e-Gov law data: same standard, 第30条 (records kept for two years)", "url": "https://laws.e-gov.go.jp/api/1/articles;lawId=412M50000100080;article=30" }
+        { "label": "e-Gov 法令検索: 指定訪問看護の事業の人員及び運営に関する基準 第2条 (2.5 nursing staff), 第3条 (manager), 第5条 (explanation of important matters and consent), 第22条 (training opportunities), 第30条 (records kept for two years)", "url": "https://laws.e-gov.go.jp/law/412M50000100080" },
+        { "label": "e-Gov 法令検索: 指定居宅サービス等の事業の人員、設備及び運営に関する基準 第61条 (manager of a home-visit nursing station), 第73条の2 (records kept for two years)", "url": "https://laws.e-gov.go.jp/law/411M50000100037" }
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115B045",
@@ -392,14 +391,13 @@
         "Incorrect: If narcotics are lost at home, the family contacts the doctor, the dispensing pharmacist or the nurse, not the 保健所 (public health center).",
         "Incorrect: Scheduled doses stay on time; sudden strong pain is treated with the prescribed レスキュー薬 (rescue dose)."
       ],
-      "japan": "麻薬及び向精神薬取締法 (Narcotics and Psychotropics Control Act) obliges licensed handlers such as hospitals, clinics and pharmacies to keep narcotics in a locked, sturdy store and to report loss or theft to the prefectural governor. These duties do not apply to patients and families. The ministry's 医療用麻薬適正使用ガイダンス says that home storage may be the same as for other medicines, that narcotics must never be given or lent to another person, and that narcotics no longer needed are taken back to the pharmacy or hospital that dispensed them. A patch must also be kept away from heat such as electric blankets and hot baths, which speeds absorption.",
+      "japan": "麻薬及び向精神薬取締法 (Narcotics and Psychotropics Control Act) obliges licensed narcotics handlers (麻薬取扱者), as in hospitals, clinics and pharmacies, to keep narcotics in a locked, sturdy store and to report loss or theft to the prefectural governor. These duties do not apply to patients and families. The ministry's 医療用麻薬適正使用ガイダンス says that home storage may be the same as for other medicines, that narcotics must never be given or lent to another person, and that narcotics no longer needed are taken back to the pharmacy or hospital that dispensed them. A patch must also be kept away from heat such as electric blankets and hot baths, which speeds absorption.",
       "refs": [
-        { "label": "厚生労働省 医療用麻薬適正使用ガイダンス 令和6年 (storage at home, loss, rescue doses)", "url": "https://www.mhlw.go.jp/content/11120000/001245820.pdf" },
-        { "label": "PMDA 医療用医薬品情報: フェントステープ 添付文書 14.2 (change the application site each time)", "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/650034_8219701S1025_1_27" },
-        { "label": "e-Gov law data: 麻薬及び向精神薬取締法 第34条 (storage by licensed handlers)", "url": "https://laws.e-gov.go.jp/api/1/articles;lawId=328AC0000000014;article=34" },
-        { "label": "e-Gov law data: 麻薬及び向精神薬取締法 第35条 (report of loss or theft by licensed handlers)", "url": "https://laws.e-gov.go.jp/api/1/articles;lawId=328AC0000000014;article=35" }
+        { "label": "厚生労働省 医療用麻薬適正使用ガイダンス 令和6年 (storage at home, telling staff of a loss, rescue doses, heat over a patch)", "url": "https://www.mhlw.go.jp/content/11120000/001245820.pdf" },
+        { "label": "PMDA 医療用医薬品情報: フェントステープ 添付文書 14.2.3 (change the application site each time to avoid skin irritation)", "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/650034_8219701S1025_1_27" },
+        { "label": "e-Gov 法令検索: 麻薬及び向精神薬取締法 第34条 (locked storage by licensed handlers), 第35条 (report of loss or theft by licensed handlers)", "url": "https://laws.e-gov.go.jp/law/328AC0000000014" }
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     }
   ],
   "scenarios": []
