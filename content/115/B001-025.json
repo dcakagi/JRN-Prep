@@ -18,7 +18,7 @@
       "refs": [
         { "label": "厚生労働省 2022(令和4)年 国民生活基礎調査の概況 III 世帯員の健康状況 (PDF)", "url": "https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa22/dl/04.pdf" }
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115B002",
@@ -36,10 +36,10 @@
       ],
       "japan": "介護保険法 (Long-Term Care Insurance Act). Insurer: 市町村 and 特別区 (municipalities and Tokyo's special wards). Flow: application to the municipality, 認定調査 (survey of the applicant), 主治医意見書 (attending physician's written opinion), a first judgment by computer, then review by the 介護認定審査会; the municipality decides, in principle within 30 days of the application, and the certification takes effect from the day of application. Levels: 要支援 1 and 2 (support needed) and 要介護 1 to 5 (care needed).",
       "refs": [
-        { "label": "介護保険法 (Long-Term Care Insurance Act), e-Gov law data (JSON): Articles 3, 14, 19, 27, 183, 184", "url": "https://laws.e-gov.go.jp/api/2/law_data/409AC0000000123?response_format=json" },
+        { "label": "介護保険法 (Long-Term Care Insurance Act), e-Gov 法令検索: Articles 3, 14, 19, 27, 183, 184", "url": "https://laws.e-gov.go.jp/law/409AC0000000123" },
         { "label": "厚生労働省老健局 介護保険制度の概要 (令和7年7月, PDF): 要介護認定の仕組み", "url": "https://www.mhlw.go.jp/content/001512842.pdf" }
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true, "note": "Reviewer: e-Gov API link replaced with the readable law page; text unchanged." }
     },
     {
       "id": "115B003",
@@ -59,9 +59,9 @@
       "refs": [
         { "label": "厚生労働省 平成29年版厚生労働白書 図表3-1-20 介護保険における現役世代並みの所得のある者の利用者負担割合の見直し", "url": "https://www.mhlw.go.jp/wp/hakusyo/kousei/17/backdata/01-03-01-20.html" },
         { "label": "厚生労働省老健局 介護保険制度の概要 (令和7年7月, PDF): 利用者負担", "url": "https://www.mhlw.go.jp/content/001512842.pdf" },
-        { "label": "介護保険法 (Long-Term Care Insurance Act), e-Gov law data (JSON): Articles 41, 49-2, 51", "url": "https://laws.e-gov.go.jp/api/2/law_data/409AC0000000123?response_format=json" }
+        { "label": "介護保険法 (Long-Term Care Insurance Act), e-Gov 法令検索: Articles 41, 49-2, 51", "url": "https://laws.e-gov.go.jp/law/409AC0000000123" }
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true, "note": "Reviewer: e-Gov API link replaced with the readable law page; text unchanged." }
     },
     {
       "id": "115B004",
@@ -79,9 +79,9 @@
       ],
       "japan": "医療法 (Medical Care Act) says that physicians, nurses and other providers of medical care must try to give appropriate explanations and gain the understanding of the person receiving care; this is the legal footing of informed consent in Japan. The Japanese phrase 説明と同意 (explanation and consent) is used for the same idea.",
       "refs": [
-        { "label": "医療法 (Medical Care Act), e-Gov law data (JSON): Article 1-4, paragraph 2", "url": "https://laws.e-gov.go.jp/api/2/law_data/323AC0000000205?response_format=json" }
+        { "label": "医療法 (Medical Care Act), e-Gov 法令検索: Article 1-4, paragraph 2", "url": "https://laws.e-gov.go.jp/law/323AC0000000205" }
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true, "note": "Reviewer: e-Gov API link replaced with the readable law page; text unchanged." }
     },
     {
       "id": "115B005",
@@ -97,13 +97,13 @@
         "Correct: 無料の職業紹介 (free job placement) for nursing personnel is listed among the center's duties in the Act.",
         "Incorrect: 特定行為研修 (training for specified acts) is given by training institutions designated by the Minister, under a different law."
       ],
-      "japan": "看護師等の人材確保の促進に関する法律 (Act on Promotion of Securing Nurses and Other Nursing Personnel, 1992). The prefectural governor may designate one 都道府県ナースセンター per prefecture; the prefectural nursing associations are the bodies designated. Its listed work: surveys of staffing and of job seekers, training including home-visit nursing, information and advice for nurses and for hospitals, free job placement, support for employment, and public awareness. Since October 2015, nurses who leave work are asked to notify the center (a duty to make an effort, with no penalty) so that it can support their return. A 中央ナースセンター (central nurse center), designated by the Minister, coordinates the prefectural centers. Licences and specified-act training come under the 保健師助産師看護師法 (Act on Public Health Nurses, Midwives and Nurses).",
+      "japan": "看護師等の人材確保の促進に関する法律 (Act No. 86 of 1992). The Japanese Law Translation database has no English version of this act, so the English name used here, Act on Promotion of Securing Nurses and Other Nursing Personnel, is a translation, not an official title. The prefectural governor may designate one 都道府県ナースセンター per prefecture; the prefectural nursing associations are the bodies designated. Its listed work: surveys of staffing and of job seekers, training including home-visit nursing, information and advice for nurses and for hospitals, free job placement, support for employment, and public awareness. Since October 2015, nurses who leave work are asked to notify the center (a duty to make an effort, with no penalty) so that it can support their return. A 中央ナースセンター (central nurse center), designated by the Minister, coordinates the prefectural centers. Licences and specified-act training come under the 保健師助産師看護師法 (Act on Public Health Nurses, Midwives and Nurses).",
       "refs": [
-        { "label": "看護師等の人材確保の促進に関する法律, e-Gov law data (JSON): Articles 2, 14, 15, 16-3, 20", "url": "https://laws.e-gov.go.jp/api/2/law_data/404AC0000000086?response_format=json" },
+        { "label": "看護師等の人材確保の促進に関する法律, e-Gov 法令検索: Articles 2, 14, 15, 16-3, 20", "url": "https://laws.e-gov.go.jp/law/404AC0000000086" },
         { "label": "厚生労働省 看護師等免許保持者の届出制度 (ナースセンターとは)", "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000095486.html" },
-        { "label": "保健師助産師看護師法, e-Gov law data (JSON): Articles 12, 37-2", "url": "https://laws.e-gov.go.jp/api/2/law_data/323AC0000000203?response_format=json" }
+        { "label": "保健師助産師看護師法, e-Gov 法令検索: Articles 7, 12, 37-2", "url": "https://laws.e-gov.go.jp/law/323AC0000000203" }
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true, "note": "Reviewer: the Japanese Law Translation database has no English version of this act, so japan now says the English name is a translation and gives the act number; e-Gov API links replaced with law pages." }
     },
     {
       "id": "115B006",
@@ -119,7 +119,7 @@
         "Incorrect: The 動脈管 (ductus arteriosus, also called Botallo's duct) connects the pulmonary artery and the aorta.",
         "Incorrect: The 静脈管 (ductus venosus, also called Arantius' duct) connects the umbilical vein and the inferior vena cava."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115B007",
@@ -128,15 +128,18 @@
         "stem": "In the Japanese version of the Denver Developmental Screening Test, which is the standard age in months at which 90% of infants hold their head steady?",
         "options": ["1 month", "4 months", "7 months", "10 months"]
       },
-      "why": "首がすわる (the neck becomes steady, that is, head control) is reached at 3 to 4 months of age, and on the 日本版デンバー式発達スクリーニング検査 (Japanese version of the Denver Developmental Screening Test) about 90 percent of infants pass this item by 4 months. 月齢 means 'age in months'; 乳児 means 'infant'. The test shows for each item the ages at which 25, 50, 75 and 90 percent of children can do it, so the 90 percent age is the late end of the normal range.",
+      "why": "首がすわる (the neck becomes steady, that is, head control) is usually reached at 3 to 4 months of age. On the 日本版デンバー式発達スクリーニング検査 (Japanese version of the Denver Developmental Screening Test), the age by which 90 percent of infants pass this item is 4 months. 月齢 means 'age in months'; 乳児 means 'infant'. The test shows for each item the ages at which 25, 50, 75 and 90 percent of children can do it, so the 90 percent age is the late end of the normal range.",
       "each": [
         "Incorrect: At 1 month an infant lying prone lifts the head only briefly; the neck is not yet steady.",
-        "Correct: By 4 months about 90 percent of infants hold the head steady.",
+        "Correct: On this test, 4 months is the age by which 90 percent of infants hold the head steady.",
         "Incorrect: Around 7 months is the time of sitting alone, well after head control.",
         "Incorrect: Around 10 months infants crawl and pull themselves up to stand."
       ],
-      "japan": "The test is the Japanese standardisation of the Denver test; its current edition is called DENVER II (デンバー発達判定法). It screens four areas: personal-social, fine motor-adaptive, language and gross motor. In Japan head control is checked at the health check-up for infants aged 3 to 4 months, which most municipalities offer. Milestones often asked: 寝返り (rolling over) 5 to 6 months, ひとりすわり (sitting alone) about 7 months, つかまり立ち (pulling to stand) 9 to 10 months, ひとり歩き (walking alone) 12 to 15 months.",
-      "check": { "reviewed": false, "note": "Writer's note: the exact 90 percent passage age for 首がすわる was not checked against the DENVER II chart itself; the explanation follows the key (4 months) and the standard teaching of 3 to 4 months. No doubt about the key." }
+      "japan": "The test is the Japanese version of the Denver Developmental Screening Test; its revision, DENVER II, is published in Japan as デンバー発達判定法. It screens four areas: personal-social, fine motor-adaptive, language and gross motor. Japan's national 乳幼児身体発育調査 (survey of infant and child growth) of 2010 found 90 percent or more able to do each of these in the age band given: 首のすわり (head control) 4 to under 5 months, ねがえり (rolling over) 6 to under 7 months, ひとりすわり (sitting alone) and はいはい (crawling) 9 to under 10 months, つかまり立ち (pulling to stand) 11 to under 12 months, ひとり歩き (walking alone) 1 year 3 months to under 1 year 4 months. Head control is checked at the municipal health check-up for infants aged 3 to 4 months.",
+      "refs": [
+        { "label": "厚生労働省 平成22年乳幼児身体発育調査 調査結果の概要 (PDF): 表9 一般調査による乳幼児の運動機能通過率", "url": "https://www.mhlw.go.jp/toukei/list/dl/73-22-01.pdf" }
+      ],
+      "check": { "reviewed": true, "note": "Writer's note: the exact 90 percent passage age for 首がすわる was not checked against the DENVER II chart itself; the explanation follows the key (4 months) and the standard teaching of 3 to 4 months. No doubt about the key. Reviewer: checked against the 2010 乳幼児身体発育調査 (head control 63.0 percent at 3 to under 4 months, 93.8 percent at 4 to under 5 months), which agrees with the key; replaced the unsourced milestone ages in japan with that survey's 90 percent ages and added it as a reference." }
     },
     {
       "id": "115B008",
@@ -145,15 +148,18 @@
         "stem": "Which is a physical change of middle adulthood?",
         "options": ["Decrease in residual volume", "Improvement in flexibility", "Decline in basal metabolism", "Improvement in the accommodative power of visual function"]
       },
-      "why": "In 壮年期 (the prime or middle adult years, roughly the 30s to 50s in many nursing textbooks) the body begins a slow decline. Muscle mass falls and with it 基礎代謝 (basal metabolism), so 基礎代謝の低下 (decline in basal metabolism) is the answer. If eating habits stay the same, weight rises and lifestyle-related diseases follow. The other options state the wrong direction: residual volume increases, flexibility falls and the eye's accommodation weakens. 身体的変化 means 'physical change'.",
+      "why": "In 壮年期 (the prime or middle adult years; textbooks set its age limits differently) the body begins a slow decline. Muscle mass falls and with it 基礎代謝 (basal metabolism), so 基礎代謝の低下 (decline in basal metabolism) is the answer. If eating habits stay the same, weight rises and lifestyle-related diseases follow. The other options state the wrong direction: residual volume increases, flexibility falls and the eye's accommodation weakens. 身体的変化 means 'physical change'.",
       "each": [
         "Incorrect: 残気量 (residual volume) increases with age as the lungs lose elasticity; it is vital capacity that decreases.",
         "Incorrect: 柔軟性 (flexibility) declines with age; 向上 means 'improvement'.",
         "Correct: 基礎代謝 (basal metabolism) declines (低下) as muscle mass decreases with age.",
         "Incorrect: 調節力 (accommodation) of the eye weakens; presbyopia usually appears from the 40s."
       ],
-      "japan": "Japanese nursing texts divide 成人期 (adulthood) into 青年期 (young adulthood), 壮年期 (the prime or middle adult years) and 向老期 (the years approaching old age). The age limits differ between textbooks, so learn the features of each stage and not exact ages. Health policy for this age group includes 特定健康診査 (specific health check-ups) aimed at metabolic syndrome, for people aged 40 to 74.",
-      "check": { "reviewed": false }
+      "japan": "Many Japanese nursing texts divide 成人期 (adulthood) into stages such as 青年期 (young adulthood), 壮年期 (the prime or middle adult years) and 向老期 (the years approaching old age). The names and age limits differ between textbooks, so learn the features of each stage and not exact ages. Health policy for this age group includes 特定健康診査 (specific health check-ups) aimed at metabolic syndrome, for people aged 40 to 74.",
+      "refs": [
+        { "label": "厚生労働省 特定健診・特定保健指導について (対象者 40歳～74歳)", "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000161103.html" }
+      ],
+      "check": { "reviewed": true, "note": "Reviewer: removed the unsourced age range given for 壮年期 (textbooks differ) and softened the stage names; confirmed 40 to 74 for 特定健康診査 on the MHLW page and added it as a reference." }
     },
     {
       "id": "115B009",
@@ -162,14 +168,14 @@
         "stem": "Which is crystallized intelligence?",
         "options": ["Memorizing words of a foreign language.", "Doing mental arithmetic within a time limit.", "Learning how to use a new personal computer.", "Thinking of a shortcut from a frequently used hospital to one's home."]
       },
-      "why": "結晶性知能 (crystallized intelligence) is ability built from accumulated experience, knowledge and judgment; it is kept, or even grows, into old age. Working out a 近道 (shortcut) on a route one uses often (よく利用する) draws on stored knowledge of the area. Its opposite is 流動性知能 (fluid intelligence): speed, memorizing and adapting to new things, which declines with age. The other three options are all new learning or timed processing.",
+      "why": "結晶性知能 (crystallized intelligence) is ability built from accumulated experience, knowledge and judgment; it is kept, or even grows, into old age. Working out a 近道 (shortcut) home from a hospital one often uses (よく利用する病院) draws on stored knowledge of the area. Its opposite is 流動性知能 (fluid intelligence): speed, memorizing and adapting to new things, which declines with age. The other three options are all new learning or timed processing.",
       "each": [
         "Incorrect: 暗記 (memorizing) new foreign words is rote memory of new material: fluid intelligence.",
         "Incorrect: 暗算 (mental arithmetic) within a time limit tests processing speed: fluid intelligence.",
         "Incorrect: Learning to use a new computer is adapting to a new situation: fluid intelligence.",
-        "Correct: Finding a shortcut on a familiar route uses accumulated experience and knowledge: crystallized intelligence."
+        "Correct: Finding a shortcut home from a familiar hospital uses accumulated experience and knowledge: crystallized intelligence."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true, "note": "Reviewer: corrected the reading of よく利用する in why and in the line on option 4; it describes the hospital, not the route." }
     },
     {
       "id": "115B010",
@@ -185,7 +191,7 @@
         "Incorrect: The leader is not fixed (固定) as a nurse; whoever suits the patient's problem and situation leads.",
         "Incorrect: A team mixes professions and levels of experience; equal years of experience (経験年数) is not required."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115B011",
@@ -201,7 +207,7 @@
         "Incorrect: The 下垂体 (pituitary gland) secretes hormones under hypothalamic control; it has no feeding center.",
         "Correct: The 視床下部 (hypothalamus) contains both the feeding center and the satiety center."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115B012",
@@ -217,7 +223,7 @@
         "Correct: There are 8 pairs of 頸神経 (cervical nerves), C1 to C8.",
         "Incorrect: 12 pairs is the number of 胸神経 (thoracic nerves), and also of 脳神経 (cranial nerves)."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115B013",
@@ -233,7 +239,7 @@
         "Incorrect: Broca's area is the 運動性言語中枢 (motor speech center); damage causes non-fluent motor aphasia.",
         "Correct: Wernicke's area in the temporal lobe is the sensory speech center, for understanding language."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115B014",
@@ -249,7 +255,7 @@
         "Correct: Stagnant blood in the atrium easily forms a 血栓 (thrombus), a cause of cerebral embolism.",
         "Incorrect: A conduction disorder of the 房室結節 (atrioventricular node) describes atrioventricular block, not atrial fibrillation."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115B015",
@@ -258,14 +264,14 @@
         "stem": "Which is correct as an explanation of oliguria in an adult?",
         "options": ["The urinary stream is interrupted.", "The force of the urine stream is weak.", "The urine volume per day is 400 mL or less.", "The number of urinations per day is 4 or fewer."]
       },
-      "why": "乏尿 (oliguria) is defined by 尿量 (urine volume): in an adult, 400 mL or less in a day. Below about that volume the kidneys cannot excrete the day's waste products. 無尿 (anuria) is 100 mL or less a day; 多尿 (polyuria) is 2,500 mL or more a day (some texts say 3,000 mL). The other options describe how the urine is passed or how often, not how much. 以下 means 'that number or less'.",
+      "why": "乏尿 (oliguria) is defined by 尿量 (urine volume): in an adult, 400 mL or less in a day. Below about that volume the kidneys cannot excrete the day's waste products. 無尿 (anuria) is usually set at 100 mL or less a day, and 多尿 (polyuria) at 2,500 or 3,000 mL or more, depending on the source. The other options describe how the urine is passed or how often, not how much. 以下 means 'that number or less'.",
       "each": [
         "Incorrect: An interrupted stream is 尿線途絶 (interruption of the urinary stream), a voiding symptom, not a urine volume.",
         "Incorrect: A weak stream is 尿勢低下 (weak urinary stream), a voiding symptom seen in lower urinary tract obstruction.",
         "Correct: 乏尿 (oliguria) is a daily urine volume of 400 mL or less.",
         "Incorrect: The number of urinations (排尿回数) is about frequency, not volume; frequent urination is called 頻尿."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true, "note": "Reviewer: softened the anuria and polyuria thresholds in why, since sources differ (polyuria 2,500 or 3,000 mL); the 400 mL oliguria line follows the key." }
     },
     {
       "id": "115B016",
@@ -281,7 +287,7 @@
         "Incorrect: γ-GTP is a hepatobiliary enzyme; it rises with alcohol intake and cholestasis.",
         "Correct: クレアチニンクリアランス (creatinine clearance) approximates the glomerular filtration rate."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115B017",
@@ -297,7 +303,10 @@
         "Incorrect: 血清ビリルビン (serum bilirubin) is a test for jaundice: liver and biliary disease, and hemolysis.",
         "Incorrect: グリコヘモグロビン (glycated hemoglobin, HbA1c) reflects blood glucose over the past 1 to 2 months; it is for diabetes."
       ],
-      "check": { "reviewed": false }
+      "refs": [
+        { "label": "厚生労働省 e-ヘルスネット アルコールと高尿酸血症・痛風 (尿酸値が7.0mg/dLを超える場合に高尿酸血症)", "url": "https://kennet.mhlw.go.jp/information/information/alcohol/a-01-012.html" }
+      ],
+      "check": { "reviewed": true, "note": "Reviewer: confirmed the 7.0 mg/dL threshold for hyperuricemia on MHLW e-ヘルスネット and added it as a reference." }
     },
     {
       "id": "115B018",
@@ -313,7 +322,7 @@
         "Incorrect: どのようなこと (what kind of things) asks the patient to explain in their own words: an open question.",
         "Incorrect: 何と (what) asks for a free account of what the family said: an open question."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115B019",
@@ -330,7 +339,7 @@
         "Incorrect: 白血球の値 (white blood cell count) is objective information: a laboratory value not yet interpreted."
       ],
       "japan": "Japanese nursing records call the patient's own words 主観的情報 (subjective information, S) and observations or test values 客観的情報 (objective information, O); the nurse's interpretation is アセスメント (assessment, A). Options 2 to 4 are S or O information; option 1 is the result of assessment.",
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115B020",
@@ -341,12 +350,12 @@
       },
       "why": "チェーン-ストークス呼吸 (Cheyne-Stokes respiration) is a cycle in which the breaths grow gradually deeper, then gradually shallower, and are followed by 無呼吸 (apnea); the cycle then repeats. Tracing ③ shows exactly this: spindle-shaped groups of waves that swell and shrink, separated by a flat line. It is seen in severe heart failure, brain disease and near death. 呼吸のパターン means 'pattern of breathing'; 図 means 'figure'.",
       "each": [
-        "Incorrect: ① shows regular waves of even, moderate depth with no pauses: normal breathing.",
+        "Incorrect: ① shows regular waves of even, moderate depth with no pauses, a steady rhythm such as normal breathing; nothing waxes, wanes or stops.",
         "Incorrect: ② shows groups of equal-depth breaths that start and stop abruptly, with apnea between them: ビオー呼吸 (Biot's respiration).",
         "Correct: ③ shows depth rising and falling gradually, then apnea, repeating: Cheyne-Stokes respiration.",
-        "Incorrect: ④ shows regular, abnormally deep breaths with no pause: クスマウル呼吸 (Kussmaul respiration), seen in metabolic acidosis."
+        "Incorrect: ④ shows regular, very deep breaths with no pause, the picture of クスマウル呼吸 (Kussmaul respiration) seen in metabolic acidosis."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true, "note": "Reviewer: checked the figure; ③ is the only tracing that waxes and wanes before apnea, and ② fits Biot. The figure does not label ① and ④, so their lines now describe the tracings first and name the pattern more cautiously." }
     },
     {
       "id": "115B021",
@@ -363,7 +372,7 @@
         "Incorrect: The 大腿二頭筋 (biceps femoris) at the back of the thigh lies near the sciatic nerve; the thigh site is the 外側広筋 (vastus lateralis)."
       ],
       "japan": "Japanese textbooks locate the buttock site by named landmark methods: クラークの点 (Clark's point), ホッホシュテッターの部位 (von Hochstetter's site) and 四分三分法 (the four-and-three division method). All of them aim at the 中殿筋 (gluteus medius). The deltoid site is described as 肩峰から三横指下 (three fingerbreadths below the acromion).",
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115B022",
@@ -372,31 +381,34 @@
         "stem": "Which is correct for oral suctioning of an adult?",
         "options": ["Suctioning is performed with aseptic technique.", "Suctioning is performed for a suction time of 25 seconds or more.", "Suction pressure is not applied during insertion.", "A suction pressure of 100 kPa is taken as the guide."]
       },
-      "why": "In 口腔内吸引 (oral suctioning) the catheter is inserted with the suction closed off, by bending or pinching the catheter, so that 吸引圧 (suction pressure) is not applied on the way in (挿入時). Suction during insertion pulls the tip onto the mucosa and injures it, and removes air needlessly. Pressure is applied once the tip is in place, and the catheter is withdrawn while it is rotated. Each pass is short, about 10 to 15 seconds at most, at around 20 kPa (150 mmHg) or less.",
+      "why": "In 口腔内吸引 (oral suctioning) the catheter is inserted with the suction closed off, by bending or pinching the catheter, so that 吸引圧 (suction pressure) is not applied on the way in (挿入時). Suction during insertion pulls the tip onto the mucosa and injures it, and removes air needlessly. Pressure is applied once the tip is in place, and the catheter is withdrawn while it is rotated. Each pass is kept short, about 10 to 15 seconds at most, and the pressure is 20 kPa (about 150 mmHg) or less.",
       "each": [
         "Incorrect: The mouth is not sterile; oral and nasal suction use clean technique. 無菌操作 (aseptic technique) is for tracheal suction.",
         "Incorrect: Long suction causes hypoxia and mucosal injury; one pass is about 10 to 15 seconds at most, not 25 seconds or more (以上).",
         "Correct: The catheter is inserted without suction pressure; suction is applied after insertion, while withdrawing.",
-        "Incorrect: 100 kPa is about one atmosphere, far too strong; the guide (目安) is around 20 kPa (150 mmHg)."
+        "Incorrect: 100 kPa is about one atmosphere, far too strong; the guide (目安) is 20 kPa (about 150 mmHg) or less."
       ],
-      "japan": "Japanese textbooks and the gauges on suction units give pressure in kPa, not mmHg: 20 kPa is 150 mmHg.",
-      "check": { "reviewed": false }
+      "japan": "Japanese texts give suction pressure in kPa rather than mmHg: 20 kPa is about 150 mmHg. The Ministry of Health, Labour and Welfare training text on suction for care workers says to check that the pressure is 20 kPa or less and allows non-sterile gloves for oral and nasal suction; for nasal suction it says to keep the catheter bent so that no suction acts while it is inserted, then release it and suction while withdrawing.",
+      "refs": [
+        { "label": "厚生労働省 平成24年度 喀痰吸引等指導者講習事業 (第三号研修指導者分) テキスト: 口腔内・鼻腔内吸引の手順 (PDF)", "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/kaigosyokuin/dl/text_04.pdf" }
+      ],
+      "check": { "reviewed": true, "note": "Reviewer: confirmed 20 kPa or less, non-sterile gloves, and insertion without suction (stated there for nasal suction) in an MHLW training text, added it as a reference, and removed the unsourced claim about gauges; the 10 to 15 second limit follows nursing texts." }
     },
     {
       "id": "115B023",
       "subject": "kiso",
       "en": {
         "stem": "Which is the body position that prevents the base of the tongue from falling back?",
-        "options": ["Supine position", "Knee-chest position", "Lateral position", "Pelvis-high position (Trendelenburg position)"]
+        "options": ["Supine position", "Knee-chest position", "Lateral position", "Pelvis-high position"]
       },
       "why": "舌根沈下 (falling back of the tongue base) happens when consciousness is lost: the tongue muscles relax and, in the supine position, gravity drops the tongue against the back of the pharynx and blocks the airway. In the 側臥位 (lateral position) gravity pulls the tongue forward and to the side, so the airway stays open, and vomit or saliva drains out of the mouth. This is the idea of the recovery position. 防止する means 'to prevent'; 体位 means 'body position'.",
       "each": [
         "Incorrect: In the 仰臥位 (supine position) the relaxed tongue falls backward and obstructs the airway.",
         "Incorrect: The 膝胸位 (knee-chest position) is used for rectal examination and for correcting fetal or uterine position, not for the airway.",
         "Correct: In the 側臥位 (lateral position) the tongue falls forward and the airway stays open.",
-        "Incorrect: The 骨盤高位 (pelvis-high position) is supine with the pelvis raised; the tongue still falls back."
+        "Incorrect: The 骨盤高位 (pelvis-high position, the Trendelenburg position) is supine with the pelvis raised; the tongue still falls back."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true, "note": "Reviewer: removed 'Trendelenburg position' from the translation of option 4, which the Japanese does not say, and moved it to the line on that option." }
     },
     {
       "id": "115B024",
@@ -413,7 +425,7 @@
         "Incorrect: There is no grade 6; the scale ends at 5.",
         "Incorrect: There is no grade 10; MMT is a scale from 0 to 5, not a 10-point scale."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115B025",
@@ -427,10 +439,10 @@
         "Correct: 気道確保 (securing the airway) prevents suffocation and aspiration, the most urgent threats to life.",
         "Incorrect: 環境整備 (arranging the surroundings) to prevent injury is needed, but it ranks after keeping the airway open.",
         "Incorrect: A 末梢静脈路 (peripheral venous line) is needed to give anticonvulsants, but it follows airway and breathing.",
-        "Incorrect: An 心電図モニター (ECG monitor) only gives information for observation; it does not remove the immediate danger.",
+        "Incorrect: A 心電図モニター (ECG monitor) only gives information for observation; it does not remove the immediate danger.",
         "Incorrect: Forcing objects into the mouth to prevent 咬傷 (bite wounds) is not recommended; it risks broken teeth, vomiting and airway obstruction."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     }
   ],
   "scenarios": []
