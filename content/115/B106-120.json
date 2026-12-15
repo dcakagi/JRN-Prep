@@ -25,7 +25,7 @@
           "url": "https://www.msdmanuals.com/ja-jp/professional/22-%E5%A4%96%E5%82%B7%E3%81%A8%E4%B8%AD%E6%AF%92/%E9%AA%A8%E6%8A%98/%E4%B8%8A%E8%85%95%E9%AA%A8%E9%81%A0%E4%BD%8D%E7%AB%AF%E9%AA%A8%E6%8A%98"
         }
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115B107",
@@ -47,7 +47,7 @@
         "Incorrect: 気にしなくていい (you need not worry) brushes aside the concern she has just voiced instead of accepting it."
       ],
       "japan": "In Japanese hospitals a parent often stays with a young child or comes in at mealtimes (付き添い), so a mother who also has a toddler at home carries a heavy load. お姉ちゃん (big sister) is how the eldest girl is addressed in the family, and お姉ちゃんだから (because you are the big sister) is a common way of asking her to put up with things.",
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115B108",
@@ -69,7 +69,7 @@
         "Correct: The nurse explains directly to A-chan at her level so that she understands and can take part willingly; this is preparation of the child."
       ],
       "japan": "プレパレーション (preparation: explaining a procedure to a child beforehand in a way suited to the child's development) and インフォームド・アセント (informed assent: the child's own agreement, alongside the parent's consent) are set terms in Japanese pediatric nursing and appear regularly in this exam.",
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115B109",
@@ -95,9 +95,17 @@
         {
           "label": "日本産科婦人科学会 (Japan Society of Obstetrics and Gynecology): 早産・切迫早産 (defines term birth as 37 to 41 weeks and preterm birth as 22 to 36 weeks)",
           "url": "https://www.jsog.or.jp/citizen/5708/"
+        },
+        {
+          "label": "国立成育医療研究センター (National Center for Child Health and Development): 予定日超過 column (birth before 37 weeks is 早産; birth at 42 weeks or more is 過期産)",
+          "url": "https://www.ncchd.go.jp/hospital/pregnancy/column/yoteibi.html"
+        },
+        {
+          "label": "松戸市 (Matsudo City) parents' class text: お産の経過 (labor begins when contractions come regularly six or more times an hour, at intervals of 10 minutes or less)",
+          "url": "https://www.city.matsudo.chiba.jp/kosodate/matsudodekosodate/kosodatenavi/ninshinshitara/mamapapa/text.files/shussanosan29.pdf"
         }
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true, "note": "Reviewer confirmed post-term from 42 weeks 0 days (JSOG 2026 guideline draft, NCCHD) and the onset-of-labor definition (10 minutes or six an hour) against Japanese sources, and added references for them." }
     },
     {
       "id": "115B110",
@@ -113,8 +121,8 @@
       },
       "why": "A sticky, blood-stained discharge from the vagina of a newborn girl in the first days of life is 新生児月経 (neonatal menstruation, also called pseudomenstruation). Maternal hormones that reached the fetus are withdrawn at birth, and the lining of the baby's uterus is shed; it stops by itself. Everything else is normal: heart rate 138 and respiratory rate 38 are not fast, and the weight is down 170 g, about 6 percent of 2,850 g, within 生理的体重減少 (physiological weight loss). 日齢2 means day 2 of life.",
       "each": [
-        "Incorrect: 頻脈 (tachycardia) in a newborn means a heart rate above about 160/min; 138/min is normal.",
-        "Incorrect: 多呼吸 (tachypnea) in a newborn means 60 breaths/min or more; the normal rate is 40 to 60, and 38/min is not fast.",
+        "Incorrect: 頻脈 (tachycardia) in a newborn means a heart rate above about 160/min; the usual normal range is about 120 to 160/min, so 138/min is normal.",
+        "Incorrect: 多呼吸 (tachypnea) in a newborn means 60 breaths/min or more; 38/min is not fast.",
         "Correct: 新生児月経 is bleeding caused by the withdrawal of maternal hormones after birth; it is physiological and stops without treatment.",
         "Incorrect: The loss is 170 g, about 6 percent of birth weight; 生理的体重減少 of up to about 10 percent in the first days is normal."
       ],
@@ -123,9 +131,13 @@
         {
           "label": "MSD Manual Professional, Japanese edition: 新生児の身体診察 (normal newborn heart rate 100 to 160/min, respiratory rate 40 to 60/min; blood-stained vaginal discharge, pseudomenstruation, is normal)",
           "url": "https://www.msdmanuals.com/ja-jp/professional/19-小児科/新生児および乳児のケア/新生児の身体診察"
+        },
+        {
+          "label": "姫路赤十字病院 (Himeji Red Cross Hospital): 赤ちゃんの身体の変化と生活 (weight falls by about 10 percent after birth, 生理的体重減少; some girls have menstruation-like bleeding from the mother's hormones)",
+          "url": "https://himeji.jrc.or.jp/data/media/himeji-jrc/page/diagnosis/sanfujinka/karada.pdf"
         }
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true, "note": "Reviewer removed the 40 to 60/min normal breathing range from option 2's line, which made 38/min look abnormal (Japanese sources vary), added the 120 to 160/min heart-rate range, and added a Japanese source for the 10 percent weight loss and neonatal menstruation." }
     },
     {
       "id": "115B111",
@@ -139,10 +151,10 @@
           "\"She will be treated wearing an eye mask.\""
         ]
       },
-      "why": "光線療法 (phototherapy) shines light on the skin to change unconjugated bilirubin into a form that dissolves in water and can be excreted. The strong light may harm the retina, so the baby's eyes are covered with an アイマスク (eye mask) during treatment. For the widest exposure of skin she lies naked except for a diaper. Because she is in a 保育器 (incubator) under a stand-type lamp, she is cared for away from her mother's room, so 母児同室 (rooming-in) is interrupted. Breast milk continues.",
+      "why": "光線療法 (phototherapy) shines light on the skin to change unconjugated bilirubin into a form that dissolves in water and can be excreted. The strong light may harm the retina, so the baby's eyes are covered with an アイマスク (eye mask) during treatment. For the widest exposure of skin she lies naked except for a diaper. Treatment in a 保育器 (incubator) under a stand-type lamp usually takes place in the nursery, so 母児同室 (rooming-in) is interrupted. Breastfeeding continues.",
       "each": [
         "Incorrect: Breast milk is continued; good feeding increases stools and urine, which carry bilirubin out. The light is interrupted for feeds, or expressed milk is given.",
-        "Incorrect: An incubator with a stand-type lamp is used in the nursery, so 母児同室 (rooming-in) cannot continue during treatment.",
+        "Incorrect: Treatment in an incubator under a stand-type lamp usually takes place in the nursery, so 母児同室 (rooming-in) is interrupted until the treatment ends.",
         "Incorrect: Clothing blocks the light. The baby is naked except for a diaper so that as much skin as possible is exposed.",
         "Correct: The eyes are covered with an eye mask to protect the retina from the strong light."
       ],
@@ -151,9 +163,17 @@
         {
           "label": "MSD Manual Professional, Japanese edition: 新生児高ビリルビン血症 (how phototherapy makes unconjugated bilirubin excretable)",
           "url": "https://www.msdmanuals.com/ja-jp/professional/19-小児科/新生児における代謝-電解質-および中毒性障害/新生児高ビリルビン血症"
+        },
+        {
+          "label": "板橋中央総合病院 (a general hospital in Tokyo): 入院診療計画書, 新生児黄疸, 光線療法 (baby kept in the nursery; eye mask; diaper only in the incubator; feeding continues during phototherapy)",
+          "url": "https://ims-itabashi.jp/about/criticalpath/shouni_02.pdf"
+        },
+        {
+          "label": "国立病院機構 東京医療センター (NHO Tokyo Medical Center): 新生児黄疸の治療を受ける赤ちゃんの入院中スケジュール (eye mask; rooming-in resumed once bilirubin falls)",
+          "url": "https://tokyo-mc.hosp.go.jp/byouin_koukai/template_R02/cp/0000000787.pdf"
         }
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true, "note": "Reviewer softened the statement that incubator phototherapy is given in the nursery to 'usually', and added two hospital care plans that confirm the eye mask, diaper only, continued feeding and interrupted rooming-in." }
     },
     {
       "id": "115B112",
@@ -167,15 +187,15 @@
           "\"Even if it is painful, let's stop hurting yourself.\""
         ]
       },
-      "why": "A has just said 消えてしまいたい (I want to disappear): this is 希死念慮 (a wish to die). The first step is to receive the feeling as it is, naming the pain behind her words and showing that she has been heard. Such acceptance and empathy make it possible to go on to ask about suicide risk. Persuasion, correction or prohibition, however reasonable, is heard as rejection by a person with ボーダーラインパーソナリティ症 (borderline personality disorder), whose core fear is 見捨てられ (being abandoned).",
+      "why": "A has just said 消えてしまいたい (I want to disappear): this is 希死念慮 (a wish to die). The first step is to receive the feeling as it is, naming the pain behind her words and showing that she has been heard. Such acceptance and empathy make it possible to go on to ask about suicide risk. Persuasion, correction or prohibition, however reasonable, is heard as rejection by a person with ボーダーラインパーソナリティ症 (borderline personality disorder), whose core fear is 見捨てられ不安 (fear of abandonment).",
       "each": [
         "Incorrect: It takes the partner's side and implies A is at fault; she feels criticised, not heard.",
         "Correct: It reflects her pain and her wish to die without judging; this acceptance and empathy lets her go on talking.",
         "Incorrect: It corrects her with a general argument while she is in crisis, and denies her feeling of being abandoned.",
         "Incorrect: Telling her to stop the リストカット (wrist cutting) forbids her way of coping without hearing the distress behind it."
       ],
-      "japan": "The exam now prints the newer Japanese diagnostic names, in which 症 replaces 障害, and gives the older name in 〈 〉: ボーダーラインパーソナリティ症 is the former 境界性パーソナリティ障害. リストカット (wrist cutting) is the everyday word for this form of 自傷行為 (self-harm). 意識清明 means fully conscious.",
-      "check": { "reviewed": false }
+      "japan": "Here the exam prints the newer Japanese name, ボーダーラインパーソナリティ症, with the older 境界性パーソナリティ障害 in 〈 〉. Japanese psychiatry is moving from 障害 to 症 in disorder names, but both are in use: the same paper still writes 心的外傷後ストレス障害 for PTSD. リストカット (wrist cutting) is the everyday word for this form of 自傷行為 (self-harm). 意識清明 means fully conscious.",
+      "check": { "reviewed": true, "note": "Reviewer narrowed the naming note: the exam does not print 症 names throughout (this paper still writes 心的外傷後ストレス障害), so it now says only what this question shows. Also corrected 見捨てられ to 見捨てられ不安 (fear of abandonment)." }
     },
     {
       "id": "115B113",
@@ -190,7 +210,7 @@
           "Tell Ms. A that staff will listen to her at a fixed time during the daytime."
         ]
       },
-      "why": "In ボーダーラインパーソナリティ症 the patient idealises a carer, then rejects that carer when a wish is refused, and may turn staff against one another: 操作 (manipulation). The team keeps one consistent stance with clear limits, 限界設定 (limit setting). It does not give in to demands made late at night, and instead promises a fixed time by day when she will be heard. Nurse B feels to blame, so the nurses share such feelings in a カンファレンス (team conference) and stay united. 2つ選べ means 'choose two'.",
+      "why": "In ボーダーラインパーソナリティ症 the patient may idealise a carer, turn against that carer when a wish is refused, and so divide the staff: スプリッティング (splitting). The team keeps one consistent stance with clear limits, 限界設定 (limit setting). It does not give in to demands made late at night, and instead promises a fixed time by day when she will be heard. Nurse B feels to blame, so the nurses share such feelings in a カンファレンス (team conference) and stay united. 2つ選べ means 'choose two'.",
       "each": [
         "Incorrect: Nurse B's workload is not the cause. Making B more available rewards the demand and deepens A's dependence on one nurse.",
         "Incorrect: Changing the 担当 (nurse in charge) on demand teaches that pressure works, and the pattern repeats with the next nurse.",
@@ -199,7 +219,7 @@
         "Correct: A fixed daytime hour to talk is limit setting: it gives structure and assures A she will be heard, without rejecting her."
       ],
       "japan": "担当看護師 is the nurse assigned to one patient for the stay (a primary nurse); 担当から外す means to take that nurse off the patient. カンファレンス is the ward team's case meeting. 深夜 means late at night; in the three-shift system 深夜勤 is the late-night shift, when few nurses are on duty.",
-      "check": { "reviewed": false }
+      "check": { "reviewed": true, "note": "Reviewer renamed the behaviour described in why (idealising, then turning against a carer and dividing the staff) as スプリッティング (splitting) instead of 操作 (manipulation)." }
     },
     {
       "id": "115B114",
@@ -220,7 +240,7 @@
         "Incorrect: Deliberate exposure to something that recalls trauma is not for a nurse to suggest casually; it can hurt her again.",
         "Correct: Praising her for expressing fear in words, not in behaviour, strengthens a healthier way of coping."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115B115",
@@ -241,14 +261,18 @@
         "Incorrect: 持ち越し効果 (carry-over effect) is drowsiness or unsteadiness the next day, mainly with long-acting hypnotics; his is short-acting, and he reports fear.",
         "Incorrect: Support at work has been arranged, and what stops him is fear of an attack, not the work itself."
       ],
-      "japan": "パニック症〈パニック障害〉: the exam prints the newer Japanese name, with the older one in 〈 〉. Antidepressants (SSRIs) are a standard drug treatment for panic disorder, so 抗うつ薬 in a case does not by itself mean depression. 精神科クリニック is an outpatient psychiatric clinic. 異動 is a transfer to another department inside the same company, decided by the employer.",
+      "japan": "パニック症 is the newer name for パニック障害: 日本精神神経学会 (Japanese Society of Psychiatry and Neurology) proposed 症 in place of 障害 in disorder names, since 障害 also reads as 'disability'. Both names are in use; here the exam adds the older one in 〈 〉. Antidepressants (SSRIs) are a standard drug treatment for panic disorder, so 抗うつ薬 in a case does not by itself mean depression. 精神科クリニック is an outpatient psychiatric clinic. 異動 is a transfer to another department inside the same company, decided by the employer.",
       "refs": [
         {
           "label": "厚生労働省 (Ministry of Health, Labour and Welfare), こころもメンテしよう: 不安障害 (panic attacks, panic disorder and 予期不安, anticipatory anxiety)",
           "url": "https://www.mhlw.go.jp/kokoro/parent/mental/know/know_02.html"
+        },
+        {
+          "label": "日本精神神経学会, paper for the ministry's ICD expert committee, September 2019: これまでの日本精神神経学会での病名検討の経緯 (proposal to replace 障害 with 症, for example パニック障害 to パニック症)",
+          "url": "https://www.mhlw.go.jp/content/10701000/001442302.pdf"
         }
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true, "note": "Reviewer reworded the naming note so it says only what is confirmed (the society's proposal to use 症 for 障害; both names in use) and added a source for it." }
     },
     {
       "id": "115B116",
@@ -269,14 +293,14 @@
         "Incorrect: A peer group may support him, but it does not directly deal with his immediate, concrete problem of boarding the train.",
         "Correct: Rehearsing coping for likely situations builds confidence that he can get through an attack, and supports his own goal."
       ],
-      "japan": "In Japanese cities most company employees commute by train, so fear of trains strikes directly at working life. Avoiding places where an attack might occur is 広場恐怖 (agoraphobia). The ministry's mental health site describes behaviour therapy for a person too anxious to ride trains as increasing little by little what the person can do: going as far as the station, passing the ticket gate, riding one stop.",
+      "japan": "In Japan's large cities many company employees commute by train, so fear of trains strikes directly at working life. Fear and avoidance of places that would be hard to escape if an attack came, such as trains and elevators, is 広場恐怖 (agoraphobia). The ministry's mental health site for families and teachers describes behaviour therapy for a person too anxious to ride trains as increasing little by little what the person can do: going as far as the station, passing the ticket gate, riding one stop.",
       "refs": [
         {
           "label": "厚生労働省 (Ministry of Health, Labour and Welfare), こころもメンテしよう: 不安障害 (behaviour therapy in small steps for a person who cannot ride trains)",
           "url": "https://www.mhlw.go.jp/kokoro/parent/mental/know/know_02.html"
         }
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true, "note": "Reviewer softened 'most employees in Japanese cities commute by train' to many in large cities, and made the definition of 広場恐怖 (agoraphobia) precise." }
     },
     {
       "id": "115B117",
@@ -308,7 +332,7 @@
           "url": "https://www.mhlw.go.jp/content/001305530.pdf"
         }
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115B118",
@@ -336,7 +360,7 @@
           "url": "https://www.mhlw.go.jp/content/10800000/001064197.pdf"
         }
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115B119",
@@ -357,7 +381,7 @@
         "Incorrect: 励ます (to encourage) with a promise nobody can keep is false reassurance, and it destroys trust if the outcome is bad.",
         "Incorrect: On day 3, with her daughter missing, she has no room for new activities; the suggestion brushes her grief aside."
       ],
-      "japan": "A 避難所 (evacuation shelter) is opened by the municipality, typically in a school gymnasium or public hall. When the 災害救助法 (Disaster Relief Act) is applied, relief, which includes setting up shelters and medical care, is carried out by the prefectural governor, who may delegate part of it to mayors. Post-disaster mental health support is called こころのケア; the ministry's site carries the Japanese edition of the WHO guide to サイコロジカル・ファーストエイド (psychological first aid, PFA). 発災 means the moment the disaster struck.",
+      "japan": "A 避難所 (evacuation shelter) is opened by the municipality, typically in a school gymnasium or public hall. When the 災害救助法 (Disaster Relief Act) is applied, relief, which includes setting up shelters and medical care, is carried out by the prefectural governor (or the mayor of a designated city, 救助実施市), who may delegate part of it to municipal mayors. Post-disaster mental health support is called こころのケア; the ministry's site carries the Japanese edition of the WHO guide to サイコロジカル・ファーストエイド (psychological first aid, PFA). 発災 means the moment the disaster struck.",
       "refs": [
         {
           "label": "WHO: 心理的応急処置 (サイコロジカル・ファーストエイド: PFA) フィールド・ガイド, Japanese edition hosted by 厚生労働省 (help with basic needs; do not judge feelings or give promises that cannot be kept)",
@@ -368,7 +392,7 @@
           "url": "https://www.bousai.go.jp/taisaku/kyuujo/pdf/siryo1-1.pdf"
         }
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true, "note": "Reviewer added that a designated city (救助実施市) may itself carry out relief under the Disaster Relief Act, as the Cabinet Office overview states." }
     },
     {
       "id": "115B120",
@@ -396,7 +420,7 @@
           "url": "https://www.mhlw.go.jp/content/000805675.pdf"
         }
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     }
   ],
   "scenarios": [
