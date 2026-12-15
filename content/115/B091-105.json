@@ -19,7 +19,7 @@
         "Incorrect: Buying whatever she likes ignores the salt control needed in hypertension and heart failure; she chooses, but within her diet.",
         "Incorrect: She can walk and has no dyspnea in daily life; a 車椅子 (wheelchair) would take away activity she can still do."
       ],
-      "japan": "サービス担当者会議 (service providers' meeting, care conference): in 介護保険 (long-term care insurance) the 介護支援専門員 (care manager) brings together the user, the family and every service provider when the care plan is made or changed. 訪問介護員 (home care workers, often called ホームヘルパー) are care staff, not nurses. In the ministry's classification of home-help work, going to the shop with the user so that she chooses the goods herself is 身体介護 (personal care) of the kind called 自立生活支援・重度化防止のための見守り的援助 (watchful assistance for independent living and prevention of decline); shopping done for her is 生活援助 (housework assistance).",
+      "japan": "サービス担当者会議 (service providers' meeting, care conference): in 介護保険 (long-term care insurance) the 介護支援専門員 (care manager) calls together the user, the family and the providers of the services in the plan when the care plan is made or changed. 訪問介護員 (home care workers, often called ホームヘルパー) are care staff, not nurses. In the ministry's list of home-help tasks, walking beside the user so that she does not fall, and helping her get to the shop so that she can choose the goods herself, are 身体介護 (personal care) of the kind called 自立生活支援・重度化防止のための見守り的援助 (watchful assistance for independent living and prevention of decline); shopping done for her is 生活援助 (housework assistance).",
       "refs": [
         {
           "label": "厚生労働省 老振発0330第2号「訪問介護におけるサービス行為ごとの区分等について」の一部改正について (平成30年3月30日)",
@@ -27,7 +27,8 @@
         }
       ],
       "check": {
-        "reviewed": false
+        "reviewed": true,
+        "note": "japan: the shopping example now matches the ministry's list (walking beside her, helping her get to the shop to choose goods herself), and the meeting is said to gather the providers in the plan, not every provider."
       }
     },
     {
@@ -57,7 +58,7 @@
         }
       ],
       "check": {
-        "reviewed": false
+        "reviewed": true
       }
     },
     {
@@ -87,7 +88,7 @@
         }
       ],
       "check": {
-        "reviewed": false
+        "reviewed": true
       }
     },
     {
@@ -109,7 +110,7 @@
         "Incorrect: Ultrasound examines the gas-filled bowel poorly; it is used to look for liver metastases and the like.",
         "Incorrect: Contrast CT assesses spread to lymph nodes, liver and lungs once cancer is found; it cannot confirm a small mucosal lesion."
       ],
-      "japan": "大腸がん検診 (colorectal cancer screening): the national guideline for cancer screening by municipalities sets it for people aged 40 and over, once a year, by 問診 (interview) and 便潜血検査 (fecal occult blood test, immunochemical method). Everyone judged 要精検 (detailed examination required) is to be told always to have the 精密検査; the guideline itself notes that fewer people go on to the detailed examination after colorectal screening than after other cancer screenings, which is exactly Mr. A's story. Many workplaces offer the same test with the annual 健康診断 (health checkup), as here.",
+      "japan": "大腸がん検診 (colorectal cancer screening): the national guideline for cancer screening by municipalities sets it for people aged 40 and over, once a year, by 問診 (interview) and 便潜血検査 (fecal occult blood test, immunochemical method). Because fewer people go on to the 精密検査 (detailed examination) after colorectal screening than after other cancer screenings, the guideline tells municipalities to make sure everyone screened knows that a 要精検 (detailed examination required) result must always be followed by it: exactly Mr. A's story. Many workplaces offer the same test with the annual 健康診断 (health checkup), as here.",
       "refs": [
         {
           "label": "厚生労働省 がん予防重点健康教育及びがん検診実施のための指針",
@@ -117,7 +118,8 @@
         }
       ],
       "check": {
-        "reviewed": false
+        "reviewed": true,
+        "note": "Screening rules confirmed against the current 指針 (40 and over, yearly, 問診 and immunochemical 便潜血検査); the 要精検 sentence in japan reworded to match what the 指針 actually says."
       }
     },
     {
@@ -140,7 +142,7 @@
         "Correct: In the pneumoperitoneum method carbon dioxide is blown into the abdominal cavity to create a working space."
       ],
       "check": {
-        "reviewed": false
+        "reviewed": true
       }
     },
     {
@@ -162,9 +164,20 @@
         "Incorrect: His BMI is about 22, within the normal range, and protein and albumin are good; losing weight is not needed.",
         "Incorrect: Hypoglycemia after meals is late dumping syndrome, seen after gastrectomy; his stomach has not been operated on."
       ],
-      "japan": "BMI in Japan: the 日本肥満学会 (Japan Society for the Study of Obesity) calls 18.5 to under 25 普通体重 (normal weight) and 25 or more 肥満 (obesity), a lower line than the WHO's 30. 粥食 (rice-gruel diet) is the usual step between liquids and ordinary rice in Japanese hospitals after bowel surgery: 流動食 (liquid diet), then gruels of increasing thickness such as 五分粥 and 全粥, then 常食 (regular diet).",
+      "japan": "BMI in Japan: the 日本肥満学会 (Japan Society for the Study of Obesity) calls 18.5 to under 25 普通体重 (normal weight) and 25 or more 肥満 (obesity); the WHO calls 25 or more overweight and keeps obesity for 30 or more. 粥食 (rice-gruel diet) is a stage of the stepped diet Japanese hospitals use after bowel surgery: 流動食 (liquid diet), then 三分粥, 五分粥 and 七分粥 (rice gruel mixed with 7, 5 or 3 parts in 10 of 重湯, thin rice water), then 全粥 (full rice gruel), then 常食 (regular diet). The steps and their names vary by hospital.",
+      "refs": [
+        {
+          "label": "厚生労働省 e-ヘルスネット BMIチェックツール (肥満度分類、日本肥満学会 肥満症診療ガイドライン2022による)",
+          "url": "https://kennet.mhlw.go.jp/information/information/metabolic/bmi_check.html"
+        },
+        {
+          "label": "WHO Fact sheet: Obesity and overweight",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight"
+        }
+      ],
       "check": {
-        "reviewed": false
+        "reviewed": true,
+        "note": "japan: BMI cut-offs confirmed (JASSO 25, WHO 25 overweight and 30 obesity, now stated exactly) with refs added; the gruel steps 三分粥 to 全粥 are now glossed and said to vary by hospital."
       }
     },
     {
@@ -186,9 +199,10 @@
         "Correct: Seaweeds such as kelp are very rich in iodine, which blocks uptake of the radioactive iodine and falsifies the result.",
         "Incorrect: 緑黄色野菜 (green and yellow vegetables) are low in iodine and are not restricted for this test."
       ],
-      "japan": "Basedow病 (Basedow disease) is the usual Japanese name for what English-language textbooks call Graves disease. The Japanese diet is unusually rich in iodine because of seaweed: 昆布 (kelp), わかめ (wakame), ひじき (hijiki), のり (nori). Iodine also hides in 昆布だし (kelp stock), which is in miso soup, noodle broth and many seasonings, so patients are told to check stocks and processed foods as well. Other sources are povidone-iodine gargle (うがい薬), widely used in Japan, and iodinated contrast media. The hospital tells the patient how long before the test the restriction starts.",
+      "japan": "Basedow病 (Basedow disease) is the usual Japanese name for what English-language textbooks call Graves disease. The Japanese diet is unusually rich in iodine because of seaweed: 昆布 (kelp), わかめ (wakame), ひじき (hijiki), のり (nori). Iodine also hides in 昆布だし (kelp stock), which is in miso soup, noodle broth and many seasonings, so patients are told to check stocks and processed foods as well. Other sources are povidone-iodine うがい薬 (gargle), widely used in Japan, and iodinated contrast media. The hospital tells the patient how long before the test the restriction starts.",
       "check": {
-        "reviewed": false
+        "reviewed": true,
+        "note": "japan: うがい薬 means gargle in general, so it is now glossed as gargle with povidone-iodine named separately."
       }
     },
     {
@@ -218,14 +232,14 @@
         }
       ],
       "check": {
-        "reviewed": false
+        "reviewed": true
       }
     },
     {
       "id": "115B099",
       "subject": "seijin",
       "en": {
-        "stem": "At the outpatient visit 2 weeks later, Ms. A told of her feelings: \"The more I learn about Basedow disease, the more frightened I have become. They say the eyes can even bulge out. Lately my legs often cramp and I have not been able to play tennis either. I have got a job, but I wonder whether I will be able to work. I am also worried about whether I will be able to marry and become pregnant in the future.\"\nWhich is appropriate as the nurse's reply?",
+        "stem": "At the outpatient visit 2 weeks later, Ms. A told of her feelings: \"The more I learn about Basedow disease, the more frightened I have become. They say the eyes can even bulge out. Lately my legs often cramp and I have not been able to play tennis either. I have a job lined up, but I wonder whether I will be able to work. I am also worried about whether I will be able to marry and become pregnant in the future.\"\nWhich is appropriate as the nurse's reply?",
         "options": [
           "\"You need to recuperate at home.\"",
           "\"Your eyes will not bulge out.\"",
@@ -242,7 +256,8 @@
       ],
       "japan": "Japanese textbooks teach the three classic signs of Basedow disease as メルゼブルグの三徴 (Merseburg triad): 甲状腺腫 (goiter), 眼球突出 (exophthalmos) and 頻脈 (tachycardia). 眼球突出 is the technical word for what Ms. A calls 眼が出る.",
       "check": {
-        "reviewed": false
+        "reviewed": true,
+        "note": "Stem: 就職が決まった (she is still a student) is now 'I have a job lined up'. Merseburg triad confirmed."
       }
     },
     {
@@ -265,7 +280,7 @@
         "Incorrect: With a visual field defect alone, patients usually notice the loss and compensate by turning the head; she shows no such awareness."
       ],
       "check": {
-        "reviewed": false
+        "reviewed": true
       }
     },
     {
@@ -289,7 +304,7 @@
       ],
       "japan": "頑張って and 頑張りましょう are the everyday Japanese words of encouragement, and a nurse new to Japan will hear and want to use them constantly. Japanese nursing education teaches caution with them: to a patient who is depressed, exhausted or already doing all she can, they can sound like a demand for more effort. In exam questions like this one, an option that simply urges such a patient to 頑張る is usually a wrong one.",
       "check": {
-        "reviewed": false
+        "reviewed": true
       }
     },
     {
@@ -321,7 +336,7 @@
         }
       ],
       "check": {
-        "reviewed": false
+        "reviewed": true
       }
     },
     {
@@ -343,7 +358,7 @@
         "Correct: An open question lets her say what dying in her own way means, so that care can follow her wishes.",
         "Incorrect: Telling her the family will be sad blames her for speaking and silences her feelings."
       ],
-      "japan": "介護老人福祉施設 is the long-term care insurance name for a 特別養護老人ホーム (special nursing home, 特養 for short): a place to live for older people who need care; since 2015 new residents are in principle at 要介護3 (care level 3) or higher. Dying there under the facility's care is called 看取り (end-of-life care, literally watching over a person to the end) and is paid for in the fee schedule as 看取り介護加算. The ministry's guideline 人生の最終段階における医療・ケアの決定プロセスに関するガイドライン (guideline on the decision-making process for medical and other care in the final stage of life, revised 2018) makes the person's own decision the basis and asks for repeated talks with family and the care team. The ministry gave this process, ACP, the nickname 人生会議 (life conference).",
+      "japan": "介護老人福祉施設 is the long-term care insurance name for a 特別養護老人ホーム (special nursing home, 特養 for short): a place to live for older people who need care; since 2015 new residents are in principle at 要介護3 (care level 3) or higher. Dying there under the facility's care is called 看取り (end-of-life care, literally watching over a person to the end) and is paid for in the fee schedule as 看取り介護加算. The ministry's guideline 人生の最終段階における医療・ケアの決定プロセスに関するガイドライン (guideline on the decision-making process for medical and other care in the final stage of life, revised 2018) makes the person's own decision the basis and asks for repeated talks with family and the care team. In 2018 the ministry gave ACP (advance care planning) the Japanese nickname 人生会議 (literally 'life meeting'; this is a translation, not an official English name).",
       "refs": [
         {
           "label": "厚生労働省 人生の最終段階における医療・ケアの決定プロセスに関するガイドライン 解説編 (平成30年3月改訂)",
@@ -354,12 +369,17 @@
           "url": "https://www.mhlw.go.jp/stf/newpage_02783.html"
         },
         {
+          "label": "厚生労働省 フォトレポート ACP（アドバンス・ケア・プランニング）の愛称を「人生会議」に決定 (2018年11月30日)",
+          "url": "https://www.mhlw.go.jp/photo/2018/11/ph1130-02.html"
+        },
+        {
           "label": "厚生労働省 社保審介護給付費分科会 第221回 (令和5年8月7日) 資料1 介護老人福祉施設",
           "url": "https://www.mhlw.go.jp/content/12300000/001131787.pdf"
         }
       ],
       "check": {
-        "reviewed": false
+        "reviewed": true,
+        "note": "japan: 'life conference' was the writer's own English for 人生会議; it is now marked as a literal translation (no official English name was found), and the 2018 naming is cited."
       }
     },
     {
@@ -371,7 +391,7 @@
           "\"She does not feel anything any more.\"",
           "\"I will tell you about the course from now on.\"",
           "\"Her condition is unstable, so the care will be done by the staff.\"",
-          "\"From now on, the family must not take their eyes off her.\""
+          "\"From now on, please, the family, do not take your eyes off her.\""
         ]
       },
       "why": "The family are frightened because they do not know what the changes mean or what comes next. Eating almost nothing, less urine, less movement and 傾眠 (somnolence, drowsiness) are the expected course of 老衰 (senility, dying of old age), not signs of suffering. Explaining これからの経過 (the course from now on), that is, what changes to expect and what they mean, answers both of their questions, lets them prepare, and makes it possible for them to stay with her and take part in her care. Supporting the family in this way is part of 看取り (end-of-life care).",
@@ -379,17 +399,22 @@
         "Incorrect: Saying she feels nothing is unfounded and dismissive; hearing is thought to remain late, and families are encouraged to speak to her.",
         "Correct: Knowing what to expect eases the family's fear and helps them decide how to spend the remaining time with her.",
         "Incorrect: This shuts the family out; they may stay, touch her and join in simple care if they wish.",
-        "Incorrect: Ordering them never to look away loads them with duty and guilt; observing her condition is the staff's work."
+        "Incorrect: Asking them never to look away loads them with duty and guilt; observing her condition is the staff's work."
       ],
-      "japan": "老衰 (senility, death from old age without another disease to name) is written on death certificates in Japan and is counted as a cause of death. In the 2024 人口動態統計 (vital statistics, final figures) it ranked third, after 悪性新生物 (malignant neoplasms) and 心疾患 (heart disease). The order of the leading causes of death is a regular exam topic.",
+      "japan": "老衰 (senility, death from old age without another disease to name) is written on death certificates in Japan and is counted as a cause of death. In the 2025 人口動態統計 (vital statistics, final figures, published in 2026) it ranked third, after 悪性新生物 (malignant neoplasms) and 心疾患 (heart disease), as it did in 2024. The order of the leading causes of death is a regular exam topic.",
       "refs": [
+        {
+          "label": "厚生労働省 令和7(2025)年人口動態統計(確定数)の概況",
+          "url": "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/kakutei25/dl/05_gaikyouR07.pdf"
+        },
         {
           "label": "厚生労働省 令和6年(2024)人口動態統計(確定数)の概況",
           "url": "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/kakutei24/dl/15_gaikyouR06.pdf"
         }
       ],
       "check": {
-        "reviewed": false
+        "reviewed": true,
+        "note": "japan: cause-of-death ranking brought up to the 2025 final figures (老衰 still third) with that ref added; option 4 now keeps the polite request (ください) instead of 'must not'."
       }
     },
     {
@@ -401,7 +426,7 @@
           "Give a foot bath.",
           "Perform suctioning of the oral cavity.",
           "Prepare for cardiopulmonary resuscitation.",
-          "Arrange her room so that she can spend the time with her family."
+          "Arrange her room so that she can spend time with her family."
         ]
       },
       "why": "下顎呼吸 (mandibular breathing, the jaw dropping with each breath), 四肢の冷感 (cold limbs), cyanosis and 喘鳴 (noisy, rattling breathing) in a deep coma mean that death is very close. Ms. A and her family chose 看取り (end-of-life care) in the facility without life-prolonging measures, so the nurse's task now is to protect the farewell: a quiet, private room where the family can sit close, touch her and talk to her. 最も適切 (most appropriate) asks for the priority. Procedures that cannot change the course and may disturb her are set aside.",
@@ -411,9 +436,16 @@
         "Incorrect: 心肺蘇生 (cardiopulmonary resuscitation) goes against her wish and the family's agreement to have no life-prolonging measures.",
         "Correct: A calm, private space lets the family be with her at the moment of death, as she wished."
       ],
-      "japan": "The rattling breath of the last hours is called 死前喘鳴 (death rattle) in Japanese palliative care. In Japan death is confirmed and the 死亡診断書 (death certificate) written by a physician. A 介護老人福祉施設 (special nursing home) is a place to live, not a hospital: its doctor, the 配置医師 (facility physician), is usually not on site at all hours and is called when death is near or has occurred. This is why the family's agreement and the plan for the last hours are settled in advance.",
+      "japan": "The rattling breath of the last hours is called 死前喘鳴 (death rattle) in Japanese palliative care. In Japan death is confirmed and the 死亡診断書 (death certificate) written by a physician. A 介護老人福祉施設 (special nursing home) is a place to live, not a hospital: it must have a 配置医師 (facility physician), but not necessarily a full-time one, so there are often times when no doctor is on site; the doctor is then reached on call, or another doctor is called. This is why the family's agreement and the plan for the last hours are settled in advance.",
+      "refs": [
+        {
+          "label": "厚生労働省 社保審介護給付費分科会 第221回 (令和5年8月7日) 資料1 介護老人福祉施設",
+          "url": "https://www.mhlw.go.jp/content/12300000/001131787.pdf"
+        }
+      ],
       "check": {
-        "reviewed": false
+        "reviewed": true,
+        "note": "japan: the 配置医師 statement softened to what the ministry's material says (required but not necessarily full-time, so often absent; reached on call) and cited; option 4 drops an added 'the'."
       }
     }
   ],
