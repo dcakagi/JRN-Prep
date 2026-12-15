@@ -102,9 +102,9 @@ export function QuestionView({ q, scenario, mode, given, onGiven, onDone, after 
       <header className="q-head">
         <span className="q-name" lang="ja">{questionName(q.id)}</span>
         <span className={`badge sec-${q.section}`} lang="ja" title={sectionName(q.section)[1]}>{sectionName(q.section)[0].replace('問題', '')}</span>
-        {sub && mode === 'practice' && <span className="muted small" lang="ja" title={sub[1]}>{sub[0]}</span>}
         <button className="star" onClick={() => s.star(q.id, !starred)} aria-pressed={starred} aria-label={starred ? 'Remove the star' : 'Star this question'}>{starred ? '★' : '☆'}</button>
       </header>
+      {sub && mode === 'practice' && <p className="small muted subject"><span lang="ja">{sub[0]}</span> · {sub[1]}</p>}
       {rec && mode === 'practice' && !answered && <p className="small muted last">Answered {rec.n} {rec.n === 1 ? 'time' : 'times'}; last time {rec.right === null ? 'not marked' : rec.right ? 'right' : 'wrong'}.</p>}
 
       {scenario && (

@@ -14,19 +14,29 @@ export function Rich({ text, spans, figs, tap = true, mark, ruby }: { text: stri
   const mode = ruby ?? s.settings.furi
   const known = s.settings.known
   const nodes = useMemo(() => {
-    // where the text is cut: at the ends of words, of furigana, of what is marked, at figures and line breaks
-    const cuts = new Set<number>([0, p.text.length])
-    for (const r of p.ruby) { cuts.add(r.at); cuts.add(r.at + r.len) }
-    for (const w of spans ?? []) { cuts.add(w[0]); cuts.add(w[0] + w[1]) }
-    for (const g of p.gloss) cuts.add(g.at + g.len)
-    for (const f of p.figs) cuts.add(f.at)
-    if (mark) { cuts.add(mark[0]); cuts.add(mark[1]) }
+    const spanOf = (i: number) => spans?.find(w => i >= w[0] && i < w[0] + w[1])
+    // Readings of neighbouring kanji of one word are shown as one, over the whole of it (点滴静脈内注射 てんてき…),
+    // as Japanese books set them: one reading per kanji spreads the kanji apart wherever a reading is longer than
+    // two kana. A group ends where a word, an English term or a mark begins or ends, and after six kanji.
+    const hard = new Set<number>()
+    for (const w of spans ?? []) { hard.add(w[0]); hard.add(w[0] + w[1]) }
+    for (const g of p.gloss) { hard.add(g.at); hard.add(g.at + g.len) }
+    for (const f of p.figs) hard.add(f.at)
+    if (mark) { hard.add(mark[0]); hard.add(mark[1]) }
+    const groups: { at: number; len: number; rt: string }[] = []
+    for (const r of [...p.ruby].sort((a, b) => a.at - b.at)) {
+      const last = groups[groups.length - 1]
+      if (last && last.at + last.len === r.at && !hard.has(r.at) && last.len + r.len <= 6 && spanOf(last.at) === spanOf(r.at)) { last.len += r.len; last.rt += r.rt }
+      else groups.push({ ...r })
+    }
+    // where the text is cut: at the ends of words, of readings, of what is marked, at figures and line breaks
+    const cuts = new Set<number>([0, p.text.length, ...hard])
+    for (const r of groups) { cuts.add(r.at); cuts.add(r.at + r.len) }
     for (let i = p.text.indexOf('\n'); i >= 0; i = p.text.indexOf('\n', i + 1)) { cuts.add(i); cuts.add(i + 1) }
     // never inside what one reading stands over
-    for (const r of p.ruby) for (let i = r.at + 1; i < r.at + r.len; i++) cuts.delete(i)
+    for (const r of groups) for (let i = r.at + 1; i < r.at + r.len; i++) cuts.delete(i)
     const at = [...cuts].filter(c => c >= 0 && c <= p.text.length).sort((a, b) => a - b)
-    const rubyAt = new Map(p.ruby.map(r => [r.at, r]))
-    const spanOf = (i: number) => spans?.find(w => i >= w[0] && i < w[0] + w[1])
+    const rubyAt = new Map(groups.map(r => [r.at, r]))
     const out: ReactNode[] = []
     let word: { span: Span; kids: ReactNode[] } | undefined
     const flush = () => {
@@ -47,7 +57,9 @@ export function Rich({ text, spans, figs, tap = true, mark, ruby }: { text: stri
         const r = rubyAt.get(a)
         const easy = span !== undefined && known > 0 && +s.index.vocab.l[span[2]] >= known
         const show = r && (mode === 'all' || (mode === 'level' && !easy))
-        let node: ReactNode = show ? <ruby key={a}>{piece}<rt>{r.rt}</rt></ruby> : piece
+        // a reading wider than what it stands over is set smaller, as the printed exam sets it, not spread out
+        const fit = r ? Math.max(0.36, Math.min(0.5, [...piece].length / [...r.rt].length)) : 0.5
+        let node: ReactNode = show ? <ruby key={a}>{piece}<rt style={fit < 0.5 ? { fontSize: `${fit.toFixed(2)}em` } : undefined}>{r.rt}</rt></ruby> : piece
         if (mark && a >= mark[0] && b <= mark[1]) node = <mark key={`m${a}`}>{node}</mark>
         if (span) {
           if (word && word.span !== span) flush()

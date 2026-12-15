@@ -87,6 +87,10 @@ export function Cards() {
           {v.r[row] && <p className="reading" lang="ja">{v.r[row]}</p>}
           <p className="meaning">{v.g[row]}</p>
           <p className="small muted"><span className={`src src-${v.k[row]}`}>{SOURCE[v.k[row] as keyof typeof SOURCE]}</span>{level > 0 && <> · <span className={`badge n${level}`}>{levelName(level)}</span></>} · in the exam {v.n[row]} {v.n[row] === 1 ? 'time' : 'times'}</p>
+          <div className="grade">
+            <button onClick={() => grade(false)}>Did not know <kbd>1</kbd></button>
+            <button className="go" onClick={() => grade(true)}>Knew it <kbd>2</kbd></button>
+          </div>
           {d && d.ex.length > 0 && (
             <ul className="examples">
               {d.ex.slice(0, 2).map((x, i) => <li key={i}>
@@ -96,10 +100,6 @@ export function Cards() {
               </li>)}
             </ul>
           )}
-          <div className="after">
-            <button onClick={() => grade(false)}>Did not know <kbd>1</kbd></button>
-            <button className="go" onClick={() => grade(true)}>Knew it <kbd>2</kbd></button>
-          </div>
           <div className="buttons">
             <button className="linkish" onClick={() => openWord(row)}>All of this word</button>
             <button className="linkish" onClick={() => { void s.hide(ask.id, true).then(() => setTurn(t => t + 1)) }}>I know this: never ask</button>

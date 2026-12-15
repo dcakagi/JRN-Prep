@@ -112,10 +112,11 @@ select, input[type="search"], textarea { border: 1px solid var(--line); backgrou
 .q-head { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; }
 .q-name { font-weight: 600; }
 .star { margin-left: auto; border: 0; background: none; font-size: 1.3rem; line-height: 1; padding: .2rem .4rem; color: var(--warn); }
-.last { margin: .2rem 0 0; }
+.last, .subject { margin: .15rem 0 0; }
 .scenario { background: var(--soft); border-radius: .7rem; padding: .6rem .9rem; margin: .8rem 0; }
 .scenario summary { cursor: pointer; color: var(--muted); font-size: .875rem; }
 .passage, .stem { font-size: 1.12rem; line-height: 2.15; margin: .5rem 0; overflow-wrap: anywhere; }
+.furi ruby { ruby-align: center; }
 .furi rt { font-size: .5em; color: var(--muted); user-select: none; font-weight: 400; }
 .furi mark { background: none; color: var(--accent); font-weight: 700; }
 .furi .w { cursor: pointer; border-radius: .2rem; text-decoration: underline dotted color-mix(in srgb, var(--muted) 55%, transparent); text-underline-offset: .3em; text-decoration-thickness: 1px; }
@@ -159,7 +160,7 @@ select, input[type="search"], textarea { border: 1px solid var(--line); backgrou
 .unofficial { margin-top: 1.2rem; }
 .chips { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: .4rem; }
 .chips button { display: flex; align-items: baseline; gap: .45rem; padding: .3rem .6rem; text-align: left; max-width: 100%; }
-.chips .f { font-size: 1.05rem; } .chips .r { color: var(--muted); font-size: .8rem; } .chips .g { color: var(--muted); font-size: .82rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 14rem; }
+.chips .f { font-size: 1.05rem; white-space: nowrap; } .chips .r { color: var(--muted); font-size: .8rem; } .chips .g { color: var(--muted); font-size: .82rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 14rem; }
 .note { width: 100%; margin-top: .5rem; }
 /* the way on: kept in sight under a long explanation */
 .after {
@@ -167,8 +168,8 @@ select, input[type="search"], textarea { border: 1px solid var(--line); backgrou
   margin: 1rem -1.2rem -1.1rem; padding: .6rem 1.2rem calc(.7rem + env(safe-area-inset-bottom));
   background: var(--panel); border-top: 1px solid var(--line); border-radius: 0 0 .9rem .9rem;
 }
-.card .after { justify-content: center; margin-bottom: 0; border-radius: 0; }
-.card .after button { flex: 1 1 9rem; max-width: 16rem; }
+.grade { display: flex; justify-content: center; gap: .6rem; margin: 1rem 0 .4rem; }
+.grade button { flex: 1 1 9rem; max-width: 16rem; white-space: nowrap; padding: .75rem 1rem; }
 
 /* a word card */
 .prompt { font-size: clamp(2.2rem, 10vw, 3.4rem); line-height: 1.3; text-align: center; margin: 1.2rem 0 .6rem; font-weight: 500; overflow-wrap: anywhere; }
@@ -206,7 +207,7 @@ select, input[type="search"], textarea { border: 1px solid var(--line); backgrou
 .rows { list-style: none; padding: 0; margin: .4rem 0; border-top: 1px solid var(--line); }
 .rows li { border-bottom: 1px solid var(--line); }
 .rows a, .rows button {
-  display: flex; align-items: baseline; gap: .7rem; width: 100%; text-align: left; padding: .5rem .2rem; border: 0; border-radius: .3rem;
+  display: flex; align-items: baseline; gap: .2rem .7rem; width: 100%; text-align: left; padding: .45rem .2rem; border: 0; border-radius: .3rem;
   background: none; color: inherit; text-decoration: none; justify-content: space-between;
 }
 .rows a:hover, .rows button:hover { background: var(--soft); }
@@ -216,8 +217,8 @@ select, input[type="search"], textarea { border: 1px solid var(--line); backgrou
 .qlist .name { flex: none; width: 4.2rem; font-size: .875rem; color: var(--muted); }
 .qlist .line { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .wlist button { justify-content: flex-start; flex-wrap: wrap; }
-.wlist .f { font-size: 1.12rem; min-width: 5.5rem; }
-.wlist .r { color: var(--muted); font-size: .85rem; min-width: 5rem; }
+.wlist .f { font-size: 1.12rem; }
+.wlist .r { color: var(--muted); font-size: .85rem; }
 .wlist .g { flex: 1 1 12rem; min-width: 0; }
 .wlist .n { margin-left: auto; }
 .tabs { display: flex; gap: .2rem; margin-bottom: .8rem; border-bottom: 1px solid var(--line); }
