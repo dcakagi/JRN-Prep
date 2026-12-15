@@ -1,0 +1,20 @@
+{
+  "115": {
+    "name": "第115回看護師国家試験",
+    "date": "2026-02-15",
+    "page": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp260424-03_04_05.html",
+    "results": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken03_04_05/about.html",
+    "files": {
+      "A": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-05a_01.pdf",
+      "A-ruby": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-05b_01.pdf",
+      "A-booklet": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-05a_02.pdf",
+      "B": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-05c_01.pdf",
+      "B-ruby": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-05d_01.pdf",
+      "key": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/dl/tp260424-05seitou.pdf",
+      "notice-1": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken03_04_05/dl/kangoshi_am32.pdf",
+      "notice-2": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken03_04_05/dl/kangoshi_am80.pdf"
+    },
+    "booklet": { "A": { "1": [4, 5] } },
+    "pass": { "hisshu": [40, 50], "rest": [166, 249] }
+  }
+}
