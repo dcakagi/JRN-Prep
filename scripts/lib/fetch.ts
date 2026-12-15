@@ -14,6 +14,7 @@ export function fetchAll(sources: Record<string, Source>, dir: string): Record<s
   const lock: Record<string, Locked> = {}
   for (const [key, s] of Object.entries(sources)) {
     const to = path.join(dir, s.file)
+    mkdirSync(path.dirname(to), { recursive: true })
     if (!existsSync(to) || statSync(to).size === 0) {
       console.log(`  fetching ${s.file}`)
       execFileSync('curl', ['-fsSL', '--retry', '3', '--max-time', '900', '-o', to, s.url], { stdio: ['ignore', 'inherit', 'inherit'] })

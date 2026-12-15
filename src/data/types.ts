@@ -92,15 +92,21 @@ export type PaperFile = { exam: number; paper: 'A' | 'B'; scenarios: Scenario[];
  * k: where its meaning is from: e the exam's own English, j JMdict, o another cited source.
  * t: 1 for a word of the questions' own wording (どれか, 適切, 2つ選べ), counted in the stems' last sentences. */
 export type VocabIndex = { id: string[]; f: string[]; r: string[]; g: string[]; l: string; n: number[]; k: string; t: string }
-/** More of a word: all its senses (JMdict's, with part of speech and notes), the exam's English if it prints any,
- * where the meaning is from, example sentences from the exam, and the questions it is in. */
+/** More of a word: all its senses (JMdict's, with part of speech and notes; `main` is the one the short meaning is
+ * from), the exam's English if it prints any, where the meaning is from, sentences of the exam that have the word
+ * (each with the question it is from, where in that question, and its English where this site has one), and the
+ * questions it is in. */
 export type VocabDetail = {
   s: { p: string; g: string[]; n?: string }[]
+  main?: number
   en?: string
   src: { name: string; url?: string }
-  ex: [rich: string, qid: string][]
+  ex: Example[]
   q: string[]
 }
+/** part: 0 for the question's text, 1 and up for an option, −1 for its scenario. from, to: the word in `rich`'s
+ * plain text. */
+export type Example = { rich: string; q: string; part: number; from: number; to: number; en?: string }
 export const VOCAB_CHUNK = 200
 
 export type ExamInfo = Pick<Official, 'exam' | 'name' | 'date' | 'page' | 'results' | 'pass'> & { count: number; written: number }

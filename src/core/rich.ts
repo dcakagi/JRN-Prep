@@ -87,3 +87,13 @@ export function build(p: Parsed): string {
   marks(p.text.length)
   return out
 }
+
+/** A stretch of a text, text[from, to), with the marks that lie wholly inside it; figures are left out. */
+export function slice(p: Parsed, from: number, to: number): Parsed {
+  return {
+    text: p.text.slice(from, to),
+    ruby: p.ruby.filter(r => r.at >= from && r.at + r.len <= to).map(r => ({ ...r, at: r.at - from })),
+    gloss: p.gloss.filter(g => g.at >= from && g.at + g.len <= to).map(g => ({ ...g, at: g.at - from })),
+    figs: [],
+  }
+}
