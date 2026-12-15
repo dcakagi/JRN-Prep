@@ -58,7 +58,7 @@ export function WordSheet({ row, onClose }: { row: number; onClose: () => void }
           {d.s.length > 0 && <>
             <h2>All senses (JMdict)</h2>
             <ol className="senses">
-              {d.s.map((x, i) => <li key={i} className={i === d.main && d.s.length > 1 ? 'main' : undefined}>
+              {d.s.map((x, i) => <li key={i} className={d.main?.includes(i) && d.s.length > 1 ? 'main' : undefined}>
                 {x.g.join('; ')}
                 <span className="tag"> {[posWords(x.p), x.n].filter(Boolean).join(' · ')}</span>
               </li>)}

@@ -92,13 +92,13 @@ export type PaperFile = { exam: number; paper: 'A' | 'B'; scenarios: Scenario[];
  * k: where its meaning is from: e the exam's own English, j JMdict, o another cited source.
  * t: 1 for a word of the questions' own wording (どれか, 適切, 2つ選べ), counted in the stems' last sentences. */
 export type VocabIndex = { id: string[]; f: string[]; r: string[]; g: string[]; l: string; n: number[]; k: string; t: string }
-/** More of a word: all its senses (JMdict's, with part of speech and notes; `main` is the one the short meaning is
+/** More of a word: all its senses (JMdict's, with part of speech and notes; `main`: those the short meaning is
  * from), the exam's English if it prints any, where the meaning is from, sentences of the exam that have the word
  * (each with the question it is from, where in that question, and its English where this site has one), and the
  * questions it is in. */
 export type VocabDetail = {
   s: { p: string; g: string[]; n?: string }[]
-  main?: number
+  main?: number[]
   en?: string
   src: { name: string; url?: string }
   ex: Example[]

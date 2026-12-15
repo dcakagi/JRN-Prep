@@ -38,16 +38,22 @@ const few = (sense: JSense, most: number, room: number) => {
   return out.join('; ')
 }
 
-/** A word's short meaning, all of it JMdict's words: the first glosses of its first sense (or of the sense named
- * for it), and after "·" the first of its medical sense where that is another. */
-export function shortGloss(senses: JSense[], main?: number): { g: string; main: number } {
-  const m = main ?? 0
-  let g = few(senses[m], 3, 42)
-  if (main === undefined) {
-    const med = senses.findIndex(s => s.field.some(f => MEDICAL.has(f)))
-    if (med > 0) g += ` · ${few(senses[med], 2, 30)}`
+/** A word's short meaning, all of it JMdict's words: the first glosses of its first sense, and after "·" the first
+ * of its medical sense where that is another. Where the senses that fit the exam are named for the word
+ * (data/overrides/senses.json), those, in that order. */
+export type SenseChoice = number | number[] | { s: number[]; n: number }
+export function shortGloss(senses: JSense[], main?: SenseChoice): { g: string; main: number[] } {
+  if (main !== undefined) {
+    // { s, n }: the senses, and at most n glosses of the first (体位: "posture; (body) position", not the third)
+    const list = typeof main === 'number' ? [main] : Array.isArray(main) ? main : main.s
+    const most = typeof main === 'object' && !Array.isArray(main) ? main.n : 3
+    for (const i of list) if (!senses[i]) throw new Error(`no sense ${i} (the entry has ${senses.length})`)
+    return { g: list.map((i, k) => few(senses[i], k ? 2 : most, k ? 30 : 42)).join(' · '), main: list }
   }
-  return { g, main: m }
+  let g = few(senses[0], 3, 42)
+  const med = senses.findIndex(s => s.field.some(f => MEDICAL.has(f)))
+  if (med > 0) g += ` · ${few(senses[med], 2, 30)}`
+  return { g, main: med > 0 ? [0, med] : [0] }
 }
 
 type Token = { s: string; base: string; pos: string; pos1: string; at: number }
@@ -88,14 +94,16 @@ export function sameReading(form: string, kana: string, surface: string, reading
 
 export type GlossaryEntry = { term: string; read: string; en: string; source: string; url: string }
 export type VocabOverrides = {
-  /** The sense of a JMdict entry that the short meaning is taken from, by entry number: 0 is the first. */
-  senses?: Record<string, number>
+  /** The senses of a JMdict entry that the short meaning is taken from, by entry number: 0 is the first. Several
+   * where the exam uses the word in several ways (時: 骨折時 "when", 6時 "o'clock"), the commoner first. */
+  senses?: Record<string, SenseChoice>
   /** Terms JMdict does not have, each with where its English is from. */
   glossary?: GlossaryEntry[]
   /** Words not to make cards of or mark in the text: wrong finds, by the form found and JMdict's number. */
   drop?: string[]
   /** Where the exam reads a word another way than JMdict lists it, and it is that word all the same (the medical
-   * reading: 足関節 そくかんせつ): form → the exam's reading, which is then the one shown. */
+   * reading: 足関節 そくかんせつ): form → the exam's reading, which is then the one shown. Several separated by |
+   * where the exam reads it both ways (薬: くすり and, in 降圧薬, やく). */
   readings?: Record<string, string>
 }
 
@@ -114,7 +122,7 @@ export type VocabReport = {
 type Entry = {
   id: string; form: string; read: string; g: string; k: 'e' | 'j' | 'o'; level: number
   n: number; tn: number
-  word?: JWord; main?: number; en?: string
+  word?: JWord; main?: number[]; en?: string
   src: { name: string; url?: string }
   spans: { block: string; at: number; len: number }[]
 }
@@ -138,6 +146,7 @@ export async function buildVocab(officials: Official[], jm: JMdict, levels: Map<
   const add = (form: string, w: JWord) => { const k = fold(form); const list = byForm.get(k); if (list) { if (!list.includes(w)) list.push(w) } else byForm.set(k, [w]) }
   for (const w of jm.words) { for (const k of w.kanji) add(k.text, w); for (const k of w.kana) add(k.text, w) }
   const drop = new Set(over.drop ?? [])
+  const usedSenses = new Set<string>(), usedDrops = new Set<string>()
 
   // the exam's own English: by the term as printed, and as it is written without what is in brackets
   const termKeys = (term: string): string[] => {
@@ -175,7 +184,7 @@ export async function buildVocab(officials: Official[], jm: JMdict, levels: Map<
     let best: { w: JWord; kana: string; agrees: boolean; score: number } | undefined
     const kanaOnly = !hasKanji(form) && !/\d/.test(form)
     for (const w of list) {
-      if (drop.has(`${form}:${w.id}`)) continue
+      if (drop.has(`${form}:${w.id}`)) { usedDrops.add(`${form}:${w.id}`); continue }
       const kj = w.kanji.find(k => fold(k.text) === fold(form))
       const kanas = kj ? w.kana.filter(k => appliesTo(k.appliesToKanji, kj.text)) : w.kana.filter(k => k.text === form)
       if (!kanas.length) continue
@@ -185,7 +194,7 @@ export async function buildVocab(officials: Official[], jm: JMdict, levels: Map<
         // written in kana here though it has kanji: taken only if nothing fitter is found
       }
       for (const k of kanas) {
-        const agrees = reading === undefined ? true : kj ? sameReading(fold(kj.text), k.text, fold(surface), reading) || over.readings?.[form] === reading : true
+        const agrees = reading === undefined ? true : kj ? sameReading(fold(kj.text), k.text, fold(surface), reading) || !!over.readings?.[form]?.split('|').includes(reading) : true
         let score = 0
         if (reading !== undefined && kj) score += agrees ? 100 : -100
         if (kj && !odd(kj.tags)) score += 8
@@ -277,13 +286,15 @@ export async function buildVocab(officials: Official[], jm: JMdict, levels: Map<
           if (official) {
             e = { id, form: hit ? formHit === stemmed ? stemmed : surface : surface, read: hit ? hit.kana : official.read, g: official.en, k: 'e', level, n: 0, tn: 0, word: hit?.w, en: official.en, src: { name: `English printed in the exam (第${o.exam}回)`, url: o.page }, spans: [] }
           } else if (hit) {
-            const sg = shortGloss(hit.w.sense, over.senses?.[hit.w.id])
+            let sg: ReturnType<typeof shortGloss>
+            try { sg = shortGloss(hit.w.sense, over.senses?.[hit.w.id]) } catch (err) { throw new Error(`data/overrides/senses.json, ${hit.w.id} (${formHit}): ${(err as Error).message}`) }
+            usedSenses.add(hit.w.id)
             e = { id, form: formHit === stemmed ? stemmed : surface, read: hit.kana, g: sg.g, k: 'j', level, n: 0, tn: 0, word: hit.w, main: sg.main, src: { name: 'JMdict', url: `https://www.edrdg.org/jmwsgi/entr.py?svc=jmdict&q=${hit.w.id}` }, spans: [] }
           } else {
             e = { id, form: surface, read: cited!.read, g: cited!.en, k: 'o', level: 0, n: 0, tn: 0, en: cited!.en, src: { name: cited!.source, url: cited!.url }, spans: [] }
           }
-          if (hit && over.readings?.[e.form]) e.read = over.readings[e.form]
-          if (hit && over.readings?.[surface]) e.read = over.readings[surface]
+          const named = hit && (over.readings?.[e.form] ?? over.readings?.[surface])
+          if (named) e.read = named.split('|').join('、')
           entries.set(id, e)
         }
         record(at, len, e)
@@ -361,6 +372,8 @@ export async function buildVocab(officials: Official[], jm: JMdict, levels: Map<
       src: e.src, ex: examples(e), q: qs,
     })
   }
+  for (const id of Object.keys(over.senses ?? {})) if (!usedSenses.has(id)) throw new Error(`data/overrides/senses.json names ${id}, which no word of the exams is`)
+  for (const d of drop) if (!usedDrops.has(d)) throw new Error(`data/overrides/drop.json names ${d}, which is never found`)
   const bySource: Record<string, number> = {}
   for (const e of rows) bySource[e.k] = (bySource[e.k] ?? 0) + 1
   const terms: VocabReport['terms'] = officials.flatMap(o => o.terms).map(t => {
