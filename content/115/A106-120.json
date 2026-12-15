@@ -20,7 +20,7 @@
         "Incorrect: Not sleeping at night happens only 時々 (sometimes) and is not dangerous; it comes after the risk of aspiration."
       ],
       "japan": "Japanese hospitals and care settings name diets by texture: きざみ食 (chopped), ペースト食 or ミキサー食 (paste, blended), とろみ (thickening added to liquids). It is commonly taught that きざみ食 scatters in the mouth and can be unsafe for a person with a swallowing problem. 全介助 means total assistance.",
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115A107",
@@ -45,15 +45,15 @@
       "refs": [
         { "label": "厚生労働省: ファミリー・サポート・センター事業の概要", "url": "https://www.mhlw.go.jp/topics/2004/bukyoku/koyou-l/5.html" }
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115A108",
       "subject": "shoni",
       "en": {
-        "stem": "A-chan is now 2 years 2 months old. Up to now A-chan has not received treatment and education for development (ryoiku). The mother asked the visiting nurse, \"I would like to go to a place that promotes A's development. Whom should I ask to be introduced to one?\"\nWhich is the most appropriate person for the visiting nurse to introduce to A-chan's mother?",
+        "stem": "A-chan is now 2 years 2 months old. Up to now A-chan has not received 療育 (developmental care and education). The mother asked the visiting nurse, \"I would like to go to a place that promotes A's development. Whom should I ask to be introduced to one?\"\nWhich is the most appropriate person for the visiting nurse to introduce to A-chan's mother?",
         "options": [
-          "Commissioned welfare volunteer (minsei-iin)",
+          "Commissioned welfare volunteer",
           "Consultation support specialist",
           "A nursery teacher at a local nursery",
           "A physician who makes home medical visits"
@@ -66,11 +66,11 @@
         "Incorrect: A 保育士 (nursery teacher) at a local nursery cares for the children enrolled there; arranging 療育 for A-chan is not that role.",
         "Incorrect: The physician doing 訪問診療 (home medical visits) treats A-chan; finding and arranging welfare services is the consultation support specialist's work."
       ],
-      "japan": "療育 (ryoiku) means treatment and education together for a child with a disability. Under the 児童福祉法, 児童発達支援 is the day service for preschool children; the municipality decides on the benefit and issues a 受給者証 (recipient certificate). The plan for using it is normally made by a 相談支援専門員 at a designated 障害児相談支援事業所 (consultation support office for children with disabilities). 民生委員 are unpaid volunteers commissioned by the Minister of Health, Labour and Welfare, and each also serves as a 児童委員 (child welfare volunteer).",
+      "japan": "療育 means treatment and education together for a child with a disability. Under the 児童福祉法, 児童発達支援 is the day service for preschool children; the municipality decides on the benefit and issues a 受給者証 (recipient certificate). The plan for using it is normally made by a 相談支援専門員 at a designated 障害児相談支援事業所 (consultation support office for children with disabilities). 民生委員 are unpaid volunteers commissioned by the Minister of Health, Labour and Welfare, and each also serves as a 児童委員 (child welfare volunteer).",
       "refs": [
         { "label": "厚生労働省: 計画相談支援のしくみ (障害児支援利用計画, 相談支援専門員)", "url": "https://www.mhlw.go.jp/content/11704000/000707198.pdf" }
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true, "note": "Reviewer replaced the romaji glosses (ryoiku, minsei-iin) in the stem, option 1 and japan with Japanese script or plain English." }
     },
     {
       "id": "115A109",
@@ -97,7 +97,7 @@
         { "label": "農林水産省 食育白書: 妊産婦のための食生活指針の改定 (令和3年3月), 日本産科婦人科学会の目安 (令和3年3月8日)", "url": "https://www.maff.go.jp/j/syokuiku/wpaper/r3/r3_h/book/part2/chap1/b2_c1_3_01.html" },
         { "label": "厚生労働省: 妊婦に対する健康診査についての望ましい基準 (平成27年厚生労働省告示第226号)", "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab4662" }
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115A110",
@@ -119,7 +119,7 @@
         "Incorrect: Her husband coming to the 妊婦健康診査 (prenatal checkup) supports the couple but gives her no contact with other mothers."
       ],
       "japan": "母親学級 and 両親学級 (mothers' and parents' classes) are group classes on pregnancy, birth and baby care run by municipalities and by maternity hospitals; for someone new to an area they are the usual way to meet other expectant parents. 立ち合い分娩 means a birth attended by the partner. 育児休業 (childcare leave) can be taken by fathers as well as mothers. 産後ケア事業 is a municipal service under the 母子保健法 (Maternal and Child Health Act) that supports mother and baby after the birth.",
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115A111",
@@ -140,7 +140,7 @@
         "Incorrect: On day 1, open ducts and milk that just oozes are normal; fuller secretion comes a few days later.",
         "Correct: Loss of the urge to urinate right after the birth that has now recovered is a transient urinary disturbance."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115A112",
@@ -162,7 +162,7 @@
         "Incorrect: Urging nutrition for the baby adds pressure; in early pregnancy the fetus needs little and balance can wait."
       ],
       "japan": "つわり is the everyday Japanese word for the nausea and vomiting of early pregnancy; the severe form that needs treatment is 妊娠悪阻 (hyperemesis gravidarum). The smell of rice cooking, which she mentions, is a typical trigger in a Japanese household.",
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115A113",
@@ -187,7 +187,7 @@
       "refs": [
         { "label": "厚生労働省: 妊婦に対する健康診査についての望ましい基準 (平成27年厚生労働省告示第226号)", "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab4662" }
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115A114",
@@ -201,15 +201,15 @@
           "\"Let's avoid sexual intercourse until the checkup at 1 month after the birth.\""
         ]
       },
-      "why": "Until the 産後1か月の健診 (checkup at 1 month after the birth) the uterus, the birth canal and any perineal wound are still healing and 悪露 (lochia) continues, so intercourse risks infection and bleeding; the standard advice is to wait until recovery is confirmed at that checkup. After that, contraception is needed from the first intercourse, because ovulation comes before the first 月経 (menstruation) and cannot be predicted, even while breastfeeding. コンドーム (condoms) are the usual first method; 基礎体温 (basal body temperature) is unreliable after a birth.",
+      "why": "Until the 産後1か月の健診 (checkup at 1 month after the birth) the uterus, the birth canal and any perineal wound are still healing and 悪露 (lochia) continues, so intercourse risks infection and bleeding; the standard advice is to wait until recovery is confirmed at that checkup. After that, contraception is needed from the first intercourse, because ovulation can come before the first 月経 (menstruation) and cannot be predicted, even while breastfeeding. コンドーム (condoms) are the usual first method; 基礎体温 (basal body temperature) is unreliable after a birth.",
       "each": [
         "Incorrect: Condoms are needed; she can ovulate and conceive before her first period, and they also help prevent infection.",
         "Incorrect: Broken sleep for night feeds and unsettled cycles make the 基礎体温 (basal body temperature) method unreliable after a birth.",
-        "Incorrect: Ovulation happens before the first period returns, so pregnancy is possible without 月経の再開 (the return of menstruation).",
+        "Incorrect: Ovulation can happen before the first period returns, so pregnancy is possible without 月経の再開 (the return of menstruation).",
         "Correct: Intercourse is avoided until the 1-month checkup confirms that the uterus and birth canal have recovered."
       ],
       "japan": "In Japan the mother is examined about one month after the birth (産後1か月健診), usually at the hospital or clinic where she delivered and often together with the baby's 1-month checkup. It is the customary point at which she is told she may resume intercourse and bathing in a tub. 退院指導 means discharge guidance.",
-      "check": { "reviewed": false }
+      "check": { "reviewed": true, "note": "Reviewer changed \"ovulation comes before the first menstruation\" to \"can come before\" in why and option 3: the first period after a birth is not always preceded by ovulation." }
     },
     {
       "id": "115A115",
@@ -223,15 +223,18 @@
           "Hypokalemia"
         ]
       },
-      "why": "K 2.7 mEq/L is clearly below the lower reference limit of about 3.5 mEq/L, so this is 低カリウム血症 (hypokalemia). Repeated 嘔吐 (vomiting) loses gastric acid and fluid, and the alkalosis and volume loss that follow drive potassium out through the kidneys. The 不整 (irregular) pulse fits: low potassium causes arrhythmias, a dangerous physical complication of 神経性過食症 (bulimia nervosa). Hb, blood glucose and the liver enzymes do not show the other three conditions. 所見から考えられる asks what can be considered from the findings.",
+      "why": "K 2.7 mEq/L is far below the lower reference limit of about 3.5 mEq/L, so this is 低カリウム血症 (hypokalemia). Repeated 嘔吐 (vomiting) loses gastric acid and fluid, and the alkalosis and volume loss that follow drive potassium out through the kidneys. The 不整 (irregular) pulse fits: low potassium causes arrhythmias, a dangerous physical complication of 神経性過食症 (bulimia nervosa). Hb, blood glucose and the liver enzymes do not show the other three conditions. 所見から考えられる asks what can be considered from the findings.",
       "each": [
         "Incorrect: Hb 12.5 g/dL and red cells 4.0 million/μL are within the normal range for a woman; there is no 貧血 (anemia).",
         "Incorrect: Blood glucose 92 mg/dL is normal, so there is no 低血糖 (hypoglycemia).",
-        "Incorrect: AST 30, ALT 35 and γ-GTP 29 are not raised enough to indicate 肝機能障害 (liver dysfunction).",
+        "Incorrect: AST 30 and γ-GTP 29 are within range and ALT 35 is at most slightly high; this does not point to 肝機能障害 (liver dysfunction).",
         "Correct: K 2.7 mEq/L is low, the result of repeated vomiting, and it explains the irregular pulse."
       ],
-      "japan": "Japanese results count red cells in 万 (units of 10,000): 赤血球400万/μL is 4.0 million/μL. 〈U/L〉 after IU/L is the exam printing the alternative unit. This question prints no reference ranges, so the common ones have to be known by heart, for example serum K of about 3.5 to 5.0 mEq/L.",
-      "check": { "reviewed": false }
+      "japan": "Japanese results count red cells in 万 (units of 10,000): 赤血球400万/μL is 4.0 million/μL. 〈U/L〉 after IU/L is the exam printing the alternative unit. This question prints no reference ranges, so the common ones have to be known by heart. Japan's shared reference ranges (JCCLS 共用基準範囲, 2022 edition) give, for example: K 3.6 to 4.8 mmol/L (for K, mmol/L and mEq/L are the same number); Hb for women 11.6 to 14.8 g/dL; red cells for women 3.86 to 4.92 million/μL; AST 13 to 30 U/L; ALT for women 7 to 23 U/L; γ-GT for women 9 to 32 U/L; glucose 73 to 109 mg/dL. Hospitals and textbooks may use slightly different ranges.",
+      "refs": [
+        { "label": "日本臨床検査標準協議会 (JCCLS): 日本における主要な臨床検査項目の共用基準範囲 解説と利用の手引き 2022/10/01版, 表1-1", "url": "https://www.hiroshima-u.ac.jp/system/files/209754/kijyunhani20221031.pdf" }
+      ],
+      "check": { "reviewed": true, "note": "Reviewer checked the lab values against the JCCLS shared reference ranges: ALT 35 is above the women's upper limit of 23 U/L, so the liver line now says ALT is at most slightly high rather than normal; added the JCCLS ranges to japan with the source." }
     },
     {
       "id": "115A116",
@@ -252,7 +255,7 @@
         "Incorrect: Recovery needs support; telling her to manage without 家族の力 (her family's help) isolates her.",
         "Incorrect: Daily weighing and aiming at an 理想体重 (ideal weight) strengthen the preoccupation with weight that drives the illness."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115A117",
@@ -276,7 +279,7 @@
         "Incorrect: Calling the family the cause blames them; eating disorders have many factors, and the family is a partner in care."
       ],
       "japan": "家族会 are self-help groups of families of people with a mental illness, held at hospitals, 保健所 (public health centers) and in the community. 家族心理教育 is a structured programme in which staff give families information about the illness and work out with them how to cope.",
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115A118",
@@ -297,13 +300,13 @@
         "Correct: Checking that medical devices work after the earthquake is the clinical engineer's own field.",
         "Incorrect: Mix-ups are more likely in the confusion of a disaster, so having casualties state their names must not be omitted."
       ],
-      "japan": "Scopes of practice are set by law. 臨床工学技士法: a clinical engineer operates and maintains 生命維持管理装置 (life-support equipment) under a physician's direction. 理学療法士及び作業療法士法: a physical therapist gives physical therapy as assistance in medical care. A 臨床検査技師 (clinical laboratory technologist) may draw blood on a physician's specific instruction. 保健師助産師看護師法 Article 37: a nurse must not give drugs or do similar medical acts without a physician's instruction, except 臨時応急の手当 (emergency first aid). 震度6強 (6 Upper) is the second highest of the 10 levels of Japan's seismic intensity scale.",
+      "japan": "Scopes of practice are set by law. 臨床工学技士法: a clinical engineer operates and maintains 生命維持管理装置 (life-support equipment) under a physician's direction. 理学療法士及び作業療法士法: a physical therapist gives physical therapy as assistance in medical care. A 臨床検査技師 (clinical laboratory technologist) may draw blood on a physician's specific instruction. 保健師助産師看護師法 Article 37: without the instruction of the attending physician or dentist, a nurse must not use medical equipment, give drugs or do other acts that could harm health unless a physician does them; 臨時応急の手当 (emergency first aid) is the exception. 震度6強 (6 Upper) is the second highest of the 10 levels of Japan's seismic intensity scale.",
       "refs": [
         { "label": "厚生労働省: 臨床工学技士法 (昭和62年法律第60号)", "url": "https://www.mhlw.go.jp/web/t_doc?dataId=80029000&dataType=0&pageNo=1" },
         { "label": "厚生労働省: 保健師助産師看護師法 (昭和23年法律第203号)", "url": "https://www.mhlw.go.jp/web/t_doc?dataId=80078000&dataType=0&pageNo=1" },
         { "label": "厚生労働省: その他医療関係職種の業務等に関する法律による規定 (臨床検査技師, 理学療法士, 臨床工学技士)", "url": "https://www.mhlw.go.jp/stf/shingi/2r98520000028zea-att/2r985200000290ui.pdf" }
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true, "note": "Reviewer confirmed Article 37 of 保健師助産師看護師法, including the 臨時応急の手当 exception, in the law text and restated it more exactly in japan." }
     },
     {
       "id": "115A119",
@@ -326,8 +329,12 @@
         "Incorrect: The list of receiving hospitals is used at the transport stage, after the casualties have been triaged.",
         "Correct: Waiting areas divided by triage category must be ready before the crowd arrives, so that sorting and treatment can start at once."
       ],
-      "japan": "A 救護所 (first-aid station) is a temporary medical post set up in a disaster, often at an 避難所 (evacuation shelter) such as a school. Japan's triage tag uses four colours: red, category I, immediate treatment; yellow, II, treatment can wait; green, III, minor; black, 0, dead or beyond saving. Waiting and treatment areas are usually laid out by these colours.",
-      "check": { "reviewed": false }
+      "japan": "A 救護所 (first-aid station) is a temporary medical post set up in a disaster, often at an 避難所 (evacuation shelter) such as a school. Japan's standard トリアージタッグ (triage tag), published in 1996 by a national study group that included the Ministry of Health and Welfare, uses four colours: red, I, 最優先治療群 (top-priority treatment); yellow, II, 待機的治療群 (treatment can wait); green, III, 保留群 (minor, can be deferred); black, 0, not breathing even with the airway opened, or dead. Tokyo's triage handbook tells staff to set aside at least three spaces, marked by colour, so that groups I, II and III are clearly kept apart.",
+      "refs": [
+        { "label": "東京都: トリアージハンドブック (平成31年1月, 福祉保健局作成): トリアージタッグ標準化の経緯, トリアージカテゴリー, トリアージの実施要項", "url": "https://www.hokeniryo.metro.tokyo.lg.jp/documents/d/hokeniryo/handbook-1" },
+        { "label": "東京都保健医療局: トリアージ (トリアージの実施基準)", "url": "https://www.hokeniryo.metro.tokyo.lg.jp/iryo/kyuukyuu/saigai/triage.html" }
+      ],
+      "check": { "reviewed": true, "note": "Reviewer confirmed the triage colours and categories in Tokyo's triage handbook, corrected black (no breathing after airway opening, or dead), added the Japanese category names, the 1996 standard tag and the rule on separate colour-coded spaces, with sources." }
     },
     {
       "id": "115A120",
@@ -341,14 +348,14 @@
           "Preparing to secure a venous line for Mr. C"
         ]
       },
-      "why": "Mr. C hit his right 側腹部 (flank), and in 10 minutes his blood pressure has fallen to 88/48 mmHg while pulse and respirations have risen, with nausea and new 腹壁緊張 (tension of the abdominal wall, guarding). This is bleeding inside the abdomen moving into hemorrhagic shock, however mild he says the pain is. The nurse gets ready for 静脈路確保 (securing a venous line) so that fluids can start as soon as the physician orders, and he needs urgent transfer. Mr. B walked in and his vital signs are stable. 優先される means given priority.",
+      "why": "Mr. C hit his right 側腹部 (flank), and in 10 minutes his blood pressure has fallen to 88/48 mmHg while pulse and respirations have risen, with nausea and new 腹壁緊張 (tension of the abdominal wall, guarding). This points to bleeding inside the abdomen moving into hemorrhagic shock, however mild he says the pain is. The nurse gets ready for 静脈路確保 (securing a venous line) so that fluids can start as soon as the physician orders, and he needs urgent transfer. Mr. B walked in and his vital signs are stable. 優先される means given priority.",
       "each": [
         "Incorrect: Mr. B is sweating heavily, so 水分補給 (hydration) is reasonable, but he is stable and can wait.",
         "Incorrect: Mr. B's temperature is only 37.5℃ and he has no headache; cooling the neck is not urgent.",
         "Incorrect: Nausea is a sign of Mr. C's shock; getting ready for vomit does nothing about the bleeding that threatens his life.",
         "Correct: Falling blood pressure, rising pulse and guarding mean abdominal bleeding and shock; a venous line for fluids comes first."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     }
   ],
   "scenarios": [
