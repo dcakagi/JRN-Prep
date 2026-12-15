@@ -21,10 +21,21 @@
       ],
       "japan": "納豆 (natto) is fermented soybeans, an everyday Japanese food and one of the richest sources of vitamin K. The Japan Pediatric Society's guideline on vitamin K deficiency bleeding says that mothers who breastfeed should be encouraged to eat vitamin K-rich foods such as natto and green leafy vegetables; babies in Japan are also given ビタミンK2シロップ (vitamin K2 syrup) by mouth after birth. On caffeine, the ministry's page quotes Health Canada: at most 300 mg a day, about 2 mugs of coffee, for pregnant and breastfeeding women.",
       "refs": [
-        { "label": "日本小児科学会 新生児・乳児ビタミンK欠乏性出血症に対するビタミンK製剤投与の改訂ガイドライン（修正版） (Minds)", "url": "https://minds.jcqhc.or.jp/common/summary/pdf/c00105.pdf" },
-        { "label": "厚生労働省 食品に含まれるカフェインの過剰摂取についてQ&A", "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000170477.html" }
+        {
+          "label": "日本小児科学会 新生児・乳児ビタミンK欠乏性出血症に対するビタミンK製剤投与の改訂ガイドライン（修正版） (Minds)",
+          "url": "https://minds.jcqhc.or.jp/common/summary/pdf/c00105.pdf"
+        },
+        {
+          "label": "厚生労働省 食品に含まれるカフェインの過剰摂取についてQ&A",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000170477.html"
+        }
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          3
+        ]
+      }
     },
     {
       "id": "115A067",
@@ -45,7 +56,12 @@
         "Incorrect: Working on days off to finish the task removes the stressor itself: problem-focused coping.",
         "Incorrect: Practicing the presentation with a colleague prepares for the stressful task: problem-focused coping."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          1
+        ]
+      }
     },
     {
       "id": "115A068",
@@ -67,7 +83,12 @@
         "Incorrect: 頑張って (try hard) presses a person who is already struggling; such encouragement is avoided in psychological support after a disaster."
       ],
       "japan": "避難所 (evacuation shelter): after a disaster, municipalities open shelters in schools and public halls, and nurses and public health nurses visit them in rounds (巡回) to check physical and mental health. 被災 means being struck by a disaster.",
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          2
+        ]
+      }
     },
     {
       "id": "115A069",
@@ -88,7 +109,12 @@
         "Incorrect: This is 希望をもたらすこと (instillation of hope): seeing others recover gives hope for oneself.",
         "Correct: 普遍性 (universality): learning that others share one's problem, which relieves the sense of being alone."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115A070",
@@ -110,7 +136,12 @@
         "Incorrect: The line was locked, not infusing, and there is no bleeding; check the site and reinsertion later."
       ],
       "japan": "In Japanese pediatric wards a parent, most often the mother, commonly stays at the child's bedside (付き添い); that is why the calls come from mothers. ナースコール is the nurse call button and 日勤 is the day shift.",
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          2
+        ]
+      }
     },
     {
       "id": "115A071",
@@ -133,10 +164,22 @@
       ],
       "japan": "2交代制 (two-shift system): a day shift and one long night shift, often 16 hours or more. 3交代制 (three-shift system): 日勤 (day), 準夜勤 (evening) and 深夜勤 (late night) shifts of about 8 hours each. The 日本看護協会 (Japanese Nursing Association) published 看護職の夜勤・交代制勤務に関するガイドライン in 2013 with 11 standards for making rosters; standard 7 is to set a continuous nap time in the middle of the night shift. In the association's 2023 hospital survey (3,699 hospitals, more than one answer allowed), 75.7% used a two-shift system with night shifts of 16 hours or more in their wards and 28.8% a three-shift system.",
       "refs": [
-        { "label": "日本看護協会 看護職の夜勤・交代制勤務に関するガイドライン (2013)", "url": "https://www.nurse.or.jp/nursing/home/publication/pdf/guideline/yakin_guideline.pdf" },
-        { "label": "日本看護協会 2023年 病院看護実態調査 報告書 (調査研究報告 No.100) 表43 夜勤・交代制勤務の勤務形態", "url": "https://nurse.repo.nii.ac.jp/record/2000045/files/100.pdf" }
+        {
+          "label": "日本看護協会 看護職の夜勤・交代制勤務に関するガイドライン (2013)",
+          "url": "https://www.nurse.or.jp/nursing/home/publication/pdf/guideline/yakin_guideline.pdf"
+        },
+        {
+          "label": "日本看護協会 2023年 病院看護実態調査 報告書 (調査研究報告 No.100) 表43 夜勤・交代制勤務の勤務形態",
+          "url": "https://nurse.repo.nii.ac.jp/record/2000045/files/100.pdf"
+        }
       ],
-      "check": { "reviewed": true, "note": "Reviewer: replaced the 76.9% figure, taken second-hand from a hospital's slide in a ministry committee paper, with the association's own 2023 survey figures (75.7% two-shift of 16 hours or more, 28.8% three-shift) and its report as the reference." }
+      "check": {
+        "reviewed": true,
+        "note": "Reviewer: replaced the 76.9% figure, taken second-hand from a hospital's slide in a ministry committee paper, with the association's own 2023 survey figures (75.7% two-shift of 16 hours or more, 28.8% three-shift) and its report as the reference.",
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115A072",
@@ -159,10 +202,22 @@
       ],
       "japan": "災害救助法 (Disaster Relief Act, 1947): when a disaster of a set scale occurs, the 都道府県知事 (prefectural governor), or the mayor of a city designated as a 救助実施市, carries out relief: shelters and temporary housing, food and drinking water, clothing and bedding, medical care and midwifery, rescue, welfare services, emergency house repair, school supplies, burial and others. When a disaster is only expected and the national government has set up a disaster headquarters, the relief is the provision of shelters. Cost: the prefecture, or that city, pays; when the cost reaches a set amount the 国庫 (national treasury) bears 50 percent, rising to 80 and 90 percent for the parts of the cost above set proportions of its expected tax revenue. 災害弔慰金の支給等に関する法律 (the act on payment of disaster condolence grants) is about money paid by municipalities: 災害弔慰金 to bereaved families and 災害障害見舞金 to persons left with a severe disability.",
       "refs": [
-        { "label": "e-Gov 法令検索 災害救助法", "url": "https://laws.e-gov.go.jp/law/322AC0000000118" },
-        { "label": "e-Gov 法令検索 災害弔慰金の支給等に関する法律", "url": "https://laws.e-gov.go.jp/law/348AC0100000082" }
+        {
+          "label": "e-Gov 法令検索 災害救助法",
+          "url": "https://laws.e-gov.go.jp/law/322AC0000000118"
+        },
+        {
+          "label": "e-Gov 法令検索 災害弔慰金の支給等に関する法律",
+          "url": "https://laws.e-gov.go.jp/law/348AC0100000082"
+        }
       ],
-      "check": { "reviewed": true, "note": "Reviewer: japan now says that the mayor of a designated 救助実施市 also carries out relief and pays for it (Article 2-2), and that only shelters are given when a disaster is merely expected (Articles 2 and 4)." }
+      "check": {
+        "reviewed": true,
+        "note": "Reviewer: japan now says that the mayor of a designated 救助実施市 also carries out relief and pays for it (Article 2-2), and that only shelters are given when a disaster is merely expected (Articles 2 and 4).",
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115A073",
@@ -184,7 +239,12 @@
         "Correct: A separate place lets A keep praying and lets B rest; both patients' needs are respected."
       ],
       "japan": "有料個室: in Japanese hospitals a patient who chooses a private room pays an extra daily charge (差額ベッド代) that health insurance does not cover, so it is not something to press on a patient to settle a problem between roommates. 4人部屋 is a shared room with four beds.",
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115A074",
@@ -207,7 +267,12 @@
         "Incorrect: Prolactin is a protein hormone of the anterior pituitary; its receptor is on the cell membrane.",
         "Correct: Testosterone is a steroid hormone; it crosses the membrane and binds a receptor inside the cell."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          5
+        ]
+      }
     },
     {
       "id": "115A075",
@@ -230,7 +295,12 @@
         "Incorrect: Body fluid is about 60% of body weight in an adult, not 30%.",
         "Incorrect: Intracellular fluid, about 40% of body weight, is about twice the extracellular fluid, about 20%."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          2
+        ]
+      }
     },
     {
       "id": "115A076",
@@ -253,7 +323,12 @@
         "Incorrect: The 近位尿細管 (proximal tubule) reabsorbs most of the filtered water, glucose and amino acids without control by vasopressin.",
         "Incorrect: The loop of Henle builds the concentration gradient of the medulla; loop diuretics act here, not vasopressin."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          2
+        ]
+      }
     },
     {
       "id": "115A077",
@@ -276,7 +351,12 @@
         "Incorrect: 左側屈 (bending to the left side) does not open the canal as a whole and is not the relieving movement.",
         "Incorrect: 右側屈 (bending to the right side) likewise does not relieve the narrowing of the canal."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          2
+        ]
+      }
     },
     {
       "id": "115A078",
@@ -299,7 +379,12 @@
         "Incorrect: 平滑筋細胞 (smooth muscle cells) form leiomyoma or leiomyosarcoma, not carcinoma of the cervix.",
         "Correct: Cervical cancer is mostly squamous cell carcinoma, an abnormal growth of the squamous epithelial cells of the cervix."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          5
+        ]
+      }
     },
     {
       "id": "115A079",
@@ -324,13 +409,34 @@
       ],
       "japan": "Two facilities with similar names. 保健所 (public health center): set up by prefectures, designated cities, core cities, a few other cities named by cabinet order, and Tokyo's special wards; wide-area and specialised work such as infectious disease control, food hygiene and mental health; the head is in principle a physician. 市町村保健センター (municipal health center): set up by a city, town or village if it chooses; services close to residents such as health consultation, health guidance and health checkups. The ministry's 2024 white paper gives 468 保健所 on 1 April 2024; its lists as of 1 April 2026 give 462 保健所 and 2,346 市町村保健センター.",
       "refs": [
-        { "label": "e-Gov 法令検索 地域保健法 (第18条)", "url": "https://laws.e-gov.go.jp/law/322AC0000000101" },
-        { "label": "厚生労働省 令和6年版厚生労働白書 資料編 2 保健医療 (保健所数の推移)", "url": "https://www.mhlw.go.jp/wp/hakusyo/kousei/23-2/dl/02.pdf" },
-        { "label": "厚生労働省 地域保健 (保健所数一覧・市町村保健センター数一覧へのリンク)", "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/tiiki/index.html" },
-        { "label": "厚生労働省 都道府県別市町村保健センター設置数 (令和8年4月1日現在)", "url": "https://www.mhlw.go.jp/content/10900000/001232816.pdf" },
-        { "label": "厚生労働省 設置主体別保健所数 (令和8年4月1日現在)", "url": "https://www.mhlw.go.jp/content/10900000/001232824.pdf" }
+        {
+          "label": "e-Gov 法令検索 地域保健法 (第18条)",
+          "url": "https://laws.e-gov.go.jp/law/322AC0000000101"
+        },
+        {
+          "label": "厚生労働省 令和6年版厚生労働白書 資料編 2 保健医療 (保健所数の推移)",
+          "url": "https://www.mhlw.go.jp/wp/hakusyo/kousei/23-2/dl/02.pdf"
+        },
+        {
+          "label": "厚生労働省 地域保健 (保健所数一覧・市町村保健センター数一覧へのリンク)",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/tiiki/index.html"
+        },
+        {
+          "label": "厚生労働省 都道府県別市町村保健センター設置数 (令和8年4月1日現在)",
+          "url": "https://www.mhlw.go.jp/content/10900000/001232816.pdf"
+        },
+        {
+          "label": "厚生労働省 設置主体別保健所数 (令和8年4月1日現在)",
+          "url": "https://www.mhlw.go.jp/content/10900000/001232824.pdf"
+        }
       ],
-      "check": { "reviewed": true, "note": "Reviewer: confirmed from the 2024 white paper (保健所数の推移) that there were 468 保健所 on 1 April 2024, so option 4's figure is the 保健所 count; replaced the guess 'a figure in the 400s' with this in why, each and japan, and added the white paper as a reference." }
+      "check": {
+        "reviewed": true,
+        "note": "Reviewer: confirmed from the 2024 white paper (保健所数の推移) that there were 468 保健所 on 1 April 2024, so option 4's figure is the 保健所 count; replaced the guess 'a figure in the 400s' with this in why, each and japan, and added the white paper as a reference.",
+        "blind": [
+          5
+        ]
+      }
     },
     {
       "id": "115A080",
@@ -355,10 +461,21 @@
       ],
       "japan": "The ministry's notice for this question reads 複数の選択肢を正解として採点する (several options are marked as correct), with the reason 複数の正解があるため (because there are several correct answers). ICF terms in Japanese: 心身機能・身体構造 (body functions and structures), 活動 (activity), 参加 (participation), 環境因子 (environmental factors), 個人因子 (personal factors). The ICF gives activity and participation as one combined list of items, so the border between the two is not sharp. 市営団地 is a housing complex run by the city.",
       "refs": [
-        { "label": "厚生労働省 第115回看護師国家試験における採点除外等の扱いをした問題について (午前第80問)", "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken03_04_05/dl/kangoshi_am80.pdf" },
-        { "label": "厚生労働省 生活機能分類の活用に向けて(案) ICF: 活動と参加の評価点基準(暫定案)", "url": "https://www.mhlw.go.jp/shingi/2007/03/dl/s0327-5l.pdf" }
+        {
+          "label": "厚生労働省 第115回看護師国家試験における採点除外等の扱いをした問題について (午前第80問)",
+          "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken03_04_05/dl/kangoshi_am80.pdf"
+        },
+        {
+          "label": "厚生労働省 生活機能分類の活用に向けて(案) ICF: 活動と参加の評価点基準(暫定案)",
+          "url": "https://www.mhlw.go.jp/shingi/2007/03/dl/s0327-5l.pdf"
+        }
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          5
+        ]
+      }
     },
     {
       "id": "115A081",
@@ -382,7 +499,12 @@
         "Incorrect: An inhaled corticosteroid is a long-term controller for asthma; it has no immediate effect in anaphylaxis."
       ],
       "japan": "誤食 (eating by mistake) is the usual word for accidental intake of an allergen. In Japan children at risk are prescribed the エピペン (adrenaline auto-injector), and in an emergency school and nursery staff may use it for the child.",
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115A082",
@@ -405,7 +527,12 @@
         "Incorrect: 否認 (denial): the person cannot believe the diagnosis. Here the diagnosis is taken as real and a deal is sought.",
         "Incorrect: 抑うつ (depression): the person sees that the loss cannot be avoided and becomes deeply sad and withdrawn."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          3
+        ]
+      }
     },
     {
       "id": "115A083",
@@ -428,7 +555,13 @@
         "Correct: 同化 (anabolism): using energy to synthesize the body's substances from small molecules.",
         "Incorrect: 瘢痕化 (scar formation): a wound is replaced by fibrous tissue as it heals."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          1,
+          4
+        ]
+      }
     },
     {
       "id": "115A084",
@@ -452,7 +585,13 @@
         "Incorrect: 肺アスペルギルス症 (pulmonary aspergillosis) is caused by inhaling spores of the fungus Aspergillus."
       ],
       "japan": "ツツガムシ病 is reported every year in Japan, mostly after work or leisure in fields and mountains; it is a 四類感染症 (Category IV infectious disease) under the 感染症法 (Infectious Diseases Control Act), which a doctor must report at once. 疥癬 is a well-known problem in Japanese hospitals and elderly care facilities; the severe, highly contagious form is 角化型疥癬 (crusted scabies).",
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          1,
+          4
+        ]
+      }
     },
     {
       "id": "115A085",
@@ -476,7 +615,13 @@
         "Incorrect: Acetaminophen comes as tablets, powder, syrup, suppository and intravenous infusion; it has no patch."
       ],
       "japan": "In Japan a skin patch is often called テープ (tape), as in the names of fentanyl and nitroglycerin products; 貼付 is read ちょうふ. A fentanyl patch is a 医療用麻薬 (medical narcotic) and is handled under the narcotics rules of the ward.",
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          3,
+          4
+        ]
+      }
     },
     {
       "id": "115A086",
@@ -501,9 +646,18 @@
       ],
       "japan": "特定健診 began in fiscal 2008 and is popularly called メタボ健診. The insurers (保険者) are 健康保険組合 (company health insurance societies), 協会けんぽ, 共済組合 (mutual aid associations) and municipal 国民健康保険 (National Health Insurance). The guidance has two levels: 動機付け支援 (motivational support) and 積極的支援 (active support). がん検診 (cancer screening) is run by municipalities under the 健康増進法 (Health Promotion Act). People aged 75 and over belong to the 後期高齢者医療制度 (medical care system for the latter-stage elderly).",
       "refs": [
-        { "label": "e-Gov 法令検索 高齢者の医療の確保に関する法律 (第18条・第20条・第24条)", "url": "https://laws.e-gov.go.jp/law/357AC0000000080" }
+        {
+          "label": "e-Gov 法令検索 高齢者の医療の確保に関する法律 (第18条・第20条・第24条)",
+          "url": "https://laws.e-gov.go.jp/law/357AC0000000080"
+        }
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          1,
+          5
+        ]
+      }
     },
     {
       "id": "115A087",
@@ -527,7 +681,13 @@
         "Incorrect: It is a check among the staff; in surgery the patient is usually anaesthetised by then. Confirming with the patient is done before anaesthesia."
       ],
       "japan": "Japanese hospitals use the WHO surgical safety checklist in three steps, with katakana names: サインイン (sign in, before anaesthesia), タイムアウト (time out, before skin incision) and サインアウト (sign out, before the patient leaves the operating room). チーム医療 means care given by a team of several professions.",
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          2,
+          3
+        ]
+      }
     },
     {
       "id": "115A088",
@@ -550,7 +710,13 @@
         "Incorrect: Loss of retinal nerve cells narrows the visual field or lowers acuity, but does not cause loss of accommodation.",
         "Correct: The aged lens is hard and cannot become thicker; this is the main cause of presbyopia."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          2,
+          5
+        ]
+      }
     },
     {
       "id": "115A089",
@@ -575,9 +741,19 @@
       ],
       "japan": "妊娠高血圧症候群 is the Japanese term for hypertensive disorders of pregnancy; the older name 妊娠中毒症 is no longer used. 経産婦 is a woman who has given birth before, and 初産婦 is a woman giving birth for the first time. In Japanese clinical speech placental abruption is shortened to 早剝 (そうはく). The 2020 edition of 産婦人科診療ガイドライン 産科編 (Japan's obstetric practice guideline, CQ308) cites a Japanese study of 242,715 births in which hypertensive disorders of pregnancy raised the risk of abruption 4.45 times, and a report of a tenfold risk after a previous abruption.",
       "refs": [
-        { "label": "日本産科婦人科学会・日本産婦人科医会 産婦人科診療ガイドライン 産科編2020 CQ308 (Minds)", "url": "https://minds.jcqhc.or.jp/common/summary/pdf/c00572.pdf" }
+        {
+          "label": "日本産科婦人科学会・日本産婦人科医会 産婦人科診療ガイドライン 産科編2020 CQ308 (Minds)",
+          "url": "https://minds.jcqhc.or.jp/common/summary/pdf/c00572.pdf"
+        }
       ],
-      "check": { "reviewed": true, "note": "Key not in doubt. For the reviewer: some international textbooks list multiparity and a previous cesarean as weak risk factors for abruption; the list in the Japanese obstetric guideline (hypertensive disorders of pregnancy, previous abruption, intrauterine infection, trauma) supports the key. Reviewer: checked against the 2020 guideline (CQ308), which lists neither multiparity nor previous cesarean; made the lines on options 1 and 3 say so, named the guideline's other factors in why, and added its figures and reference." }
+      "check": {
+        "reviewed": true,
+        "note": "Key not in doubt. For the reviewer: some international textbooks list multiparity and a previous cesarean as weak risk factors for abruption; the list in the Japanese obstetric guideline (hypertensive disorders of pregnancy, previous abruption, intrauterine infection, trauma) supports the key. Reviewer: checked against the 2020 guideline (CQ308), which lists neither multiparity nor previous cesarean; made the lines on options 1 and 3 say so, named the guideline's other factors in why, and added its figures and reference.",
+        "blind": [
+          4,
+          5
+        ]
+      }
     },
     {
       "id": "115A090",
@@ -589,7 +765,13 @@
       "why": "Time: from 6時 (6:00) to 18時 (18:00) is 12 hours, and 12 x 60 = 720 minutes. Total drops: 1,500 mL x 20 drops per mL = 30,000 drops. 滴下数 (number of drops) per minute: 30,000 / 720 = 41.66... The instruction 小数点以下第1位を四捨五入 means round off at the first decimal place, so the answer is 42 drops per minute (① is 4, ② is 2). 輸液セット is the infusion set.",
       "each": [],
       "japan": "Japanese infusion sets come in two standard types: 20 drops per mL (成人用, for adults) and 60 drops per mL (小児用, for children, also called micro-drip). The exam writes clock times in the 24-hour system, so 18時 is 6 in the evening.",
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          4,
+          2
+        ]
+      }
     }
   ]
 }

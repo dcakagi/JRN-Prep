@@ -21,9 +21,18 @@
       ],
       "japan": "職場における腰痛予防対策指針 (Guidelines on the Prevention of Low Back Pain in the Workplace, Ministry of Health, Labour and Welfare, revised 2013): for people who need full assistance, lifts are to be used and, in principle, staff are not to lift a person by human strength (原則として人力による人の抱上げは行わせない). The ministry promotes this under the names ノーリフトケア and ノーリフティングケア, and names sliding sheets and sliding boards as the replacement for lifting.",
       "refs": [
-        { "label": "厚生労働省: 保健衛生業における腰痛の予防 (ノーリフトケア)", "url": "https://www.mhlw.go.jp/stf/newpage_31197.html" }
+        {
+          "label": "厚生労働省: 保健衛生業における腰痛の予防 (ノーリフトケア)",
+          "url": "https://www.mhlw.go.jp/stf/newpage_31197.html"
+        }
       ],
-      "check": { "reviewed": true, "note": "Reviewer: why now quotes both verbs, 抱える in option 1 and 抱きかかえる in option 2, instead of saying both options use 抱える." }
+      "check": {
+        "reviewed": true,
+        "note": "Reviewer: why now quotes both verbs, 抱える in option 1 and 抱きかかえる in option 2, instead of saying both options use 抱える.",
+        "blind": [
+          3
+        ]
+      }
     },
     {
       "id": "115A047",
@@ -46,9 +55,17 @@
       ],
       "japan": "情報機器作業における労働衛生管理のためのガイドライン (Guidelines for Occupational Health Management in Information Device Work, Ministry of Health, Labour and Welfare, 2019) replaced the 2002 VDT guideline; older books still say VDT作業 or VDT症候群. Its health examinations ask first about 眼疲労を主とする視器に関する症状 (symptoms of the visual organs, chiefly eye fatigue), then about musculoskeletal and stress symptoms.",
       "refs": [
-        { "label": "厚生労働省: 情報機器作業における労働衛生管理のためのガイドラインについて (基発0712第3号)", "url": "https://www.mhlw.go.jp/content/000539604.pdf" }
+        {
+          "label": "厚生労働省: 情報機器作業における労働衛生管理のためのガイドラインについて (基発0712第3号)",
+          "url": "https://www.mhlw.go.jp/content/000539604.pdf"
+        }
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          2
+        ]
+      }
     },
     {
       "id": "115A048",
@@ -71,9 +88,17 @@
       ],
       "japan": "人生の最終段階における医療・ケアの決定プロセスに関するガイドライン (Guideline on the Decision-Making Process for Medical and Nursing Care in the Final Stage of Life, Ministry of Health, Labour and Welfare, revised 2018): when the patient's wishes cannot be confirmed and the 家族等 can presume them, the presumed wish is respected; when they cannot, the team and the 家族等 discuss what is best for the patient, and the process is repeated as things change. A note in the guideline says 家族等 includes close friends.",
       "refs": [
-        { "label": "厚生労働省: 人生の最終段階における医療・ケアの決定プロセスに関するガイドライン 解説編 (平成30年3月改訂)", "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10800000-Iseikyoku/0000197722.pdf" }
+        {
+          "label": "厚生労働省: 人生の最終段階における医療・ケアの決定プロセスに関するガイドライン 解説編 (平成30年3月改訂)",
+          "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10800000-Iseikyoku/0000197722.pdf"
+        }
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          2
+        ]
+      }
     },
     {
       "id": "115A049",
@@ -94,7 +119,12 @@
         "Incorrect: A 複雑 (complex) regimen, with many drugs or steps, is hard to keep up; a simple regimen raises adherence.",
         "Correct: Understanding the 利益と害 (benefits and harms) lets the patient agree with the regimen and choose to continue it."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115A050",
@@ -116,7 +146,12 @@
         "Incorrect: The circulatory effect of disuse is 起立性低血圧 (orthostatic hypotension), with dizziness on sitting up, not 高血圧 (hypertension)."
       ],
       "japan": "廃用症候群 is also called 生活不活発病 (inactivity disease) in Japanese public health and disaster materials; the two words mean the same thing.",
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          2
+        ]
+      }
     },
     {
       "id": "115A051",
@@ -137,7 +172,13 @@
         "Incorrect: A high oxygen concentration is what causes CO2ナルコーシス (CO2 narcosis) in COPD; prevention means low, carefully adjusted oxygen.",
         "Correct: The dose is adjusted against SpO2, keeping to the target range and avoiding both hypoxemia and excess oxygen."
       ],
-      "check": { "reviewed": true, "note": "Reviewer: option 2's line now says a standard low-flow nasal cannula, so the 6 L/min limit is not confused with high-flow nasal cannula therapy." }
+      "check": {
+        "reviewed": true,
+        "note": "Reviewer: option 2's line now says a standard low-flow nasal cannula, so the 6 L/min limit is not confused with high-flow nasal cannula therapy.",
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115A052",
@@ -158,7 +199,12 @@
         "Incorrect: 超音波検査 (ultrasonography) uses sound waves and has no effect on a pacemaker.",
         "Incorrect: 脳波検査 (electroencephalography) only records the brain's electrical activity from the scalp; it sends nothing into the body."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          2
+        ]
+      }
     },
     {
       "id": "115A053",
@@ -179,7 +225,12 @@
         "Incorrect: 水中毒 (water intoxication) is excess water diluting sodium, so it goes with 低ナトリウム血症 (hyponatremia).",
         "Incorrect: 口渇 (thirst) comes from the high osmolality of 高ナトリウム血症 (hypernatremia); low sodium gives headache, nausea, confusion and seizures."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          1
+        ]
+      }
     },
     {
       "id": "115A054",
@@ -200,7 +251,12 @@
         "Incorrect: The 膝窩 (popliteal fossa) is not in the peroneal sensory area; 知覚鈍麻 (dulled sensation) appears on the outer lower leg and top of the foot.",
         "Incorrect: The 足底 (sole of the foot) is supplied by the tibial nerve; dulled sensation there points to tibial nerve damage."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          2
+        ]
+      }
     },
     {
       "id": "115A055",
@@ -221,7 +277,12 @@
         "Correct: A 鋼線 (steel wire) is inserted through the bone, and the weight pulls directly on the bone.",
         "Incorrect: Rewrapping the 弾性包帯 (elastic bandage) belongs to skin traction, where the band slips and the skin must be inspected."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          3
+        ]
+      }
     },
     {
       "id": "115A056",
@@ -242,7 +303,12 @@
         "Correct: The family must 再構築 (rebuild) its relationships, adjusting to the child caring for the parent and sharing the caregiving.",
         "Incorrect: 子離れ・親離れ (parent and child each letting go of the other) is the task of the stage when adolescent or young adult children become independent."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          3
+        ]
+      }
     },
     {
       "id": "115A057",
@@ -265,10 +331,22 @@
       ],
       "japan": "介護保険法 (Long-Term Care Insurance Act), passed in 1997 and in force from 2000. The insurer is the 市町村 (municipality). 第1号被保険者 (category 1 insured persons) are aged 65 and over; 第2号被保険者 (category 2) are aged 40 to 64 and enrolled in health insurance. Apart from the user's co-payment, half the cost comes from premiums and half from taxes. 自助・互助・共助・公助 is the four-part framework used for the 地域包括ケアシステム (community-based integrated care system): 共助 is social insurance such as long-term care insurance, and 公助 is tax-funded welfare such as 生活保護 (public assistance).",
       "refs": [
-        { "label": "厚生労働省老健局: 介護保険制度の概要 (令和7年7月)", "url": "https://www.mhlw.go.jp/content/001512842.pdf" },
-        { "label": "厚生労働省: 地域包括ケアシステムの5つの構成要素と「自助・互助・共助・公助」", "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/chiiki-houkatsu/dl/link1-3.pdf" }
+        {
+          "label": "厚生労働省老健局: 介護保険制度の概要 (令和7年7月)",
+          "url": "https://www.mhlw.go.jp/content/001512842.pdf"
+        },
+        {
+          "label": "厚生労働省: 地域包括ケアシステムの5つの構成要素と「自助・互助・共助・公助」",
+          "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/chiiki-houkatsu/dl/link1-3.pdf"
+        }
       ],
-      "check": { "reviewed": true, "note": "Reviewer: japan now says the half premiums, half taxes split applies to the cost apart from the user's co-payment." }
+      "check": {
+        "reviewed": true,
+        "note": "Reviewer: japan now says the half premiums, half taxes split applies to the cost apart from the user's co-payment.",
+        "blind": [
+          2
+        ]
+      }
     },
     {
       "id": "115A058",
@@ -290,7 +368,13 @@
         "Correct: Non-slip shoes prevent a fall on the way to the toilet and let A keep going there independently."
       ],
       "japan": "要支援2 (support level 2): certification under 介護保険 (long-term care insurance) has seven levels, 要支援1 and 2 (support needed) and 要介護1 to 5 (care needed, 5 the heaviest). 要支援 means the person needs some support in daily life but manages basic activities largely alone; services at this level aim at 介護予防 (preventing the need for care), that is, keeping the abilities the person still has.",
-      "check": { "reviewed": true, "note": "Reviewer: the last sentence of why no longer says a toilet marker would take independence away; only timed prompting and a bedside toilet would." }
+      "check": {
+        "reviewed": true,
+        "note": "Reviewer: the last sentence of why no longer says a toilet marker would take independence away; only timed prompting and a bedside toilet would.",
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115A059",
@@ -313,9 +397,17 @@
       ],
       "japan": "生活不活発病 is the word the 厚生労働省 (Ministry of Health, Labour and Welfare) uses in disaster guidance for the decline of mind and body caused by an inactive life; it is the same as 廃用症候群 (disuse syndrome). After large disasters the ministry sends shelters a leaflet telling people to move actively every day, to sit up when they could lie down, to keep a pleasure or a role, and not to assume that rest comes first; it warns that older people are especially at risk.",
       "refs": [
-        { "label": "厚生労働省老健局 事務連絡 (令和6年1月2日): 避難所等における心身機能の低下の予防, 生活不活発病予防リーフレット", "url": "https://www.mhlw.go.jp/content/001186815.pdf" }
+        {
+          "label": "厚生労働省老健局 事務連絡 (令和6年1月2日): 避難所等における心身機能の低下の予防, 生活不活発病予防リーフレット",
+          "url": "https://www.mhlw.go.jp/content/001186815.pdf"
+        }
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          3
+        ]
+      }
     },
     {
       "id": "115A060",
@@ -336,7 +428,13 @@
         "Incorrect: 生理的黄疸 (physiological jaundice) fades in about two weeks; breast-milk jaundice may last longer but normally clears by about 2 to 3 months.",
         "Incorrect: Döderlein bacilli are the lactobacilli of the vagina; the infant's 腸内細菌叢 (intestinal flora) becomes dominated by ビフィズス菌 (bifidobacteria)."
       ],
-      "check": { "reviewed": true, "note": "Reviewer: option 3's line said breast-milk jaundice never lasts beyond 3 months; it now says it normally clears by about 2 to 3 months." }
+      "check": {
+        "reviewed": true,
+        "note": "Reviewer: option 3's line said breast-milk jaundice never lasts beyond 3 months; it now says it normally clears by about 2 to 3 months.",
+        "blind": [
+          2
+        ]
+      }
     },
     {
       "id": "115A061",
@@ -357,7 +455,13 @@
         "Incorrect: Two 昼寝 (naps) a day is the pattern at about 1 year; a 4-year-old naps once a day or not at all.",
         "Correct: By about 5 years the child can put on clothes alone, including front buttons; dressing is then independent."
       ],
-      "check": { "reviewed": true, "note": "Reviewer: the dressing ages in why were aligned with the Yamashita and Yatagai standards (trying to undress and dress at about 2 to 3, front buttons at about 3 to 4), and option 4's line now says front buttons." }
+      "check": {
+        "reviewed": true,
+        "note": "Reviewer: the dressing ages in why were aligned with the Yamashita and Yatagai standards (trying to undress and dress at about 2 to 3, front buttons at about 3 to 4), and option 4's line now says front buttons.",
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115A062",
@@ -378,14 +482,24 @@
         "Incorrect: テストステロン (testosterone) produces the male secondary sex characteristics; 乳房の発育 (breast development) is an effect of estrogen.",
         "Incorrect: 排卵 (ovulation) is triggered by the LH surge; progesterone is secreted by the corpus luteum after ovulation."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          1
+        ]
+      }
     },
     {
       "id": "115A063",
       "subject": "shoni",
       "en": {
         "stem": "A 6-month-old boy. His guardian, worried that the color of the child's urine is dark, came to the hospital, and it was decided to collect urine for a urine test. The equipment used for urine collection (separate booklet No. 1) is shown separately.\nWhich is appropriate as the equipment to use for collecting this boy's urine?",
-        "options": ["①", "②", "③", "④"]
+        "options": [
+          "①",
+          "②",
+          "③",
+          "④"
+        ]
       },
       "why": "A 6-month-old cannot urinate on request, so 採尿 (urine collection) is done with a 採尿バッグ (urine collection bag for infants, picture ④): a clear, graduated plastic bag with an adhesive opening that is stuck to the cleaned and dried skin round the urethral opening. For a 男児 (boy) the penis is placed inside the opening. The diaper goes on over the bag, which is checked often and removed as soon as urine has collected. Urine soaked into a diaper or pad cannot be tested, and a cup needs a child who can urinate when asked.",
       "each": [
@@ -394,7 +508,12 @@
         "Incorrect: ③ is a 尿取りパッド (urine absorbent pad); like a diaper it soaks up the urine and gives no specimen to test.",
         "Correct: ④ is the adhesive 採尿バッグ (urine collection bag) for infants, stuck round the urethral opening to catch the urine."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115A064",
@@ -417,11 +536,17 @@
       ],
       "japan": "人口動態統計 (Vital Statistics) are compiled by the 厚生労働省 (Ministry of Health, Labour and Welfare). Its definitions: 死産 (stillbirth) is the delivery of a dead fetus at 12 completed weeks of pregnancy or later; 周産期死亡 (perinatal death) is stillbirth at 22 completed weeks or later plus 早期新生児死亡 (early neonatal death, under 1 week of age); 新生児死亡 is death under 4 weeks; 乳児死亡 is death under 1 year. The ministry's glossary gives the denominator of the maternal mortality rate as 出産数 (出生数＋死産数), adding 'or 出生数'.",
       "refs": [
-        { "label": "厚生労働省: 厚生労働統計に用いる主な比率及び用語の解説 (人口動態統計)", "url": "https://www.mhlw.go.jp/toukei/kaisetu/index-hw.html" }
+        {
+          "label": "厚生労働省: 厚生労働統計に用いる主な比率及び用語の解説 (人口動態統計)",
+          "url": "https://www.mhlw.go.jp/toukei/kaisetu/index-hw.html"
+        }
       ],
       "check": {
         "reviewed": true,
-        "note": "Writer's doubt about option 4, not about the key: the ministry's own glossary gives the maternal mortality rate as 年間の妊産婦死亡数 × 100,000 ÷ 年間出産数（出生数＋死産数）（又は年間出生数）, so the formula in option 4 is the alternative the ministry itself allows (the one used for international comparison). Option 3 is unambiguously correct and is the key; option 4 is explained here as not being the standard Japanese formula. Reviewer: option 4's line and the end of why now say plainly that the ministry allows live births as an alternative and that option 3 is chosen as the exact match; option 1's line was reworded, as it said the perinatal deaths themselves were divided."
+        "note": "Writer's doubt about option 4, not about the key: the ministry's own glossary gives the maternal mortality rate as 年間の妊産婦死亡数 × 100,000 ÷ 年間出産数（出生数＋死産数）（又は年間出生数）, so the formula in option 4 is the alternative the ministry itself allows (the one used for international comparison). Option 3 is unambiguously correct and is the key; option 4 is explained here as not being the standard Japanese formula. Reviewer: option 4's line and the end of why now say plainly that the ministry allows live births as an alternative and that option 3 is chosen as the exact match; option 1's line was reworded, as it said the perinatal deaths themselves were divided.",
+        "blind": [
+          3
+        ]
       }
     },
     {
@@ -443,7 +568,12 @@
         "Incorrect: In a normal labor, light food and fluids are encouraged, to supply energy and prevent dehydration and exhaustion.",
         "Incorrect: 努責 (bearing down) begins at full dilation, about 10 cm; pushing at 4 cm tires her and can make the cervix swell or tear."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          1
+        ]
+      }
     }
   ],
   "scenarios": []

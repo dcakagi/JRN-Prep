@@ -28,7 +28,10 @@
       ],
       "check": {
         "reviewed": true,
-        "note": "japan: the shopping example now matches the ministry's list (walking beside her, helping her get to the shop to choose goods herself), and the meeting is said to gather the providers in the plan, not every provider."
+        "note": "japan: the shopping example now matches the ministry's list (walking beside her, helping her get to the shop to choose goods herself), and the meeting is said to gather the providers in the plan, not every provider.",
+        "blind": [
+          2
+        ]
       }
     },
     {
@@ -58,7 +61,10 @@
         }
       ],
       "check": {
-        "reviewed": true
+        "reviewed": true,
+        "blind": [
+          3
+        ]
       }
     },
     {
@@ -88,7 +94,10 @@
         }
       ],
       "check": {
-        "reviewed": true
+        "reviewed": true,
+        "blind": [
+          1
+        ]
       }
     },
     {
@@ -119,7 +128,10 @@
       ],
       "check": {
         "reviewed": true,
-        "note": "Screening rules confirmed against the current 指針 (40 and over, yearly, 問診 and immunochemical 便潜血検査); the 要精検 sentence in japan reworded to match what the 指針 actually says."
+        "note": "Screening rules confirmed against the current 指針 (40 and over, yearly, 問診 and immunochemical 便潜血検査); the 要精検 sentence in japan reworded to match what the 指針 actually says.",
+        "blind": [
+          2
+        ]
       }
     },
     {
@@ -142,7 +154,10 @@
         "Correct: In the pneumoperitoneum method carbon dioxide is blown into the abdominal cavity to create a working space."
       ],
       "check": {
-        "reviewed": true
+        "reviewed": true,
+        "blind": [
+          4
+        ]
       }
     },
     {
@@ -177,7 +192,10 @@
       ],
       "check": {
         "reviewed": true,
-        "note": "japan: BMI cut-offs confirmed (JASSO 25, WHO 25 overweight and 30 obesity, now stated exactly) with refs added; the gruel steps 三分粥 to 全粥 are now glossed and said to vary by hospital."
+        "note": "japan: BMI cut-offs confirmed (JASSO 25, WHO 25 overweight and 30 obesity, now stated exactly) with refs added; the gruel steps 三分粥 to 全粥 are now glossed and said to vary by hospital.",
+        "blind": [
+          2
+        ]
       }
     },
     {
@@ -202,7 +220,10 @@
       "japan": "Basedow病 (Basedow disease) is the usual Japanese name for what English-language textbooks call Graves disease. The Japanese diet is unusually rich in iodine because of seaweed: 昆布 (kelp), わかめ (wakame), ひじき (hijiki), のり (nori). Iodine also hides in 昆布だし (kelp stock), which is in miso soup, noodle broth and many seasonings, so patients are told to check stocks and processed foods as well. Other sources are povidone-iodine うがい薬 (gargle), widely used in Japan, and iodinated contrast media. The hospital tells the patient how long before the test the restriction starts.",
       "check": {
         "reviewed": true,
-        "note": "japan: うがい薬 means gargle in general, so it is now glossed as gargle with povidone-iodine named separately."
+        "note": "japan: うがい薬 means gargle in general, so it is now glossed as gargle with povidone-iodine named separately.",
+        "blind": [
+          3
+        ]
       }
     },
     {
@@ -232,7 +253,10 @@
         }
       ],
       "check": {
-        "reviewed": true
+        "reviewed": true,
+        "blind": [
+          3
+        ]
       }
     },
     {
@@ -257,7 +281,10 @@
       "japan": "Japanese textbooks teach the three classic signs of Basedow disease as メルゼブルグの三徴 (Merseburg triad): 甲状腺腫 (goiter), 眼球突出 (exophthalmos) and 頻脈 (tachycardia). 眼球突出 is the technical word for what Ms. A calls 眼が出る.",
       "check": {
         "reviewed": true,
-        "note": "Stem: 就職が決まった (she is still a student) is now 'I have a job lined up'. Merseburg triad confirmed."
+        "note": "Stem: 就職が決まった (she is still a student) is now 'I have a job lined up'. Merseburg triad confirmed.",
+        "blind": [
+          4
+        ]
       }
     },
     {
@@ -280,7 +307,10 @@
         "Incorrect: With a visual field defect alone, patients usually notice the loss and compensate by turning the head; she shows no such awareness."
       ],
       "check": {
-        "reviewed": true
+        "reviewed": true,
+        "blind": [
+          2
+        ]
       }
     },
     {
@@ -304,7 +334,10 @@
       ],
       "japan": "頑張って and 頑張りましょう are the everyday Japanese words of encouragement, and a nurse new to Japan will hear and want to use them constantly. Japanese nursing education teaches caution with them: to a patient who is depressed, exhausted or already doing all she can, they can sound like a demand for more effort. In exam questions like this one, an option that simply urges such a patient to 頑張る is usually a wrong one.",
       "check": {
-        "reviewed": true
+        "reviewed": true,
+        "blind": [
+          3
+        ]
       }
     },
     {
@@ -336,7 +369,11 @@
         }
       ],
       "check": {
-        "reviewed": true
+        "reviewed": true,
+        "blind": [
+          2,
+          3
+        ]
       }
     },
     {
@@ -379,7 +416,10 @@
       ],
       "check": {
         "reviewed": true,
-        "note": "japan: 'life conference' was the writer's own English for 人生会議; it is now marked as a literal translation (no official English name was found), and the 2018 naming is cited."
+        "note": "japan: 'life conference' was the writer's own English for 人生会議; it is now marked as a literal translation (no official English name was found), and the 2018 naming is cited.",
+        "blind": [
+          3
+        ]
       }
     },
     {
@@ -414,7 +454,10 @@
       ],
       "check": {
         "reviewed": true,
-        "note": "japan: cause-of-death ranking brought up to the 2025 final figures (老衰 still third) with that ref added; option 4 now keeps the polite request (ください) instead of 'must not'."
+        "note": "japan: cause-of-death ranking brought up to the 2025 final figures (老衰 still third) with that ref added; option 4 now keeps the polite request (ください) instead of 'must not'.",
+        "blind": [
+          2
+        ]
       }
     },
     {
@@ -445,7 +488,10 @@
       ],
       "check": {
         "reviewed": true,
-        "note": "japan: the 配置医師 statement softened to what the ministry's material says (required but not necessarily full-time, so often absent; reached on call) and cited; option 4 drops an added 'the'."
+        "note": "japan: the 配置医師 statement softened to what the ministry's material says (required but not necessarily full-time, so often absent; reached on call) and cited; option 4 drops an added 'the'.",
+        "blind": [
+          4
+        ]
       }
     }
   ],

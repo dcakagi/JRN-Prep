@@ -19,7 +19,12 @@
         "Incorrect: 感染 (infection) defines 化膿性乳腺炎 (suppurative mastitis). Stagnation mastitis comes from retained milk, without bacteria.",
         "Incorrect: Little milk is made right after delivery. Stasis appears some days later, when secretion increases and drainage cannot keep up."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          1
+        ]
+      }
     },
     {
       "id": "115B067",
@@ -40,7 +45,12 @@
         "Incorrect: 温罨法 (hot compress) relaxes the uterine muscle and may increase bleeding. A cold compress, 冷罨法, is what promotes contraction.",
         "Correct: Massaging the soft fundus stimulates the muscle to contract, which firms the uterus and reduces bleeding."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115B068",
@@ -63,10 +73,21 @@
       ],
       "japan": "精神保健及び精神障害者福祉に関する法律 (Mental Health and Welfare Act) has five forms of admission. 任意入院: the patient consents. 医療保護入院: a family member, or the mayor, consents after one designated physician's examination. 応急入院: family consent cannot be obtained, 72 hours. 措置入院: ordered by the prefectural governor when two designated physicians agree there is a risk of harm to self or others (自傷他害). 緊急措置入院: one physician, 72 hours. A 精神保健指定医 is a physician designated by the Minister of Health, Labour and Welfare. Requests under Article 38-4 are examined by the 精神医療審査会 (psychiatric review board).",
       "refs": [
-        { "label": "e-Gov 法令検索: 精神保健及び精神障害者福祉に関する法律 (第21条, 第29条, 第29条の2, 第33条の6, 第38条の4)", "url": "https://laws.e-gov.go.jp/law/325AC0100000123" },
-        { "label": "国立精神・神経医療研究センター こころの情報サイト: 精神科の入院制度", "url": "https://kokoro.ncnp.go.jp/support_hospitalizatio.php" }
+        {
+          "label": "e-Gov 法令検索: 精神保健及び精神障害者福祉に関する法律 (第21条, 第29条, 第29条の2, 第33条の6, 第38条の4)",
+          "url": "https://laws.e-gov.go.jp/law/325AC0100000123"
+        },
+        {
+          "label": "国立精神・神経医療研究センター こころの情報サイト: 精神科の入院制度",
+          "url": "https://kokoro.ncnp.go.jp/support_hospitalizatio.php"
+        }
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          2
+        ]
+      }
     },
     {
       "id": "115B069",
@@ -88,7 +109,12 @@
         "Incorrect: 就労継続支援 (continuous employment support) offers a place to work. He asked for people to talk with, not for work."
       ],
       "japan": "ピアサポーター: in Japanese mental health care, people with lived experience of mental illness support others in hospital discharge support, community support offices and self-help groups. 公認心理師 is the national licence for psychologists. 成年後見制度 (adult guardianship) is set by the Civil Code (民法). 就労継続支援 is a welfare service under 障害者総合支援法 for people for whom ordinary employment is difficult.",
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          3
+        ]
+      }
     },
     {
       "id": "115B070",
@@ -111,9 +137,18 @@
       ],
       "japan": "The 日本看護協会 (Japanese Nursing Association) runs DiNQL, a database in which hospitals compare ward data on nursing work and quality. Its 2026 item list puts the 離職率 (turnover rate) of nursing staff among the basic hospital and ward information, with staffing numbers, qualifications and years of service, apart from patient results such as pressure ulcers, falls and medication errors.",
       "refs": [
-        { "label": "日本看護協会: 労働と看護の質向上のためのデータベース (DiNQL) 事業 2026年度データ項目 (確定版)", "url": "https://www.nurse.or.jp/nursing/assets/hyokaichiran_kakutei_2026.pdf" }
+        {
+          "label": "日本看護協会: 労働と看護の質向上のためのデータベース (DiNQL) 事業 2026年度データ項目 (確定版)",
+          "url": "https://www.nurse.or.jp/nursing/assets/hyokaichiran_kakutei_2026.pdf"
+        }
       ],
-      "check": { "reviewed": true, "note": "Re-checked with care because an independent solver was unsure; the key holds. Added a sentence on why turnover counts as structure rather than outcome, and a japan note, with reference, on where the Japanese Nursing Association's DiNQL lists turnover." }
+      "check": {
+        "reviewed": true,
+        "note": "Re-checked with care because an independent solver was unsure; the key holds. Added a sentence on why turnover counts as structure rather than outcome, and a japan note, with reference, on where the Japanese Nursing Association's DiNQL lists turnover.",
+        "blind": [
+          1
+        ]
+      }
     },
     {
       "id": "115B071",
@@ -135,7 +170,12 @@
         "Correct: Written steps let every nurse give care of a fixed, safe level, whoever is on duty."
       ],
       "japan": "Japanese hospitals keep two sets of documents: 看護基準 (nursing standards: what care is provided for a given condition or situation) and 看護手順 (nursing procedures: how each technique is carried out, step by step). The exam asks about both under nursing management.",
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115B072",
@@ -158,9 +198,17 @@
       ],
       "japan": "医療安全管理者: Japanese hospitals appoint a medical safety manager. The Ministry of Health, Labour and Welfare's guideline (医療安全管理者の業務指針, revised March 2020) gives the duties: taking part in building the safety system for the whole organization, staff education and training, collecting and analysing information, planning countermeasures, responding to accidents and fostering a safety culture. Among the analysis methods it names is work-flow (process) analysis.",
       "refs": [
-        { "label": "厚生労働省: 医療安全管理者の業務指針および養成のための研修プログラム作成指針 (令和2年3月改定)", "url": "https://www.mhlw.go.jp/content/10800000/000898761.pdf" }
+        {
+          "label": "厚生労働省: 医療安全管理者の業務指針および養成のための研修プログラム作成指針 (令和2年3月改定)",
+          "url": "https://www.mhlw.go.jp/content/10800000/000898761.pdf"
+        }
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          1
+        ]
+      }
     },
     {
       "id": "115B073",
@@ -181,7 +229,12 @@
         "Correct: ASD appears within the first month after the event, which overlaps the subacute phase, so nurses watch for it and give care.",
         "Incorrect: PTSD is diagnosed only when symptoms continue for more than one month, so intervention belongs to the chronic phase."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          3
+        ]
+      }
     },
     {
       "id": "115B074",
@@ -204,14 +257,38 @@
       ],
       "japan": "母子保健法 (Maternal and Child Health Act): a pregnant woman notifies the mayor of her municipality and is given the 母子健康手帳. 戸籍法 (Family Register Act): a birth is registered within 14 days; for a foreign national the notification is filed where the person filing is, or where the child was born. 出産育児一時金: in principle 500,000 yen, or 488,000 yen for a birth outside the 産科医療補償制度 (obstetric compensation system). Normal delivery is not covered as medical treatment, and the lump sum pays toward its cost. A 2026 amendment of the Health Insurance Act (令和8年法律第31号) is to bring in, by a date set within two years of June 2026, a payment for a standard delivery made directly to the facility; facilities may keep the lump sum for the time being. A child of two foreign parents does not get Japanese nationality by being born in Japan, so the parents also register the birth with their own country's embassy or consulate.",
       "refs": [
-        { "label": "e-Gov 法令検索: 母子保健法 (第15条, 第16条)", "url": "https://laws.e-gov.go.jp/law/340AC0000000141" },
-        { "label": "e-Gov 法令検索: 戸籍法 (第25条, 第49条, 第51条)", "url": "https://laws.e-gov.go.jp/law/322AC0000000224" },
-        { "label": "e-Gov 法令検索: 国民健康保険法 (第58条)", "url": "https://laws.e-gov.go.jp/law/333AC0000000192" },
-        { "label": "厚生労働省: 出産育児一時金等について", "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/shussan" },
-        { "label": "厚生労働省: 出産育児一時金の額 (本人支給分48.8万円, 産科医療補償制度の掛金分1.2万円), 検討会資料 令和6年6月", "url": "https://www.mhlw.go.jp/content/12401000/001267928.pdf" },
-        { "label": "厚生労働省: 医療保険制度における出産に対する支援の強化について (令和8年法律第31号の概要), 医療保険部会資料 令和8年10月", "url": "https://www.mhlw.go.jp/content/12401000/001759823.pdf" }
+        {
+          "label": "e-Gov 法令検索: 母子保健法 (第15条, 第16条)",
+          "url": "https://laws.e-gov.go.jp/law/340AC0000000141"
+        },
+        {
+          "label": "e-Gov 法令検索: 戸籍法 (第25条, 第49条, 第51条)",
+          "url": "https://laws.e-gov.go.jp/law/322AC0000000224"
+        },
+        {
+          "label": "e-Gov 法令検索: 国民健康保険法 (第58条)",
+          "url": "https://laws.e-gov.go.jp/law/333AC0000000192"
+        },
+        {
+          "label": "厚生労働省: 出産育児一時金等について",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/shussan"
+        },
+        {
+          "label": "厚生労働省: 出産育児一時金の額 (本人支給分48.8万円, 産科医療補償制度の掛金分1.2万円), 検討会資料 令和6年6月",
+          "url": "https://www.mhlw.go.jp/content/12401000/001267928.pdf"
+        },
+        {
+          "label": "厚生労働省: 医療保険制度における出産に対する支援の強化について (令和8年法律第31号の概要), 医療保険部会資料 令和8年10月",
+          "url": "https://www.mhlw.go.jp/content/12401000/001759823.pdf"
+        }
       ],
-      "check": { "reviewed": true, "note": "Removed the Immigration Services Agency guidebook reference, which could not be opened to confirm it. In japan: a foreign national's birth may also be registered where the child was born (Family Register Act Article 51), and added the 2026 Health Insurance Act amendment that is to replace the lump sum, with MHLW references." }
+      "check": {
+        "reviewed": true,
+        "note": "Removed the Immigration Services Agency guidebook reference, which could not be opened to confirm it. In japan: a foreign national's birth may also be registered where the child was born (Family Register Act Article 51), and added the 2026 Health Insurance Act amendment that is to replace the lump sum, with MHLW references.",
+        "blind": [
+          3
+        ]
+      }
     },
     {
       "id": "115B075",
@@ -234,7 +311,12 @@
         "Incorrect: A 卵母細胞 (oocyte) has a single large nucleus.",
         "Correct: Skeletal muscle fibres are made by fusion of cells and contain many nuclei."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          5
+        ]
+      }
     },
     {
       "id": "115B076",
@@ -257,14 +339,26 @@
         "Correct: The atria are still relaxed when ventricular pressure falls below atrial pressure and the atrioventricular valves open.",
         "Incorrect: Ventricular systole starts when the atrioventricular valves close. Pressure rises with all valves shut before the arterial valves open."
       ],
-      "check": { "reviewed": true, "note": "Made the correct option's line precise: the atrioventricular valves open when ventricular pressure falls below atrial pressure, not when the ventricles finish relaxing." }
+      "check": {
+        "reviewed": true,
+        "note": "Made the correct option's line precise: the atrioventricular valves open when ventricular pressure falls below atrial pressure, not when the ventricles finish relaxing.",
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115B077",
       "subject": "jintai",
       "en": {
         "stem": "The process of spermatogenesis is shown in the figure.\nAt which point do the chromosomes go from diploid (2n) to haploid (n)?",
-        "options": ["①", "②", "③", "④", "⑤"]
+        "options": [
+          "①",
+          "②",
+          "③",
+          "④",
+          "⑤"
+        ]
       },
       "why": "The circled numbers label the arrows, the steps between cells: ① 始原生殖細胞 (primordial germ cell) to 精祖細胞 (spermatogonium), ② to 一次精母細胞 (primary spermatocyte), ③ to 二次精母細胞 (secondary spermatocyte), ④ to 精子細胞 (spermatid), ⑤ to 精子 (sperm). ③ and ④ are the two divisions of 減数分裂 (meiosis). The ministry's answer is ④, the second division. It fits when 2n and n are read as amounts of DNA: a secondary spermatocyte's 23 chromosomes still have two chromatids each, and only the spermatid holds one single set, n. Take care: many textbooks put the halving of the chromosome number at ③.",
       "each": [
@@ -274,7 +368,13 @@
         "Correct: Arrow ④, the second meiotic division, separates the sister chromatids, so each spermatid holds one single, unduplicated set, n.",
         "Incorrect: Arrow ⑤ is spermiogenesis, a change of shape only: head, acrosome and tail form. The chromosomes are already n."
       ],
-      "check": { "reviewed": true, "note": "Doubt about the key. By the usual definition the chromosome number is halved at the first meiotic division (③ in the figure: primary spermatocyte 2n, secondary spermatocyte n with two chromatids per chromosome), which would make ③ the answer. The ministry's key is ④, which fits only if 2n and n are read as DNA amount, or as sets of unduplicated chromosomes. The ministry published no correction notice for this question. The explanation gives the key's reading and warns the reader that textbooks differ. Reviewer: the why and each lines had labelled ①–⑤ as cells; in the figure they label the arrows, the steps between cells, and the text now says so. The explanation was re-checked because an independent solver who was not shown the key answered ③; the key ④ is kept, with the textbook warning." }
+      "check": {
+        "reviewed": true,
+        "note": "Doubt about the key. By the usual definition the chromosome number is halved at the first meiotic division (③ in the figure: primary spermatocyte 2n, secondary spermatocyte n with two chromatids per chromosome), which would make ③ the answer. The ministry's key is ④, which fits only if 2n and n are read as DNA amount, or as sets of unduplicated chromosomes. The ministry published no correction notice for this question. The explanation gives the key's reading and warns the reader that textbooks differ. Reviewer: the why and each lines had labelled ①–⑤ as cells; in the figure they label the arrows, the steps between cells, and the text now says so. The explanation was re-checked because an independent solver who was not shown the key answered ③; the key ④ is kept, with the textbook warning.",
+        "blind": [
+          3
+        ]
+      }
     },
     {
       "id": "115B078",
@@ -297,7 +397,12 @@
         "Correct: Blocked venous return from the head causes swelling of the face and neck.",
         "Incorrect: 胸水貯留 (pleural effusion) may accompany the causative cancer, but it is not the sign that characterizes this syndrome."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115B079",
@@ -320,7 +425,13 @@
         "Incorrect: In the 成熟期 collagen is remodelled and the red scar turns pale and firm. Granulation has already been replaced.",
         "Correct: Fibroblasts and new capillaries proliferate and fill the defect with granulation tissue."
       ],
-      "check": { "reviewed": true, "note": "Corrected the why: wound contraction and epithelialization take place within the proliferative phase, not after it." }
+      "check": {
+        "reviewed": true,
+        "note": "Corrected the why: wound contraction and epithelialization take place within the proliferative phase, not after it.",
+        "blind": [
+          5
+        ]
+      }
     },
     {
       "id": "115B080",
@@ -343,7 +454,12 @@
         "Incorrect: 視力低下 (decreased visual acuity) relates to retinopathy in long-standing diabetes or hypertension with chronic kidney disease.",
         "Incorrect: 足のムズムズ is the creeping feeling of restless legs syndrome, a complaint of chronic renal failure and dialysis patients."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          2
+        ]
+      }
     },
     {
       "id": "115B081",
@@ -368,9 +484,17 @@
       ],
       "japan": "障害者総合支援法 divides 相談支援 (consultation support) into basic, community and plan consultation. 地域相談支援 (community consultation support) consists of 地域移行支援 and 地域定着支援. The person gets a decision from the municipality, which pays the benefit, and the service is given by a provider designated by the prefectural governor. Moving long-stay psychiatric inpatients to community life (地域移行) is a standing policy goal in Japan, so this pair of services is a regular exam topic.",
       "refs": [
-        { "label": "e-Gov 法令検索: 障害者の日常生活及び社会生活を総合的に支援するための法律 (第5条第19項, 第21項, 第22項)", "url": "https://laws.e-gov.go.jp/law/417AC0000000123" }
+        {
+          "label": "e-Gov 法令検索: 障害者の日常生活及び社会生活を総合的に支援するための法律 (第5条第19項, 第21項, 第22項)",
+          "url": "https://laws.e-gov.go.jp/law/417AC0000000123"
+        }
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          3
+        ]
+      }
     },
     {
       "id": "115B082",
@@ -393,7 +517,13 @@
         "Incorrect: 手術 (surgery), with the bed rest that follows, raises the risk of deep vein thrombosis.",
         "Correct: Hormonal relaxation of the veins, greater blood volume and pressure from the uterus raise venous pressure in the legs."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          3,
+          5
+        ]
+      }
     },
     {
       "id": "115B083",
@@ -416,7 +546,13 @@
         "Incorrect: A 静脈瘤 (varix) of the rectal veins describes 痔核 (hemorrhoids), a different disease.",
         "Incorrect: Weak 骨盤底筋群 (pelvic floor muscles) lead to rectal prolapse or incontinence, not to a fistula."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          2,
+          3
+        ]
+      }
     },
     {
       "id": "115B084",
@@ -441,9 +577,18 @@
       ],
       "japan": "Japan has national criteria, 急性膵炎重症度判定基準, drawn up by a Ministry of Health, Labour and Welfare research group. They have two parts: nine 予後因子 (prognostic factors, one point each) and a 造影CT Grade of 1 to 3, based on how far inflammation spreads outside the pancreas and how much of the gland does not enhance. Three or more points, or CT Grade 2 or higher, is 重症 (severe).",
       "refs": [
-        { "label": "岩手県: 重症急性膵炎 (急性膵炎の診断基準, 重症度判定基準)", "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/003/060/3juusyoukyuuseisuien.pdf" }
+        {
+          "label": "岩手県: 重症急性膵炎 (急性膵炎の診断基準, 重症度判定基準)",
+          "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/003/060/3juusyoukyuuseisuien.pdf"
+        }
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          2,
+          5
+        ]
+      }
     },
     {
       "id": "115B085",
@@ -468,10 +613,23 @@
       ],
       "japan": "Defined in law (地域における医療及び介護の総合的な確保の促進に関する法律, the act on comprehensively securing medical and long-term care in the community) as a system securing medical care, long-term care, prevention, housing and support for independent daily living for older people. The Ministry of Health, Labour and Welfare built it toward 2025, when the baby-boom generation reached 75, and now aims to deepen it toward 2040. 市町村 (municipalities), the insurers of long-term care insurance, are at the centre, with prefectures in support. 地域包括支援センター are established by municipalities under 介護保険法 (Long-Term Care Insurance Act).",
       "refs": [
-        { "label": "厚生労働省: 地域包括ケアシステム (地域包括ケアシステムの姿)", "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/chiiki-houkatsu/dl/link1-4.pdf" },
-        { "label": "厚生労働省: 地域包括ケアシステム", "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/chiiki-houkatsu/" }
+        {
+          "label": "厚生労働省: 地域包括ケアシステム (地域包括ケアシステムの姿)",
+          "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/chiiki-houkatsu/dl/link1-4.pdf"
+        },
+        {
+          "label": "厚生労働省: 地域包括ケアシステム",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/chiiki-houkatsu/"
+        }
       ],
-      "check": { "reviewed": true, "note": "Updated japan: the 2025 target has passed, and the ministry now aims to deepen the system toward 2040 (checked on its page)." }
+      "check": {
+        "reviewed": true,
+        "note": "Updated japan: the 2025 target has passed, and the ministry now aims to deepen the system toward 2040 (checked on its page).",
+        "blind": [
+          1,
+          2
+        ]
+      }
     },
     {
       "id": "115B086",
@@ -496,11 +654,26 @@
       ],
       "japan": "民生委員 are residents who, in a spirit of social service, take consultations from neighbours in need, such as older people living alone, families in poverty and parents raising children, and connect them with the welfare office and services. They receive no salary. 主任児童委員 (chief child welfare commissioners) are named from among them by the minister. Figures from the Ministry of Health, Labour and Welfare for the nationwide re-appointment of 1 December 2025: fixed number 240,971, commissioned 220,880.",
       "refs": [
-        { "label": "e-Gov 法令検索: 民生委員法 (第5条, 第10条)", "url": "https://laws.e-gov.go.jp/law/323AC0000000198" },
-        { "label": "e-Gov 法令検索: 児童福祉法 (第16条)", "url": "https://laws.e-gov.go.jp/law/322AC0000000164" },
-        { "label": "厚生労働省: 令和7年度民生委員・児童委員の一斉改選結果", "url": "https://www.mhlw.go.jp/stf/newpage_68263.html" }
+        {
+          "label": "e-Gov 法令検索: 民生委員法 (第5条, 第10条)",
+          "url": "https://laws.e-gov.go.jp/law/323AC0000000198"
+        },
+        {
+          "label": "e-Gov 法令検索: 児童福祉法 (第16条)",
+          "url": "https://laws.e-gov.go.jp/law/322AC0000000164"
+        },
+        {
+          "label": "厚生労働省: 令和7年度民生委員・児童委員の一斉改選結果",
+          "url": "https://www.mhlw.go.jp/stf/newpage_68263.html"
+        }
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          1,
+          3
+        ]
+      }
     },
     {
       "id": "115B087",
@@ -523,7 +696,13 @@
         "Correct: A thickened tubular basement membrane, with tubular atrophy, is a structural change of the aging kidney.",
         "Incorrect: 糸球体濾過量 (GFR) decreases as nephrons are lost, which matters when doses of drugs are decided."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          3,
+          4
+        ]
+      }
     },
     {
       "id": "115B088",
@@ -548,9 +727,18 @@
       ],
       "japan": "Japanese law and textbooks divide childhood as 新生児 (newborn, the first 28 days), 乳児 (infant, under 1 year), 幼児 (from 1 year until entering elementary school) and 学童 (school age). The first three are defined in 母子保健法 (Maternal and Child Health Act). The exam expects these age bands.",
       "refs": [
-        { "label": "e-Gov 法令検索: 母子保健法 (第6条)", "url": "https://laws.e-gov.go.jp/law/340AC0000000141" }
+        {
+          "label": "e-Gov 法令検索: 母子保健法 (第6条)",
+          "url": "https://laws.e-gov.go.jp/law/340AC0000000141"
+        }
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          1,
+          4
+        ]
+      }
     },
     {
       "id": "115B089",
@@ -575,10 +763,23 @@
       ],
       "japan": "ストレスチェック制度 (stress check system) under 労働安全衛生法 (Industrial Safety and Health Act): employers have workers' psychological burden tested, and a worker judged highly stressed who asks for it receives 面接指導 (an interview with a physician). The ministry's manual defines the three levels as above. It also says the system as a whole aims mainly at primary prevention; this question classes the follow-up interview of a high-stress worker as secondary prevention.",
       "refs": [
-        { "label": "厚生労働省: 労働安全衛生法に基づくストレスチェック制度実施マニュアル", "url": "https://www.mhlw.go.jp/content/11300000/001671531.pdf" },
-        { "label": "e-Gov 法令検索: 労働安全衛生法 (第66条の10)", "url": "https://laws.e-gov.go.jp/law/347AC0000000057" }
+        {
+          "label": "厚生労働省: 労働安全衛生法に基づくストレスチェック制度実施マニュアル",
+          "url": "https://www.mhlw.go.jp/content/11300000/001671531.pdf"
+        },
+        {
+          "label": "e-Gov 法令検索: 労働安全衛生法 (第66条の10)",
+          "url": "https://laws.e-gov.go.jp/law/347AC0000000057"
+        }
       ],
-      "check": { "reviewed": true, "note": "No doubt about the key, but note for the reviewer: the ministry's stress check manual says the system's main purpose is primary prevention and describes the physician interview as a way to prevent mental health problems before they arise. The key classes option 5 as secondary (early detection and response). Options 1, 2 and 3 are plainly primary, primary and tertiary, so 4 and 5 are the only possible pair." }
+      "check": {
+        "reviewed": true,
+        "note": "No doubt about the key, but note for the reviewer: the ministry's stress check manual says the system's main purpose is primary prevention and describes the physician interview as a way to prevent mental health problems before they arise. The key classes option 5 as secondary (early detection and response). Options 1, 2 and 3 are plainly primary, primary and tertiary, so 4 and 5 are the only possible pair.",
+        "blind": [
+          4,
+          5
+        ]
+      }
     },
     {
       "id": "115B090",
@@ -602,7 +803,13 @@
         "Incorrect: Whether 身体的拘束 (physical restraint) is used is decided by the physician and care team. The liaison nurse helps find alternatives."
       ],
       "japan": "In Japan this role is usually held by a 精神看護専門看護師 (certified nurse specialist in psychiatric mental health nursing), certified by the Japanese Nursing Association after a master's course. The roles of a 専門看護師 (certified nurse specialist) are practice, consultation, coordination, ethical coordination, education and research. Many general hospitals also have a 精神科リエゾンチーム (psychiatric liaison team) in which such a nurse works with a psychiatrist and other staff.",
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          3,
+          4
+        ]
+      }
     }
   ],
   "scenarios": []

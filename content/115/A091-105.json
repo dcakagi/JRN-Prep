@@ -21,9 +21,18 @@
       ],
       "japan": "地域連携クリニカルパス, also written 地域連携クリティカルパス, is used in Japan for conditions such as stroke and hip fracture. The acute-care hospital, the 回復期リハビリテーション病院 (recovery-phase rehabilitation hospital) and the かかりつけ医 (family doctor) each have a stated part, and the patient is shown the whole course in advance. The aim is 地域完結型医療: care completed within the region, not within one hospital. The ministry's definition speaks of sharing among 医療機関 (medical institutions). Under the medical fee rules for the 地域連携診療計画, the plan may also be shared with care providers, among them the care manager's 居宅介護支援事業者 (home care support office).",
       "refs": [
-        { "label": "Ministry of Health, Labour and Welfare: 地域連携クリティカルパスとは (Central Social Insurance Medical Council material, 31 October 2007)", "url": "https://www.mhlw.go.jp/shingi/2007/10/dl/s1031-5e.pdf" }
+        {
+          "label": "Ministry of Health, Labour and Welfare: 地域連携クリティカルパスとは (Central Social Insurance Medical Council material, 31 October 2007)",
+          "url": "https://www.mhlw.go.jp/shingi/2007/10/dl/s1031-5e.pdf"
+        }
       ],
-      "check": { "reviewed": true, "note": "Key not doubted. Option 1 is the closest distractor: in practice hospitals do pass information to the care manager at discharge. It is explained as wrong on the ministry's definition, by which the pathway is the plan shared among the treating medical institutions. Reviewer: the fee-schedule rules for the 地域連携診療計画 let it be shared with care providers too, including the care manager's office, so why and the line on option 1 no longer say the pathway never reaches the care manager, only that this is not its core; japan says so." }
+      "check": {
+        "reviewed": true,
+        "note": "Key not doubted. Option 1 is the closest distractor: in practice hospitals do pass information to the care manager at discharge. It is explained as wrong on the ministry's definition, by which the pathway is the plan shared among the treating medical institutions. Reviewer: the fee-schedule rules for the 地域連携診療計画 let it be shared with care providers too, including the care manager's office, so why and the line on option 1 no longer say the pathway never reaches the care manager, only that this is not its core; japan says so.",
+        "blind": [
+          2
+        ]
+      }
     },
     {
       "id": "115A092",
@@ -46,10 +55,22 @@
       ],
       "japan": "感染症法 (Infectious Diseases Control Law): 感染性胃腸炎 is a 五類感染症 (category V infectious disease) under 定点把握 (sentinel surveillance). Designated pediatric sentinel clinics report weekly totals to the 保健所 (public health center); other physicians do not notify single cases. The ministry's norovirus guidance: wash hands with soap and running water, for which alcohol hand rub is not a substitute; soiled linen is first washed gently in water with detergent, then disinfected by hot-water washing at 85 ℃ for 1 minute or more, or with sodium hypochlorite.",
       "refs": [
-        { "label": "Ministry of Health, Labour and Welfare: 感染症法に基づく医師の届出のお願い (list of notifiable diseases; 感染性胃腸炎 under sentinel surveillance)", "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/kekkaku-kansenshou11/01.html" },
-        { "label": "Ministry of Health, Labour and Welfare: ノロウイルスに関するQ&A (handwashing; handling of soiled linen)", "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuchu/kanren/yobou/040204-1.html" }
+        {
+          "label": "Ministry of Health, Labour and Welfare: 感染症法に基づく医師の届出のお願い (list of notifiable diseases; 感染性胃腸炎 under sentinel surveillance)",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/kekkaku-kansenshou11/01.html"
+        },
+        {
+          "label": "Ministry of Health, Labour and Welfare: ノロウイルスに関するQ&A (handwashing; handling of soiled linen)",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuchu/kanren/yobou/040204-1.html"
+        }
       ],
-      "check": { "reviewed": true, "note": "Reviewer: the line on option 4 no longer says soiled clothing is washed separately, which the cited ministry Q&A does not say; it now follows the Q&A (gentle pre-wash, then 85 ℃ hot water or sodium hypochlorite)." }
+      "check": {
+        "reviewed": true,
+        "note": "Reviewer: the line on option 4 no longer says soiled clothing is washed separately, which the cited ministry Q&A does not say; it now follows the Q&A (gentle pre-wash, then 85 ℃ hot water or sodium hypochlorite).",
+        "blind": [
+          2
+        ]
+      }
     },
     {
       "id": "115A093",
@@ -70,7 +91,12 @@
         "Correct: Short, simple sentences spoken slowly are easier to follow in aphasia and keep the exchange calm for both sides.",
         "Incorrect: The reverse is true. 表情 (facial expression), gesture and pointing carry what his words cannot, so they are watched closely."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          3
+        ]
+      }
     },
     {
       "id": "115A094",
@@ -92,7 +118,13 @@
         "Incorrect: 深部静脈血栓症 (deep vein thrombosis) is guarded against in every surgical patient, but he is not obese and the data show no special risk."
       ],
       "japan": "Japanese practice and this exam use the ブリンクマン指数 (Brinkman index): cigarettes per day multiplied by years of smoking. Here 20 a day for 36 years gives 720, a heavy smoking history. In Japanese lung function reports %VC is ％肺活量 and FEV1% is 1秒率; %VC under 80 % is 拘束性 (restrictive), FEV1% under 70 % is 閉塞性 (obstructive), and both together are 混合性 (mixed).",
-      "check": { "reviewed": true, "note": "Reviewer: why no longer states as fact that his sputum is abundant (an inference from smoking), and the line on option 1 says Hb and the other values are normal or nearly so, since Hb 13.6 g/dL sits at the lower edge of the male range." }
+      "check": {
+        "reviewed": true,
+        "note": "Reviewer: why no longer states as fact that his sputum is abundant (an inference from smoking), and the line on option 1 says Hb and the other values are normal or nearly so, since Hb 13.6 g/dL sits at the lower edge of the male range.",
+        "blind": [
+          2
+        ]
+      }
     },
     {
       "id": "115A095",
@@ -113,7 +145,12 @@
         "Incorrect: A bag above the 挿入部 (insertion site) lets drainage flow back and risks infection; bags are kept lower than the site.",
         "Correct: Comparing the 固定位置 (fixation position) and markings before and after mobilization finds slipping, pulling out or kinking early."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115A096",
@@ -134,7 +171,12 @@
         "Incorrect: He manages only 50 to 70 % of small meals; frequent small meals and 間食 (snacks) are needed to secure his intake.",
         "Incorrect: Washing food down sends food and fluid through quickly and risks choking, aspiration and regurgitation; he should pause and chew more."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          1
+        ]
+      }
     },
     {
       "id": "115A097",
@@ -156,7 +198,12 @@
         "Incorrect: HbA1c 8.5 % is above the usual goal of under 7.0 %, so 血糖コントロール (blood glucose control) is poor."
       ],
       "japan": "The 日本糖尿病学会 (Japan Diabetes Society) sets the HbA1c goal for preventing complications at under 7.0 %. 糖尿病性腎症 (diabetic nephropathy) has for many years been the most common primary disease among patients newly starting dialysis in Japan, so this course, from 微量アルブミン尿 (microalbuminuria) to renal failure, is a standard exam case.",
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          3
+        ]
+      }
     },
     {
       "id": "115A098",
@@ -178,7 +225,13 @@
         "Incorrect: Slow, continuous removal of water and solutes makes the burden on the 心血管系 (cardiovascular system) smaller than in hemodialysis."
       ],
       "japan": "In Japan nearly all dialysis patients receive 血液透析 (hemodialysis) at a hospital or clinic, usually 3 times a week, which is what Ms. A says she cannot manage; 腹膜透析 is chosen by a small minority. One form, started in the next question, is 連続携行式腹膜透析 (CAPD), in which the patient changes the bag of fluid several times a day at home or at work and attends the hospital only once or twice a month; in the other, APD, a machine exchanges the fluid during the night.",
-      "check": { "reviewed": true, "note": "Reviewer: japan no longer calls CAPD the usual form of peritoneal dialysis in Japan (APD, exchanges by machine overnight, is the other form); it now names both." }
+      "check": {
+        "reviewed": true,
+        "note": "Reviewer: japan no longer calls CAPD the usual form of peritoneal dialysis in Japan (APD, exchanges by machine overnight, is the other form); it now names both.",
+        "blind": [
+          3
+        ]
+      }
     },
     {
       "id": "115A099",
@@ -201,10 +254,21 @@
       ],
       "japan": "日本腎臓学会 (Japanese Society of Nephrology), 慢性腎臓病に対する食事療法基準 2014年版 (dietary standard for chronic kidney disease, 2014), for 腹膜透析: energy 30 to 35 kcal per kg of standard body weight a day, minus the energy of glucose absorbed through the peritoneum; protein 0.9 to 1.2 g/kg/day; salt in g/day = water removed (L) × 7.5 + urine volume (L) × 5; water = water removed + urine volume; potassium 制限なし (no restriction), restricted as in hemodialysis if hyperkalemia is found. For 血液透析 (hemodialysis) the same table limits potassium to 2,000 mg/day or less, a contrast the exam likes.",
       "refs": [
-        { "label": "Japanese Society of Nephrology: 慢性腎臓病に対する食事療法基準 2014年版 (table for stage 5D, peritoneal dialysis)", "url": "https://jsn.or.jp/journal/document/56_5/553-599.pdf" },
-        { "label": "Japanese Society for Dialysis Therapy: 腹膜透析ガイドライン 2019, Part 1 第三章 栄養管理 (energy, protein, salt, potassium)", "url": "https://www.jsdt.or.jp/tools/file/download.cgi/2655/PDGL2019_06Part1第三章_栄養管理.pdf" }
+        {
+          "label": "Japanese Society of Nephrology: 慢性腎臓病に対する食事療法基準 2014年版 (table for stage 5D, peritoneal dialysis)",
+          "url": "https://jsn.or.jp/journal/document/56_5/553-599.pdf"
+        },
+        {
+          "label": "Japanese Society for Dialysis Therapy: 腹膜透析ガイドライン 2019, Part 1 第三章 栄養管理 (energy, protein, salt, potassium)",
+          "url": "https://www.jsdt.or.jp/tools/file/download.cgi/2655/PDGL2019_06Part1第三章_栄養管理.pdf"
+        }
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          2
+        ]
+      }
     },
     {
       "id": "115A100",
@@ -228,7 +292,13 @@
         "Correct: Shouting and moving the arms during sleep at night is レム睡眠行動障害 (REM sleep behavior disorder)."
       ],
       "japan": "要介護認定 (certification of long-term care need) under the 介護保険法 (Long-Term Care Insurance Act): the person applies to the municipality and is graded 要支援1 or 2 (support levels, the lightest) or 要介護1 to 5 (care levels). 要支援 opens the way to 予防給付 (preventive benefits), on which the next two questions turn.",
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          1,
+          5
+        ]
+      }
     },
     {
       "id": "115A101",
@@ -251,9 +321,17 @@
       ],
       "japan": "介護保険 (long-term care insurance) pays for 住宅改修 (home modification) at 要支援 as well as 要介護 levels, and 手すりの取付け (fitting handrails) is the first type on the ministry's list. The limit is 200,000 yen per person, the same at every level. The user first consults the care manager or, at 要支援, the 地域包括支援センター (community comprehensive support center), and applies to the municipality with a written statement of reasons before the work.",
       "refs": [
-        { "label": "Ministry of Health, Labour and Welfare: 介護保険における住宅改修 (types of modification, limit, procedure)", "url": "https://www.mhlw.go.jp/general/seido/toukatsu/suishin/dl/07.pdf" }
+        {
+          "label": "Ministry of Health, Labour and Welfare: 介護保険における住宅改修 (types of modification, limit, procedure)",
+          "url": "https://www.mhlw.go.jp/general/seido/toukatsu/suishin/dl/07.pdf"
+        }
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          1
+        ]
+      }
     },
     {
       "id": "115A102",
@@ -276,9 +354,18 @@
       ],
       "japan": "介護保険法 (Long-Term Care Insurance Act): people at 要支援1 or 2 receive 予防給付 (preventive benefits). 介護予防通所リハビリテーション, commonly called デイケア (day care), is given at a 介護老人保健施設 (geriatric health services facility), hospital or clinic, where the user goes for the day and receives physical therapy, occupational therapy and other rehabilitation. The preventive care plan for a person at 要支援 is, as a rule, arranged through the 地域包括支援センター (community comprehensive support center).",
       "refs": [
-        { "label": "WAM NET (Welfare and Medical Service Agency): 介護予防通所リハビリテーション（デイケア）", "url": "https://www.wam.go.jp/content/wamnet/sppub/kaigo/handbook/service/c078-p02-02-Kaigo-32.html" }
+        {
+          "label": "WAM NET (Welfare and Medical Service Agency): 介護予防通所リハビリテーション（デイケア）",
+          "url": "https://www.wam.go.jp/content/wamnet/sppub/kaigo/handbook/service/c078-p02-02-Kaigo-32.html"
+        }
       ],
-      "check": { "reviewed": true, "note": "Reviewer: removed '(day care)' from the English of option 4, which the Japanese does not have; japan still explains that the service is called デイケア. The WAM NET ref was checked and says what it is cited for." }
+      "check": {
+        "reviewed": true,
+        "note": "Reviewer: removed '(day care)' from the English of option 4, which the Japanese does not have; japan still explains that the service is called デイケア. The WAM NET ref was checked and says what it is cited for.",
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115A103",
@@ -301,10 +388,22 @@
       ],
       "japan": "The grades come from the 小児気管支喘息治療・管理ガイドライン (Japanese pediatric guideline for the treatment and management of asthma) of the 日本小児アレルギー学会 (Japanese Society of Pediatric Allergy and Clinical Immunology), and the exam expects their Japanese names. SpO2 in room air: 小発作 96 % or more, 中発作 92 to 95 %, 大発作 91 % or less. Speech: sentences in 小発作, 句で区切る (broken into phrases) in 中発作, 一語区切り (one word at a time) in 大発作, impossible in 呼吸不全. The guideline's table lists 著明 (marked) wheezing under 大発作; the answer here follows SpO2 and speech.",
       "refs": [
-        { "label": "Allergology International 71 (2022): Executive summary, Japanese pediatric guideline for the treatment and management of asthma (JPGL) 2020, Table 5 (intensity of acute exacerbation: speech, wheezing, SpO2)", "url": "https://www.jstage.jst.go.jp/article/allergolint/71/4/71_472/_article" },
-        { "label": "Medical Note (2015): article on bronchial asthma in children by physicians of the National Center for Child Health and Development (table of the four attack grades with SpO2 bands and speech)", "url": "https://medicalnote.jp/contents/150908-000007-QLIBHY" }
+        {
+          "label": "Allergology International 71 (2022): Executive summary, Japanese pediatric guideline for the treatment and management of asthma (JPGL) 2020, Table 5 (intensity of acute exacerbation: speech, wheezing, SpO2)",
+          "url": "https://www.jstage.jst.go.jp/article/allergolint/71/4/71_472/_article"
+        },
+        {
+          "label": "Medical Note (2015): article on bronchial asthma in children by physicians of the National Center for Child Health and Development (table of the four attack grades with SpO2 bands and speech)",
+          "url": "https://medicalnote.jp/contents/150908-000007-QLIBHY"
+        }
       ],
-      "check": { "reviewed": true, "note": "The guideline's own severity table could not be opened by the writer (the society's web PDF holds only supplementary tables); the SpO2 bands and speech criteria were confirmed on a secondary page (Medical Note). 途切れ途切れに話した is read as 句で区切る (moderate), not 一語区切り (severe); SpO2 93 % supports that reading. Reviewer: bands and speech grades confirmed in the guideline's English tables (Allergol Int 2020 and 2022; the 2022 summary added as a ref), which list marked wheezing (喘鳴著明) under 大発作 and grade by the most severe main finding, so the key, resting on SpO2 and speech, is slightly doubtful; why, each and japan no longer call marked wheezing a moderate sign." }
+      "check": {
+        "reviewed": true,
+        "note": "The guideline's own severity table could not be opened by the writer (the society's web PDF holds only supplementary tables); the SpO2 bands and speech criteria were confirmed on a secondary page (Medical Note). 途切れ途切れに話した is read as 句で区切る (moderate), not 一語区切り (severe); SpO2 93 % supports that reading. Reviewer: bands and speech grades confirmed in the guideline's English tables (Allergol Int 2020 and 2022; the 2022 summary added as a ref), which list marked wheezing (喘鳴著明) under 大発作 and grade by the most severe main finding, so the key, resting on SpO2 and speech, is slightly doubtful; why, each and japan no longer call marked wheezing a moderate sign.",
+        "blind": [
+          2
+        ]
+      }
     },
     {
       "id": "115A104",
@@ -325,7 +424,13 @@
         "Incorrect: Fluids are encouraged, because too little water makes sputum sticky and hard to bring up.",
         "Incorrect: とろみ食 (thickened diet) is for people who cannot swallow safely; she swallows normally and can eat ordinary food."
       ],
-      "check": { "reviewed": true, "note": "Reviewer: corrected the stem's last sentence to follow the Japanese: she talked with energy, and smiles came to be seen (ようになった belongs to the smiles)." }
+      "check": {
+        "reviewed": true,
+        "note": "Reviewer: corrected the stem's last sentence to follow the Japanese: she talked with energy, and smiles came to be seen (ようになった belongs to the smiles).",
+        "blind": [
+          1
+        ]
+      }
     },
     {
       "id": "115A105",
@@ -347,7 +452,12 @@
         "Correct: Telling the 担任の先生 (homeroom teacher) about a continuing cough lets adults at school help early and builds her self-management."
       ],
       "japan": "In a Japanese elementary school each class has a 担任 (homeroom teacher) who is with the children most of the day, and the school has a 養護教諭 (yogo teacher, the school's health teacher) in the 保健室 (health room). For a child with asthma the doctor can fill in a 学校生活管理指導表 (school life management guidance form, the version for allergic diseases), which tells the school about care needed in exercise and what to do in an attack.",
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          4
+        ]
+      }
     }
   ],
   "scenarios": [

@@ -19,7 +19,12 @@
         "Incorrect: バンコマイシン (vancomycin) is an antibiotic for infections such as MRSA, not an antidote.",
         "Correct: アトロピン (atropine) is the anticholinergic antidote; it reverses the muscarinic signs of organophosphate poisoning."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115B047",
@@ -41,7 +46,12 @@
         "Incorrect: 介護方法の指導 (teaching care methods) is caregiver education; respite gives time away from caring."
       ],
       "japan": "In Japan respite is given mainly through 介護保険 (long-term care insurance) services: 短期入所 (short stay, ショートステイ) and 通所介護 (day service, デイサービス). Some hospitals also accept レスパイト入院 (respite admission) for people who need medical care at home.",
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          1
+        ]
+      }
     },
     {
       "id": "115B048",
@@ -62,7 +72,12 @@
         "Incorrect: The tablet is left under the tongue to dissolve, not かみ砕く (chewed); swallowed nitroglycerin is inactivated in the liver.",
         "Correct: Vasodilation can drop the blood pressure, so the patient sits to take it and avoids standing up suddenly."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115B049",
@@ -84,7 +99,12 @@
         "Incorrect: 急性A型肝炎 (acute hepatitis A) is a viral infection managed with rest and supportive care."
       ],
       "japan": "Japanese texts also write TACE, 肝動脈化学塞栓療法 (transcatheter arterial chemoembolization): the same embolization with an anticancer drug added.",
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          3
+        ]
+      }
     },
     {
       "id": "115B050",
@@ -106,7 +126,12 @@
         "Incorrect: Fingers turning white is the Raynaud phenomenon, and it is set off by cold, not by 温熱刺激 (heat stimulation)."
       ],
       "japan": "多発性筋炎 and 皮膚筋炎 (dermatomyositis, the form with skin signs) are listed together as one 指定難病 (designated intractable disease); patients who meet the criteria get public help with medical costs.",
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          3
+        ]
+      }
     },
     {
       "id": "115B051",
@@ -127,7 +152,12 @@
         "Incorrect: Nothing is cut or inserted, so the eye surface is not disinfected as it is before eye surgery.",
         "Correct: A special contact lens is put on the anesthetized cornea to focus the laser on the fundus."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115B052",
@@ -149,12 +179,21 @@
         "Incorrect: The 蝸牛 (cochlea) is involved, giving sensorineural hearing loss that goes up and down with the attacks."
       ],
       "refs": [
-        { "label": "難病情報センター 研究班資料 メニエール病 (attacks of vertigo with hearing symptoms, 10 minutes to several hours)", "url": "https://www.nanbyou.or.jp/wp-content/uploads/kenkyuhan_pdf2011/s-tyoukaku1.pdf" },
-        { "label": "MSDマニュアル プロフェッショナル版 メニエール病 (peak incidence 20 to 50 years)", "url": "https://www.msdmanuals.com/ja-jp/professional/16-%E8%80%B3%E9%BC%BB%E5%92%BD%E5%96%89%E7%96%BE%E6%82%A3/%E5%86%85%E8%80%B3%E7%96%BE%E6%82%A3/%E3%83%A1%E3%83%8B%E3%82%A8%E3%83%BC%E3%83%AB%E7%97%85" }
+        {
+          "label": "難病情報センター 研究班資料 メニエール病 (attacks of vertigo with hearing symptoms, 10 minutes to several hours)",
+          "url": "https://www.nanbyou.or.jp/wp-content/uploads/kenkyuhan_pdf2011/s-tyoukaku1.pdf"
+        },
+        {
+          "label": "MSDマニュアル プロフェッショナル版 メニエール病 (peak incidence 20 to 50 years)",
+          "url": "https://www.msdmanuals.com/ja-jp/professional/16-%E8%80%B3%E9%BC%BB%E5%92%BD%E5%96%89%E7%96%BE%E6%82%A3/%E5%86%85%E8%80%B3%E7%96%BE%E6%82%A3/%E3%83%A1%E3%83%8B%E3%82%A8%E3%83%BC%E3%83%AB%E7%97%85"
+        }
       ],
       "check": {
         "reviewed": true,
-        "note": "Reviewer: the onset age in option 2 was softened from '30s to 50s' to roughly 20 to 50 (MSD Manual; no official Japanese page found), attack length set to about 10 minutes to several hours per the Japanese research group, and the option 3 line made less absolute; refs added."
+        "note": "Reviewer: the onset age in option 2 was softened from '30s to 50s' to roughly 20 to 50 (MSD Manual; no official Japanese page found), attack length set to about 10 minutes to several hours per the Japanese research group, and the option 3 line made less absolute; refs added.",
+        "blind": [
+          1
+        ]
       }
     },
     {
@@ -176,7 +215,12 @@
         "Incorrect: 排尿痛 (pain on urination) suggests irritation or infection and is assessed, but it is not an emergency.",
         "Incorrect: 頻尿 (frequent urination) is common with bladder tumors and is not dangerous by itself."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          2
+        ]
+      }
     },
     {
       "id": "115B054",
@@ -199,9 +243,17 @@
       ],
       "japan": "The breast cancer screening that the ministry recommends municipalities to offer is an interview plus mammography, once every 2 years, for women aged 40 and over. Ultrasound is not the screening test in that program; it is used for further examination and in optional checkups.",
       "refs": [
-        { "label": "厚生労働省 がん検診 (table of screenings recommended by the national guideline)", "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000059490.html" }
+        {
+          "label": "厚生労働省 がん検診 (table of screenings recommended by the national guideline)",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000059490.html"
+        }
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          2
+        ]
+      }
     },
     {
       "id": "115B055",
@@ -224,13 +276,25 @@
       ],
       "japan": "HDS-R, the 長谷川式 scale, was developed in Japan and is used beside the MMSE in Japanese hospitals and care facilities. Both are scored out of 30; dementia is suspected at 20 or below on HDS-R and at 23 or below on MMSE.",
       "refs": [
-        { "label": "神戸市 参考資料2 MMSE (11 items including the three-stage verbal command, 30 points, 23 or below)", "url": "https://www.city.kobe.lg.jp/documents/19283/2sankoummse.pdf" },
-        { "label": "神戸市 参考資料3 認知機能検査ツールの比較 (cut-offs: MMSE 23 or below, HDS-R 20 or below)", "url": "https://www.city.kobe.lg.jp/documents/19283/4kaisankou3kennsaturu.pdf" },
-        { "label": "厚生労働省 参考資料7-2 HDS-R 評価用紙 (the nine items)", "url": "https://www.mhlw.go.jp/topics/2009/05/dl/tp0501-sankou7-2.pdf" }
+        {
+          "label": "神戸市 参考資料2 MMSE (11 items including the three-stage verbal command, 30 points, 23 or below)",
+          "url": "https://www.city.kobe.lg.jp/documents/19283/2sankoummse.pdf"
+        },
+        {
+          "label": "神戸市 参考資料3 認知機能検査ツールの比較 (cut-offs: MMSE 23 or below, HDS-R 20 or below)",
+          "url": "https://www.city.kobe.lg.jp/documents/19283/4kaisankou3kennsaturu.pdf"
+        },
+        {
+          "label": "厚生労働省 参考資料7-2 HDS-R 評価用紙 (the nine items)",
+          "url": "https://www.mhlw.go.jp/topics/2009/05/dl/tp0501-sankou7-2.pdf"
+        }
       ],
       "check": {
         "reviewed": true,
-        "note": "Reviewer: item counts and cut-offs confirmed (Kobe City reference sheets, MHLW HDS-R form) and refs added; HDS-R reworded as spoken answers, since item 8 shows objects, and CDR as a rating that includes interviewing the person."
+        "note": "Reviewer: item counts and cut-offs confirmed (Kobe City reference sheets, MHLW HDS-R form) and refs added; HDS-R reworded as spoken answers, since item 8 shows objects, and CDR as a rating that includes interviewing the person.",
+        "blind": [
+          4
+        ]
       }
     },
     {
@@ -252,7 +316,12 @@
         "Incorrect: Removing a 原因物質 (causative substance) is the treatment of contact dermatitis; here the cause is dry, aged skin.",
         "Incorrect: There is no primary rash; 紅斑性丘疹 (erythematous papules) with strong itching suggest another disease, such as scabies."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          2
+        ]
+      }
     },
     {
       "id": "115B057",
@@ -273,7 +342,12 @@
         "Correct: The name does come back, only slowly; slower recall with the memory itself intact is normal aging.",
         "Incorrect: Not knowing where one is now is 見当識障害 (disorientation), a core symptom of dementia."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          3
+        ]
+      }
     },
     {
       "id": "115B058",
@@ -296,9 +370,17 @@
       ],
       "japan": "The ministry's 健康づくりのための睡眠ガイド2023 (Sleep Guide for Health Promotion 2023) advises older people to keep time in bed below about 8 hours, to avoid long daytime naps, to be active in the day and to get daylight. It also says a bath about 1 to 2 hours before bedtime makes it easier to fall asleep.",
       "refs": [
-        { "label": "厚生労働省 健康づくりのための睡眠ガイド2023 (高齢者版 and 睡眠環境 sections)", "url": "https://www.mhlw.go.jp/content/001305530.pdf" }
+        {
+          "label": "厚生労働省 健康づくりのための睡眠ガイド2023 (高齢者版 and 睡眠環境 sections)",
+          "url": "https://www.mhlw.go.jp/content/001305530.pdf"
+        }
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          1
+        ]
+      }
     },
     {
       "id": "115B059",
@@ -320,7 +402,12 @@
         "Correct: Respect the refusal for now and suggest the bath again later, when his mood has changed."
       ],
       "japan": "通所介護 (outpatient day care, デイサービス) is a 介護保険 (long-term care insurance) service: the person is taken to a facility for the day and receives meals, bathing and functional training, then returns home. It also gives the family caregiver time to rest.",
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115B060",
@@ -341,7 +428,12 @@
         "Incorrect: The infant thorax is nearly round: 前後径 (anteroposterior) and 左右径 (transverse) diameters are about equal.",
         "Incorrect: Infant airways are narrow, so a little swelling or secretion raises resistance and blocks them easily."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          1
+        ]
+      }
     },
     {
       "id": "115B061",
@@ -364,9 +456,17 @@
       ],
       "japan": "学校保健安全法 (School Health and Safety Act) lets the principal suspend the attendance of a pupil who has an infectious disease. 学校保健安全法施行規則 (its Enforcement Regulations), Articles 18 and 19, sort the diseases into 第一種, 第二種 and 第三種 (class 1 to 3) and give the period for each. Others to know: influenza, until 5 days after onset and 2 days after the fever resolves (3 days for 幼児, preschool children); rubella, until the rash disappears; pertussis, until the typical cough stops or 5 days of proper antibiotics are completed.",
       "refs": [
-        { "label": "学校保健安全法施行規則 第18条・第19条 (e-Gov法令検索)", "url": "https://laws.e-gov.go.jp/law/333M50000080018" }
+        {
+          "label": "学校保健安全法施行規則 第18条・第19条 (e-Gov法令検索)",
+          "url": "https://laws.e-gov.go.jp/law/333M50000080018"
+        }
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          3
+        ]
+      }
     },
     {
       "id": "115B062",
@@ -388,12 +488,21 @@
         "Incorrect: Bed rest after the test is short, about 30 minutes to 1 hour with the site pressed, plus watching until she wakes from sedation; 12 hours is not needed."
       ],
       "refs": [
-        { "label": "ナースキューブ 骨髄穿刺の介助 (press 5 to 10 minutes after withdrawal, disinfect once bleeding has stopped, rest about 1 hour)", "url": "https://nurse-cube.com/39328" },
-        { "label": "マイナビ看護師 ナースプラス 骨髄穿刺の手順 (pressure after withdrawal, about 30 minutes supine rest)", "url": "https://kango.mynavi.jp/contents/nurseplus/career_skillup/20250427-2178175/" }
+        {
+          "label": "ナースキューブ 骨髄穿刺の介助 (press 5 to 10 minutes after withdrawal, disinfect once bleeding has stopped, rest about 1 hour)",
+          "url": "https://nurse-cube.com/39328"
+        },
+        {
+          "label": "マイナビ看護師 ナースプラス 骨髄穿刺の手順 (pressure after withdrawal, about 30 minutes supine rest)",
+          "url": "https://kango.mynavi.jp/contents/nurseplus/career_skillup/20250427-2178175/"
+        }
       ],
       "check": {
         "reviewed": true,
-        "note": "Option 3: procedure descriptions in Japan do apply povidone-iodine to the site after the needle is withdrawn (around the pressure haemostasis), so the reason the key rejects it is my inference that pressure comes first; I found no statement of the ministry's reasoning. Reviewer: Japanese nursing procedure pages (nurse-cube.com, kango.mynavi.jp) confirm pressure with sterile gauze first and disinfection only after bleeding has stopped, and rest of about 30 minutes to 1 hour; why and options 3 and 4 reworded on that basis (穿刺直後 is the point of option 3, plus observation after sedation in option 4) and the two pages added as refs."
+        "note": "Option 3: procedure descriptions in Japan do apply povidone-iodine to the site after the needle is withdrawn (around the pressure haemostasis), so the reason the key rejects it is my inference that pressure comes first; I found no statement of the ministry's reasoning. Reviewer: Japanese nursing procedure pages (nurse-cube.com, kango.mynavi.jp) confirm pressure with sterile gauze first and disinfection only after bleeding has stopped, and rest of about 30 minutes to 1 hour; why and options 3 and 4 reworded on that basis (穿刺直後 is the point of option 3, plus observation after sedation in option 4) and the two pages added as refs.",
+        "blind": [
+          1
+        ]
       }
     },
     {
@@ -417,13 +526,25 @@
       ],
       "japan": "Sorting rights by law: 労働基準法 (Labor Standards Act) gives 産前休業 (leave from 6 weeks before the due date on request, 14 weeks for a multiple pregnancy), 産後休業 (8 weeks), 育児時間, a change to lighter work for a pregnant woman on request, and no overtime or night work for 妊産婦 (pregnant and postpartum women) on request. 育児・介護休業法 gives 育児休業 (childcare leave), 介護休業 (caregiver leave), 子の看護等休暇 (leave to nurse a sick child and for similar needs), 介護休暇 (short caregiver leave), and shortened hours, in principle 6 hours a day, for a child under 3. 雇用保険法 (Employment Insurance Act) pays 育児休業給付 and 介護休業給付.",
       "refs": [
-        { "label": "育児休業、介護休業等育児又は家族介護を行う労働者の福祉に関する法律 第23条 (e-Gov法令検索)", "url": "https://laws.e-gov.go.jp/law/403AC0000000076" },
-        { "label": "労働基準法 第65条から第67条 (e-Gov法令検索)", "url": "https://laws.e-gov.go.jp/law/322AC0000000049" },
-        { "label": "厚生労働省 育児休業制度特設サイト 短時間勤務等の措置", "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/koyou_roudou/koyoukintou/ryouritsu/ikuji/shortworking/" }
+        {
+          "label": "育児休業、介護休業等育児又は家族介護を行う労働者の福祉に関する法律 第23条 (e-Gov法令検索)",
+          "url": "https://laws.e-gov.go.jp/law/403AC0000000076"
+        },
+        {
+          "label": "労働基準法 第65条から第67条 (e-Gov法令検索)",
+          "url": "https://laws.e-gov.go.jp/law/322AC0000000049"
+        },
+        {
+          "label": "厚生労働省 育児休業制度特設サイト 短時間勤務等の措置",
+          "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/koyou_roudou/koyoukintou/ryouritsu/ikuji/shortworking/"
+        }
       ],
       "check": {
         "reviewed": true,
-        "note": "Reviewer: option 2 line corrected; 労働基準法 第65条第2項 lets a woman work after 6 weeks postpartum if she asks and a doctor approves the work, so it is not 'requested or not' for the full 8 weeks."
+        "note": "Reviewer: option 2 line corrected; 労働基準法 第65条第2項 lets a woman work after 6 weeks postpartum if she asks and a doctor approves the work, so it is not 'requested or not' for the full 8 weeks.",
+        "blind": [
+          4
+        ]
       }
     },
     {
@@ -447,9 +568,17 @@
       ],
       "japan": "Since April 2022 public health insurance covers both groups: 一般不妊治療 such as artificial insemination, and 生殖補助医療 such as in vitro fertilization and intracytoplasmic sperm injection, with the basic steps from egg retrieval to embryo transfer.",
       "refs": [
-        { "label": "厚生労働省 不妊治療に関する取組", "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kodomo/kodomo_kosodate/boshi-hoken/funin-01_00004.html" }
+        {
+          "label": "厚生労働省 不妊治療に関する取組",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kodomo/kodomo_kosodate/boshi-hoken/funin-01_00004.html"
+        }
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          3
+        ]
+      }
     },
     {
       "id": "115B065",
@@ -472,9 +601,17 @@
       ],
       "japan": "The virus in option 4 is HTLV-1, ヒトT細胞白血病ウイルス1型, the cause of adult T-cell leukemia. In Japan an HTLV-1 antibody test is part of the standard 妊婦健診 (prenatal checkups), because the main mother-to-child route is breast milk and feeding can be planned before birth.",
       "refs": [
-        { "label": "厚生労働省 HTLV-1(ヒトT細胞白血病ウイルス1型)", "url": "https://www.mhlw.go.jp/bunya/kenkou/kekkaku-kansenshou29/" }
+        {
+          "label": "厚生労働省 HTLV-1(ヒトT細胞白血病ウイルス1型)",
+          "url": "https://www.mhlw.go.jp/bunya/kenkou/kekkaku-kansenshou29/"
+        }
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          3
+        ]
+      }
     }
   ],
   "scenarios": []

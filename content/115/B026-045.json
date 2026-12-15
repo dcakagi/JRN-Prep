@@ -5,7 +5,12 @@
       "subject": "jintai",
       "en": {
         "stem": "Which is sensed by the organ of Corti near the apex of the cochlear duct?",
-        "options": ["High-pitched sounds", "Low-pitched sounds", "Loud sounds", "Quiet sounds"]
+        "options": [
+          "High-pitched sounds",
+          "Low-pitched sounds",
+          "Loud sounds",
+          "Quiet sounds"
+        ]
       },
       "why": "The cochlea sorts sound by pitch along its length. The basilar membrane is narrow and stiff at the base, near the oval window, and vibrates most to high frequencies there; it is wide and flexible near the apex, where low frequencies peak. So the Corti器 (organ of Corti) near the 蝸牛管頂部 (apex of the cochlear duct) senses 低い音 (low-pitched sound). In Japanese 高い and 低い describe pitch, while 大きい and 小さい describe loudness, which is coded by how strongly hair cells and nerve fibres respond, not by place.",
       "each": [
@@ -14,14 +19,24 @@
         "Incorrect: 大きい音 (loud sound) is a matter of intensity; loudness is coded by how strongly the hair cells and nerve respond, not by position.",
         "Incorrect: 小さい音 (quiet sound) is also a matter of intensity, not of a place along the cochlea."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          2
+        ]
+      }
     },
     {
       "id": "115B027",
       "subject": "jintai",
       "en": {
         "stem": "Which taste sensation is felt with hydrogen ions as the stimulus?",
-        "options": ["Saltiness", "Sweetness", "Sourness", "Umami"]
+        "options": [
+          "Saltiness",
+          "Sweetness",
+          "Sourness",
+          "Umami"
+        ]
       },
       "why": "酸味 (sourness) is the taste of acids. Acids release 水素イオン (hydrogen ions), and these ions act on the sour-sensing taste cells through ion channels, so sourness is the taste for which hydrogen ions are the 刺激 (stimulus). 塩味 (saltiness) also works through ion channels, but the ion is mainly sodium. Sweetness, umami and bitterness are sensed when molecules such as sugars, glutamate or bitter substances bind to G protein-coupled receptors on taste cells.",
       "each": [
@@ -30,14 +45,24 @@
         "Correct: 酸味 (sourness) is caused by hydrogen ions released from acids.",
         "Incorrect: うま味 (umami) is the taste of amino acids such as glutamate and of nucleotides such as inosinate."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          3
+        ]
+      }
     },
     {
       "id": "115B028",
       "subject": "jintai",
       "en": {
         "stem": "The table shows the results of forward typing and reverse typing in the ABO blood group system.\nIn the table, + indicates agglutination and - indicates no agglutination.\nWhich one gives type AB as the result of the blood type determination?",
-        "options": ["①", "②", "③", "④"]
+        "options": [
+          "①",
+          "②",
+          "③",
+          "④"
+        ]
       },
       "why": "The table has four result columns: 抗A血清 and 抗B血清 (anti-A and anti-B serum) for オモテ検査 (forward typing, which tests the patient's red cells for antigens), then A型血球 and B型血球 (type A and type B red cells) for ウラ検査 (reverse typing, which tests the patient's serum for antibodies). Type AB red cells carry both A and B antigens, so they show 凝集 (agglutination) with both antisera; type AB serum has neither anti-A nor anti-B, so it agglutinates neither test cell. The row reading +, +, -, - is ④.",
       "each": [
@@ -47,14 +72,24 @@
         "Correct: Row ④ reads +, +, -, -. Cells react with both antisera and serum with neither cell: both antigens, no antibodies, so type AB."
       ],
       "japan": "Japanese laboratories call forward typing オモテ検査 (literally the front test; 患者血球使用 means the patient's red cells are used) and reverse typing ウラ検査 (the back test; 患者血清使用 means the patient's serum is used). The blood type is decided only when the two tests agree.",
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115B029",
       "subject": "shippei",
       "en": {
         "stem": "In the development of which is Epstein-Barr (EB) virus involved?",
-        "options": ["Tongue cancer", "Laryngeal cancer", "Esophageal cancer", "Epipharyngeal cancer"]
+        "options": [
+          "Tongue cancer",
+          "Laryngeal cancer",
+          "Esophageal cancer",
+          "Epipharyngeal cancer"
+        ]
       },
       "why": "Epstein-Barr virus (EBウイルス) infects B lymphocytes and the epithelium of the pharynx and then stays in the body for life. It is a recognised cause of 上咽頭癌 (epipharyngeal cancer, also called nasopharyngeal carcinoma), and of Burkitt lymphoma and some gastric cancers; a first infection in adolescence can cause infectious mononucleosis. 発生に関与している means 'is involved in the development of'. Cancers of the tongue, larynx and esophagus are linked mainly to smoking and alcohol, not to this virus.",
       "each": [
@@ -63,14 +98,24 @@
         "Incorrect: 食道癌 (esophageal cancer) in Japan is mostly squamous cell carcinoma, linked to smoking and alcohol.",
         "Correct: 上咽頭癌 (epipharyngeal cancer, nasopharyngeal carcinoma) is the head and neck cancer associated with Epstein-Barr virus."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115B030",
       "subject": "shippei",
       "en": {
         "stem": "Which is the site of predilection for encephalitis caused by herpes simplex virus in adults?",
-        "options": ["Cerebellum", "Occipital lobe", "Temporal lobe", "Parietal lobe"]
+        "options": [
+          "Cerebellum",
+          "Occipital lobe",
+          "Temporal lobe",
+          "Parietal lobe"
+        ]
       },
       "why": "Herpes simplex encephalitis (単純ヘルペス脳炎) in adults characteristically damages the 側頭葉 (temporal lobe) and the limbic system, often more on one side, and may spread to the underside of the frontal lobe. This explains its typical picture: besides fever and impaired consciousness, there are abnormal behaviour, memory disturbance, aphasia and seizures, and MRI shows temporal lobe lesions. 好発部位 means the site where a disease most often occurs. Aciclovir is started as soon as the disease is suspected.",
       "each": [
@@ -79,7 +124,12 @@
         "Correct: The 側頭葉 (temporal lobe), with the limbic system, is where herpes simplex encephalitis typically occurs.",
         "Incorrect: The 頭頂葉 (parietal lobe), which handles body sensation and spatial awareness, is not the usual site."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          3
+        ]
+      }
     },
     {
       "id": "115B031",
@@ -102,12 +152,30 @@
       ],
       "japan": "医療法 (Medical Care Act) names as 医療提供施設: hospitals, clinics, 介護老人保健施設 (long-term care health facilities), 介護医療院, dispensing pharmacies and others. Nurse standards in 医療法施行規則: general and infectious disease beds 3:1; 療養病床 (long-term care beds), 精神病床 (psychiatric beds) and 結核病床 (tuberculosis beds) 4:1, though psychiatric beds in university and large general hospitals are 3:1; 特定機能病院 (approved by the Minister of Health, Labour and Welfare) 2:1. A 地域医療支援病院 is approved by the prefectural governor. A 介護医療院 is a facility under 介護保険法 (Long-Term Care Insurance Act) for people certified as needing care who need long-term medical treatment. These legal minimums are separate from the nurse staffing levels, such as 7対1 or 10対1, that the medical fee schedule (診療報酬) requires for higher inpatient fees and counts in its own way.",
       "refs": [
-        { "label": "e-Gov 法令検索: 医療法施行規則 第19条 (standard numbers of nurses by type of bed), 第22条の2 (特定機能病院), 第43条の2 (psychiatric beds of large hospitals)", "url": "https://laws.e-gov.go.jp/law/323M40000100050" },
-        { "label": "e-Gov 法令検索: 医療法 第1条の2 (医療提供施設), 第4条 (regional medical care support hospital, shared use)", "url": "https://laws.e-gov.go.jp/law/323AC0000000205" },
-        { "label": "e-Gov 法令検索: 介護保険法 第8条第29項 (definition of 介護医療院)", "url": "https://laws.e-gov.go.jp/law/409AC0000000123" },
-        { "label": "厚生労働省 令和8年度診療報酬改定 急性期・高度急性期入院医療 (7対1 and 10対1 nurse staffing for acute inpatient fees)", "url": "https://www.mhlw.go.jp/content/12400000/001671032.pdf" }
+        {
+          "label": "e-Gov 法令検索: 医療法施行規則 第19条 (standard numbers of nurses by type of bed), 第22条の2 (特定機能病院), 第43条の2 (psychiatric beds of large hospitals)",
+          "url": "https://laws.e-gov.go.jp/law/323M40000100050"
+        },
+        {
+          "label": "e-Gov 法令検索: 医療法 第1条の2 (医療提供施設), 第4条 (regional medical care support hospital, shared use)",
+          "url": "https://laws.e-gov.go.jp/law/323AC0000000205"
+        },
+        {
+          "label": "e-Gov 法令検索: 介護保険法 第8条第29項 (definition of 介護医療院)",
+          "url": "https://laws.e-gov.go.jp/law/409AC0000000123"
+        },
+        {
+          "label": "厚生労働省 令和8年度診療報酬改定 急性期・高度急性期入院医療 (7対1 and 10対1 nurse staffing for acute inpatient fees)",
+          "url": "https://www.mhlw.go.jp/content/12400000/001671032.pdf"
+        }
       ],
-      "check": { "reviewed": true, "note": "Reviewer: noted that psychiatric beds in university and large general hospitals are 3:1 (医療法施行規則 第43条の2); confirmed the 7対1 and 10対1 fee-schedule levels against the 2026 revision and reworded that sentence; e-Gov refs converted to law pages and a fee-schedule ref added." }
+      "check": {
+        "reviewed": true,
+        "note": "Reviewer: noted that psychiatric beds in university and large general hospitals are 3:1 (医療法施行規則 第43条の2); confirmed the 7対1 and 10対1 fee-schedule levels against the 2026 revision and reworded that sentence; e-Gov refs converted to law pages and a fee-schedule ref added.",
+        "blind": [
+          1
+        ]
+      }
     },
     {
       "id": "115B032",
@@ -130,11 +198,25 @@
       ],
       "japan": "People carried by ambulance in 2023, by severity (消防庁, Fire and Disaster Management Agency, 令和6年版 救急・救助の現況): 軽症 (mild, no admission needed) 48.5%, 中等症 (moderate, admission needed) 42.9%, 重症 (severe, three weeks or more in hospital) 7.3%, 死亡 (dead at first examination) 1.3%. The 医療計画 is drawn up by each prefecture under 医療法 (Medical Care Act) and must cover emergency care; the 都道府県健康増進計画 comes from 健康増進法 (Health Promotion Act). Ambulance crews include 救急救命士 (emergency life-saving technicians).",
       "refs": [
-        { "label": "消防庁「令和6年版 救急・救助の現況」の公表 (press release with table of transported persons by severity, 2023)", "url": "https://www.soumu.go.jp/main_content/000991299.pdf" },
-        { "label": "救急医療対策事業実施要綱 (MHLW notification as amended to 2018, copy hosted by Mie Prefecture; section 第10 救急医療情報センター)", "url": "https://www.pref.mie.lg.jp/common/content/000822296.pdf" },
-        { "label": "e-Gov 法令検索: 医療法 第30条の4 (medical care plan, emergency medical care)", "url": "https://laws.e-gov.go.jp/law/323AC0000000205" }
+        {
+          "label": "消防庁「令和6年版 救急・救助の現況」の公表 (press release with table of transported persons by severity, 2023)",
+          "url": "https://www.soumu.go.jp/main_content/000991299.pdf"
+        },
+        {
+          "label": "救急医療対策事業実施要綱 (MHLW notification as amended to 2018, copy hosted by Mie Prefecture; section 第10 救急医療情報センター)",
+          "url": "https://www.pref.mie.lg.jp/common/content/000822296.pdf"
+        },
+        {
+          "label": "e-Gov 法令検索: 医療法 第30条の4 (medical care plan, emergency medical care)",
+          "url": "https://laws.e-gov.go.jp/law/323AC0000000205"
+        }
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115B033",
@@ -155,14 +237,24 @@
         "Correct: Interpreting information on the basis of 根拠 (evidence) is the core of critical thinking.",
         "Incorrect: Analysing through the nurse's own 看護観 (view of nursing) is subjective; critical thinking questions one's own assumptions."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          3
+        ]
+      }
     },
     {
       "id": "115B034",
       "subject": "kiso",
       "en": {
         "stem": "Mr. A (43 years old, male), who is hospitalized, has hemiplegia affecting his dominant hand due to cerebral infarction.\nFor the purpose of selecting self-help devices for eating, which in-hospital professional has high priority for the nurse to collaborate with?",
-        "options": ["Prosthetist and orthotist", "Occupational therapist", "Clinical engineer", "Medical social worker"]
+        "options": [
+          "Prosthetist and orthotist",
+          "Occupational therapist",
+          "Clinical engineer",
+          "Medical social worker"
+        ]
       },
       "why": "A 作業療法士 (occupational therapist) works on the applied abilities of daily life such as eating, dressing and using the hands, and assesses, chooses and trains the use of 自助具 (self-help devices): spoons with thick or bent handles, spring-assisted chopsticks, plates with a raised edge. With paralysis of the 利き手 (dominant hand), deciding which device fits the remaining function, or training the other hand, is occupational therapy. 優先度が高い asks which professional comes first for this purpose.",
       "each": [
@@ -172,14 +264,25 @@
         "Incorrect: A 医療ソーシャルワーカー (medical social worker) helps with financial, social and discharge problems, not with choosing devices."
       ],
       "japan": "作業療法士 and 理学療法士 (physical therapist) are national licences under 理学療法士及び作業療法士法: physical therapy restores basic movements such as standing and walking, occupational therapy restores applied movements and social adaptation. 義肢装具士 and 臨床工学技士 are also national licences. 医療ソーシャルワーカー is a job title, not a licence; many hold the national 社会福祉士 (certified social worker) qualification.",
-      "check": { "reviewed": true, "note": "Reviewer: softened the claim that most medical social workers hold the 社会福祉士 qualification to many, and called it a qualification rather than a licence." }
+      "check": {
+        "reviewed": true,
+        "note": "Reviewer: softened the claim that most medical social workers hold the 社会福祉士 qualification to many, and called it a qualification rather than a licence.",
+        "blind": [
+          2
+        ]
+      }
     },
     {
       "id": "115B035",
       "subject": "kiso",
       "en": {
         "stem": "For which is conversation in writing suitable as a method of communication?",
-        "options": ["Global aphasia", "Dysarthria", "Motor aphasia", "Sensory aphasia"]
+        "options": [
+          "Global aphasia",
+          "Dysarthria",
+          "Motor aphasia",
+          "Sensory aphasia"
+        ]
       },
       "why": "筆談 (conversation by writing) works only when language itself is intact. In 構音障害 (dysarthria) the muscles or nerves used to articulate are impaired, so speech is slurred, but understanding, finding words, reading and writing are preserved: the person can write what they cannot say clearly. In 失語 (aphasia) the language areas of the brain are damaged, so writing is impaired together with speaking, and in sensory and global aphasia the understanding of written words is impaired too.",
       "each": [
@@ -188,7 +291,12 @@
         "Incorrect: In 運動性失語 (motor aphasia, Broca) understanding is fairly preserved but producing language, including writing, is impaired; yes-no questions and pictures suit better.",
         "Incorrect: In 感覚性失語 (sensory aphasia, Wernicke) understanding of spoken and written language is impaired, and writing contains errors."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          2
+        ]
+      }
     },
     {
       "id": "115B036",
@@ -209,14 +317,24 @@
         "Correct: A goal written so that the 成果 (outcome) can be measured or observed can be evaluated objectively.",
         "Incorrect: A goal must be achievable; an 実現不可能 (unachievable) wish is respected and reworked with the patient into a realistic goal."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          3
+        ]
+      }
     },
     {
       "id": "115B037",
       "subject": "kiso",
       "en": {
         "stem": "Which is the purpose of progressive muscle relaxation?",
-        "options": ["Relief of tension", "Prevention of pressure injuries", "Improvement of hemiplegia", "Induction of general anesthesia"]
+        "options": [
+          "Relief of tension",
+          "Prevention of pressure injuries",
+          "Improvement of hemiplegia",
+          "Induction of general anesthesia"
+        ]
       },
       "why": "漸進的筋弛緩法 (progressive muscle relaxation), devised by Jacobson, is a relaxation technique. The person deliberately tenses one muscle group for several seconds, then lets go and notices the feeling of 弛緩 (relaxation), moving through the body step by step; 漸進的 means progressive. Releasing muscle tension calms the body and mind, so the method is used for 緊張の緩和 (relief of tension), anxiety, stress and insomnia, and as an aid in pain control. It does not treat paralysis, protect the skin or produce anesthesia.",
       "each": [
@@ -225,14 +343,24 @@
         "Incorrect: 片麻痺 (hemiplegia) is addressed by rehabilitation such as physical and occupational therapy, not by relaxation training.",
         "Incorrect: 全身麻酔の導入 (induction of general anesthesia) is done with intravenous or inhaled anesthetic drugs."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          1
+        ]
+      }
     },
     {
       "id": "115B038",
       "subject": "kiso",
       "en": {
         "stem": "Which is produced by pursed-lip breathing?",
-        "options": ["Rise in airway pressure", "Increase in respiratory rate", "Obstruction of the peripheral airways", "Decrease in tidal volume"]
+        "options": [
+          "Rise in airway pressure",
+          "Increase in respiratory rate",
+          "Obstruction of the peripheral airways",
+          "Decrease in tidal volume"
+        ]
       },
       "why": "In 口すぼめ呼吸 (pursed-lip breathing) the person breathes in through the nose and breathes out slowly through narrowed lips. The resistance at the lips keeps 気道内圧 (the pressure inside the airways) raised during expiration, which stops the 末梢気道 (peripheral airways) from collapsing, so trapped air can be breathed out. Because expiration is longer, the respiratory rate falls and the 1回換気量 (tidal volume) rises. It is taught to patients with chronic obstructive pulmonary disease.",
       "each": [
@@ -241,14 +369,24 @@
         "Incorrect: The raised pressure prevents collapse and 閉塞 (obstruction) of the peripheral airways; it does not cause it.",
         "Incorrect: The 1回換気量 (tidal volume) increases, because more air is breathed out with each slow breath."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          1
+        ]
+      }
     },
     {
       "id": "115B039",
       "subject": "kiso",
       "en": {
         "stem": "For which is body temperature measurement in the oral cavity suitable?",
-        "options": ["Basal body temperature", "Body temperature of an infant", "Body temperature during surgery", "Body temperature of a patient with impaired consciousness"]
+        "options": [
+          "Basal body temperature",
+          "Body temperature of an infant",
+          "Body temperature during surgery",
+          "Body temperature of a patient with impaired consciousness"
+        ]
       },
       "why": "基礎体温 (basal body temperature) is taken on waking, before getting up, to follow the small shift from the low to the high phase of the menstrual cycle. It is measured in the 口腔 (oral cavity), under the tongue, with a 婦人体温計 (women's thermometer), because the sublingual temperature is closer to core temperature and steadier than the axilla. Oral measurement needs a person who can hold the probe under the tongue with the mouth closed, so it does not suit infants or patients with impaired consciousness.",
       "each": [
@@ -258,14 +396,24 @@
         "Incorrect: A patient with 意識障害 (impaired consciousness) cannot keep the mouth closed and may bite the thermometer."
       ],
       "japan": "In Japan the routine site for taking temperature is the 腋窩 (axilla). Oral measurement is used mainly for 基礎体温, with a 婦人体温計 that shows two decimal places.",
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          1
+        ]
+      }
     },
     {
       "id": "115B040",
       "subject": "kiso",
       "en": {
         "stem": "In basic life support (BLS), which is judged to be cardiac arrest?",
-        "options": ["Paradoxical pulse", "Coma", "Agonal breathing", "Cyanosis of the limbs"]
+        "options": [
+          "Paradoxical pulse",
+          "Coma",
+          "Agonal breathing",
+          "Cyanosis of the limbs"
+        ]
       },
       "why": "In 一次救命処置 (basic life support) the rescuer checks for a response and for breathing. A person who does not respond and is not breathing normally, or who shows 死戦期呼吸 (agonal breathing: slow, irregular gasping seen just after the heart stops), is judged to be in 心停止 (cardiac arrest), and chest compressions are started at once. Gasping must not be mistaken for breathing. The other three findings can all be present while the heart is still beating.",
       "each": [
@@ -274,7 +422,12 @@
         "Correct: 死戦期呼吸 (agonal breathing) is not normal breathing and is judged as cardiac arrest.",
         "Incorrect: 四肢のチアノーゼ (cyanosis of the limbs) shows poor peripheral circulation or low oxygen, not that the heart has stopped."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          3
+        ]
+      }
     },
     {
       "id": "115B041",
@@ -295,7 +448,12 @@
         "Incorrect: The 胆囊 (gallbladder) is examined fasting; food makes it contract and increases gas in the bowel.",
         "Correct: The 膀胱 (urinary bladder) is examined full, so the patient holds urine before the examination."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115B042",
@@ -318,11 +476,26 @@
       ],
       "japan": "医療的ケア児及びその家族に対する支援に関する法律 (Act on Support for Children Requiring Medical Care and Their Families, enacted in 2021) covers children under 18 and those of 18 or over still enrolled in high school. It aims to support the family as well, including keeping parents from having to leave their jobs. The prefectural governor designates a 医療的ケア児支援センター for consultation and coordination, or runs that work directly. The ministry estimated about 20,000 such children aged 0 to 19 living at home in 2021. Welfare services for these children come under 児童福祉法 (Child Welfare Act) and 障害者総合支援法 (the law on comprehensive support for persons with disabilities), with use plans written by a 相談支援専門員 of a designated consultation support office.",
       "refs": [
-        { "label": "e-Gov 法令検索: 医療的ケア児及びその家族に対する支援に関する法律 第1条 (purpose), 第2条 (definitions), 第14条 (医療的ケア児支援センター)", "url": "https://laws.e-gov.go.jp/law/503AC0000000081" },
-        { "label": "e-Gov 法令検索: 児童福祉法に基づく指定障害児相談支援の事業の人員及び運営に関する基準 第15条 (相談支援専門員 draws up the 障害児支援利用計画)", "url": "https://laws.e-gov.go.jp/law/424M60000100029" },
-        { "label": "厚生労働省 医療的ケア児について (overview: gastrostomy, tube feeding, estimated number at home)", "url": "https://www.mhlw.go.jp/content/000981371.pdf" }
+        {
+          "label": "e-Gov 法令検索: 医療的ケア児及びその家族に対する支援に関する法律 第1条 (purpose), 第2条 (definitions), 第14条 (医療的ケア児支援センター)",
+          "url": "https://laws.e-gov.go.jp/law/503AC0000000081"
+        },
+        {
+          "label": "e-Gov 法令検索: 児童福祉法に基づく指定障害児相談支援の事業の人員及び運営に関する基準 第15条 (相談支援専門員 draws up the 障害児支援利用計画)",
+          "url": "https://laws.e-gov.go.jp/law/424M60000100029"
+        },
+        {
+          "label": "厚生労働省 医療的ケア児について (overview: gastrostomy, tube feeding, estimated number at home)",
+          "url": "https://www.mhlw.go.jp/content/000981371.pdf"
+        }
       ],
-      "check": { "reviewed": true, "note": "Reviewer: confirmed that a 相談支援専門員 draws up the 障害児支援利用計画 and named the plan; dated the 20,000 estimate to 2021 (ages 0 to 19); noted the governor may run the support centre work directly; refs converted and merged." }
+      "check": {
+        "reviewed": true,
+        "note": "Reviewer: confirmed that a 相談支援専門員 draws up the 障害児支援利用計画 and named the plan; dated the 20,000 estimate to 2021 (ages 0 to 19); noted the governor may run the support centre work directly; refs converted and merged.",
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115B043",
@@ -344,7 +517,12 @@
         "Incorrect: Medicines kept in 複数の場所 (several places) are hard to keep track of, leading to missed or double doses; one fixed place is better."
       ],
       "japan": "お薬手帳 is a booklet, or a smartphone application, in which the pharmacy records every medicine dispensed. Patients in Japan may attend several clinics and pharmacies freely, so one book used everywhere is the main tool against duplicate prescriptions and interactions.",
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          1
+        ]
+      }
     },
     {
       "id": "115B044",
@@ -367,10 +545,21 @@
       ],
       "japan": "A 訪問看護ステーション is an office from which nurses visit patients at home on a physician's written instruction (訪問看護指示書). Its standards are two ministerial ordinances with matching rules: 指定居宅サービス等の事業の人員、設備及び運営に関する基準 under 介護保険法 (Long-Term Care Insurance Act) and 指定訪問看護の事業の人員及び運営に関する基準 under 健康保険法 (Health Insurance Act); the second also allows a 助産師 (midwife) as manager. A station needs nursing staff equal to at least 2.5 full-time workers (常勤換算2.5人以上).",
       "refs": [
-        { "label": "e-Gov 法令検索: 指定訪問看護の事業の人員及び運営に関する基準 第2条 (2.5 nursing staff), 第3条 (manager), 第5条 (explanation of important matters and consent), 第22条 (training opportunities), 第30条 (records kept for two years)", "url": "https://laws.e-gov.go.jp/law/412M50000100080" },
-        { "label": "e-Gov 法令検索: 指定居宅サービス等の事業の人員、設備及び運営に関する基準 第61条 (manager of a home-visit nursing station), 第73条の2 (records kept for two years)", "url": "https://laws.e-gov.go.jp/law/411M50000100037" }
+        {
+          "label": "e-Gov 法令検索: 指定訪問看護の事業の人員及び運営に関する基準 第2条 (2.5 nursing staff), 第3条 (manager), 第5条 (explanation of important matters and consent), 第22条 (training opportunities), 第30条 (records kept for two years)",
+          "url": "https://laws.e-gov.go.jp/law/412M50000100080"
+        },
+        {
+          "label": "e-Gov 法令検索: 指定居宅サービス等の事業の人員、設備及び運営に関する基準 第61条 (manager of a home-visit nursing station), 第73条の2 (records kept for two years)",
+          "url": "https://laws.e-gov.go.jp/law/411M50000100037"
+        }
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115B045",
@@ -393,11 +582,25 @@
       ],
       "japan": "麻薬及び向精神薬取締法 (Narcotics and Psychotropics Control Act) obliges licensed narcotics handlers (麻薬取扱者), as in hospitals, clinics and pharmacies, to keep narcotics in a locked, sturdy store and to report loss or theft to the prefectural governor. These duties do not apply to patients and families. The ministry's 医療用麻薬適正使用ガイダンス says that home storage may be the same as for other medicines, that narcotics must never be given or lent to another person, and that narcotics no longer needed are taken back to the pharmacy or hospital that dispensed them. A patch must also be kept away from heat such as electric blankets and hot baths, which speeds absorption.",
       "refs": [
-        { "label": "厚生労働省 医療用麻薬適正使用ガイダンス 令和6年 (storage at home, telling staff of a loss, rescue doses, heat over a patch)", "url": "https://www.mhlw.go.jp/content/11120000/001245820.pdf" },
-        { "label": "PMDA 医療用医薬品情報: フェントステープ 添付文書 14.2.3 (change the application site each time to avoid skin irritation)", "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/650034_8219701S1025_1_27" },
-        { "label": "e-Gov 法令検索: 麻薬及び向精神薬取締法 第34条 (locked storage by licensed handlers), 第35条 (report of loss or theft by licensed handlers)", "url": "https://laws.e-gov.go.jp/law/328AC0000000014" }
+        {
+          "label": "厚生労働省 医療用麻薬適正使用ガイダンス 令和6年 (storage at home, telling staff of a loss, rescue doses, heat over a patch)",
+          "url": "https://www.mhlw.go.jp/content/11120000/001245820.pdf"
+        },
+        {
+          "label": "PMDA 医療用医薬品情報: フェントステープ 添付文書 14.2.3 (change the application site each time to avoid skin irritation)",
+          "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/650034_8219701S1025_1_27"
+        },
+        {
+          "label": "e-Gov 法令検索: 麻薬及び向精神薬取締法 第34条 (locked storage by licensed handlers), 第35条 (report of loss or theft by licensed handlers)",
+          "url": "https://laws.e-gov.go.jp/law/328AC0000000014"
+        }
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          2
+        ]
+      }
     }
   ],
   "scenarios": []

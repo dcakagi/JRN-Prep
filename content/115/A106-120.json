@@ -20,7 +20,12 @@
         "Incorrect: Not sleeping at night happens only 時々 (sometimes) and is not dangerous; it comes after the risk of aspiration."
       ],
       "japan": "Japanese hospitals and care settings name diets by texture: きざみ食 (chopped), ペースト食 or ミキサー食 (paste, blended), とろみ (thickening added to liquids). It is commonly taught that きざみ食 scatters in the mouth and can be unsafe for a person with a swallowing problem. 全介助 means total assistance.",
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          2
+        ]
+      }
     },
     {
       "id": "115A107",
@@ -43,9 +48,17 @@
       ],
       "japan": "訪問看護 (home-visit nursing) for a child is paid through medical insurance (医療保険), not long-term care insurance, and its day and hour are arranged with the 訪問看護ステーション (visiting nursing station). ファミリー・サポート・センター is a membership scheme set up by municipalities that matches families wanting help with child-rearing to local residents who offer it, for example minding a child or taking a child to and from the 保育所 (day nursery).",
       "refs": [
-        { "label": "厚生労働省: ファミリー・サポート・センター事業の概要", "url": "https://www.mhlw.go.jp/topics/2004/bukyoku/koyou-l/5.html" }
+        {
+          "label": "厚生労働省: ファミリー・サポート・センター事業の概要",
+          "url": "https://www.mhlw.go.jp/topics/2004/bukyoku/koyou-l/5.html"
+        }
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115A108",
@@ -68,9 +81,18 @@
       ],
       "japan": "療育 means treatment and education together for a child with a disability. Under the 児童福祉法, 児童発達支援 is the day service for preschool children; the municipality decides on the benefit and issues a 受給者証 (recipient certificate). The plan for using it is normally made by a 相談支援専門員 at a designated 障害児相談支援事業所 (consultation support office for children with disabilities). 民生委員 are unpaid volunteers commissioned by the Minister of Health, Labour and Welfare, and each also serves as a 児童委員 (child welfare volunteer).",
       "refs": [
-        { "label": "厚生労働省: 計画相談支援のしくみ (障害児支援利用計画, 相談支援専門員)", "url": "https://www.mhlw.go.jp/content/11704000/000707198.pdf" }
+        {
+          "label": "厚生労働省: 計画相談支援のしくみ (障害児支援利用計画, 相談支援専門員)",
+          "url": "https://www.mhlw.go.jp/content/11704000/000707198.pdf"
+        }
       ],
-      "check": { "reviewed": true, "note": "Reviewer replaced the romaji glosses (ryoiku, minsei-iin) in the stem, option 1 and japan with Japanese script or plain English." }
+      "check": {
+        "reviewed": true,
+        "note": "Reviewer replaced the romaji glosses (ryoiku, minsei-iin) in the stem, option 1 and japan with Japanese script or plain English.",
+        "blind": [
+          2
+        ]
+      }
     },
     {
       "id": "115A109",
@@ -93,11 +115,25 @@
       ],
       "japan": "Japan uses its own guide for weight gain in pregnancy by pre-pregnancy BMI (Japan Society of Obstetrics and Gynecology, 2021, used in the ministry's dietary guideline for pregnant women): under 18.5, 12 to 15 kg; 18.5 to under 25, 10 to 13 kg; 25 to under 30, 7 to 10 kg; 30 and over, decided individually with about 5 kg as the upper guide. 妊婦健康診査 (prenatal checkups) are about every 4 weeks until 23 weeks of pregnancy.",
       "refs": [
-        { "label": "こども家庭庁: 妊娠前からはじめる妊産婦のための食生活指針 リーフレット (妊娠中の体重増加指導の目安)", "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/a29a9bee-4d29-482d-a63b-5f9cb8ea0aa2/848386e1/20230401_policies_boshihoken_shokuji_03.pdf" },
-        { "label": "農林水産省 食育白書: 妊産婦のための食生活指針の改定 (令和3年3月), 日本産科婦人科学会の目安 (令和3年3月8日)", "url": "https://www.maff.go.jp/j/syokuiku/wpaper/r3/r3_h/book/part2/chap1/b2_c1_3_01.html" },
-        { "label": "厚生労働省: 妊婦に対する健康診査についての望ましい基準 (平成27年厚生労働省告示第226号)", "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab4662" }
+        {
+          "label": "こども家庭庁: 妊娠前からはじめる妊産婦のための食生活指針 リーフレット (妊娠中の体重増加指導の目安)",
+          "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/a29a9bee-4d29-482d-a63b-5f9cb8ea0aa2/848386e1/20230401_policies_boshihoken_shokuji_03.pdf"
+        },
+        {
+          "label": "農林水産省 食育白書: 妊産婦のための食生活指針の改定 (令和3年3月), 日本産科婦人科学会の目安 (令和3年3月8日)",
+          "url": "https://www.maff.go.jp/j/syokuiku/wpaper/r3/r3_h/book/part2/chap1/b2_c1_3_01.html"
+        },
+        {
+          "label": "厚生労働省: 妊婦に対する健康診査についての望ましい基準 (平成27年厚生労働省告示第226号)",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab4662"
+        }
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          3
+        ]
+      }
     },
     {
       "id": "115A110",
@@ -119,7 +155,12 @@
         "Incorrect: Her husband coming to the 妊婦健康診査 (prenatal checkup) supports the couple but gives her no contact with other mothers."
       ],
       "japan": "母親学級 and 両親学級 (mothers' and parents' classes) are group classes on pregnancy, birth and baby care run by municipalities and by maternity hospitals; for someone new to an area they are the usual way to meet other expectant parents. 立ち合い分娩 means a birth attended by the partner. 育児休業 (childcare leave) can be taken by fathers as well as mothers. 産後ケア事業 is a municipal service under the 母子保健法 (Maternal and Child Health Act) that supports mother and baby after the birth.",
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          1
+        ]
+      }
     },
     {
       "id": "115A111",
@@ -140,7 +181,12 @@
         "Incorrect: On day 1, open ducts and milk that just oozes are normal; fuller secretion comes a few days later.",
         "Correct: Loss of the urge to urinate right after the birth that has now recovered is a transient urinary disturbance."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115A112",
@@ -162,7 +208,12 @@
         "Incorrect: Urging nutrition for the baby adds pressure; in early pregnancy the fetus needs little and balance can wait."
       ],
       "japan": "つわり is the everyday Japanese word for the nausea and vomiting of early pregnancy; the severe form that needs treatment is 妊娠悪阻 (hyperemesis gravidarum). The smell of rice cooking, which she mentions, is a typical trigger in a Japanese household.",
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          3
+        ]
+      }
     },
     {
       "id": "115A113",
@@ -185,9 +236,17 @@
       ],
       "japan": "Under the ministry's standard for 妊婦健康診査 (prenatal checkups), checkups are about every 4 weeks until 23 weeks, every 2 weeks from 24 to 35 weeks and every week from 36 weeks, about 14 in all. So at 8 weeks, before the next checkup means the coming 4 weeks.",
       "refs": [
-        { "label": "厚生労働省: 妊婦に対する健康診査についての望ましい基準 (平成27年厚生労働省告示第226号)", "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab4662" }
+        {
+          "label": "厚生労働省: 妊婦に対する健康診査についての望ましい基準 (平成27年厚生労働省告示第226号)",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab4662"
+        }
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          1
+        ]
+      }
     },
     {
       "id": "115A114",
@@ -209,7 +268,13 @@
         "Correct: Intercourse is avoided until the 1-month checkup confirms that the uterus and birth canal have recovered."
       ],
       "japan": "In Japan the mother is examined about one month after the birth (産後1か月健診), usually at the hospital or clinic where she delivered and often together with the baby's 1-month checkup. It is the customary point at which she is told she may resume intercourse and bathing in a tub. 退院指導 means discharge guidance.",
-      "check": { "reviewed": true, "note": "Reviewer changed \"ovulation comes before the first menstruation\" to \"can come before\" in why and option 3: the first period after a birth is not always preceded by ovulation." }
+      "check": {
+        "reviewed": true,
+        "note": "Reviewer changed \"ovulation comes before the first menstruation\" to \"can come before\" in why and option 3: the first period after a birth is not always preceded by ovulation.",
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115A115",
@@ -232,9 +297,18 @@
       ],
       "japan": "Japanese results count red cells in 万 (units of 10,000): 赤血球400万/μL is 4.0 million/μL. 〈U/L〉 after IU/L is the exam printing the alternative unit. This question prints no reference ranges, so the common ones have to be known by heart. Japan's shared reference ranges (JCCLS 共用基準範囲, 2022 edition) give, for example: K 3.6 to 4.8 mmol/L (for K, mmol/L and mEq/L are the same number); Hb for women 11.6 to 14.8 g/dL; red cells for women 3.86 to 4.92 million/μL; AST 13 to 30 U/L; ALT for women 7 to 23 U/L; γ-GT for women 9 to 32 U/L; glucose 73 to 109 mg/dL. Hospitals and textbooks may use slightly different ranges.",
       "refs": [
-        { "label": "日本臨床検査標準協議会 (JCCLS): 日本における主要な臨床検査項目の共用基準範囲 解説と利用の手引き 2022/10/01版, 表1-1", "url": "https://www.hiroshima-u.ac.jp/system/files/209754/kijyunhani20221031.pdf" }
+        {
+          "label": "日本臨床検査標準協議会 (JCCLS): 日本における主要な臨床検査項目の共用基準範囲 解説と利用の手引き 2022/10/01版, 表1-1",
+          "url": "https://www.hiroshima-u.ac.jp/system/files/209754/kijyunhani20221031.pdf"
+        }
       ],
-      "check": { "reviewed": true, "note": "Reviewer checked the lab values against the JCCLS shared reference ranges: ALT 35 is above the women's upper limit of 23 U/L, so the liver line now says ALT is at most slightly high rather than normal; added the JCCLS ranges to japan with the source." }
+      "check": {
+        "reviewed": true,
+        "note": "Reviewer checked the lab values against the JCCLS shared reference ranges: ALT 35 is above the women's upper limit of 23 U/L, so the liver line now says ALT is at most slightly high rather than normal; added the JCCLS ranges to japan with the source.",
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115A116",
@@ -255,7 +329,12 @@
         "Incorrect: Recovery needs support; telling her to manage without 家族の力 (her family's help) isolates her.",
         "Incorrect: Daily weighing and aiming at an 理想体重 (ideal weight) strengthen the preoccupation with weight that drives the illness."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          2
+        ]
+      }
     },
     {
       "id": "115A117",
@@ -279,7 +358,13 @@
         "Incorrect: Calling the family the cause blames them; eating disorders have many factors, and the family is a partner in care."
       ],
       "japan": "家族会 are self-help groups of families of people with a mental illness, held at hospitals, 保健所 (public health centers) and in the community. 家族心理教育 is a structured programme in which staff give families information about the illness and work out with them how to cope.",
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          1,
+          4
+        ]
+      }
     },
     {
       "id": "115A118",
@@ -302,11 +387,26 @@
       ],
       "japan": "Scopes of practice are set by law. 臨床工学技士法: a clinical engineer operates and maintains 生命維持管理装置 (life-support equipment) under a physician's direction. 理学療法士及び作業療法士法: a physical therapist gives physical therapy as assistance in medical care. A 臨床検査技師 (clinical laboratory technologist) may draw blood on a physician's specific instruction. 保健師助産師看護師法 Article 37: without the instruction of the attending physician or dentist, a nurse must not use medical equipment, give drugs or do other acts that could harm health unless a physician does them; 臨時応急の手当 (emergency first aid) is the exception. 震度6強 (6 Upper) is the second highest of the 10 levels of Japan's seismic intensity scale.",
       "refs": [
-        { "label": "厚生労働省: 臨床工学技士法 (昭和62年法律第60号)", "url": "https://www.mhlw.go.jp/web/t_doc?dataId=80029000&dataType=0&pageNo=1" },
-        { "label": "厚生労働省: 保健師助産師看護師法 (昭和23年法律第203号)", "url": "https://www.mhlw.go.jp/web/t_doc?dataId=80078000&dataType=0&pageNo=1" },
-        { "label": "厚生労働省: その他医療関係職種の業務等に関する法律による規定 (臨床検査技師, 理学療法士, 臨床工学技士)", "url": "https://www.mhlw.go.jp/stf/shingi/2r98520000028zea-att/2r985200000290ui.pdf" }
+        {
+          "label": "厚生労働省: 臨床工学技士法 (昭和62年法律第60号)",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=80029000&dataType=0&pageNo=1"
+        },
+        {
+          "label": "厚生労働省: 保健師助産師看護師法 (昭和23年法律第203号)",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=80078000&dataType=0&pageNo=1"
+        },
+        {
+          "label": "厚生労働省: その他医療関係職種の業務等に関する法律による規定 (臨床検査技師, 理学療法士, 臨床工学技士)",
+          "url": "https://www.mhlw.go.jp/stf/shingi/2r98520000028zea-att/2r985200000290ui.pdf"
+        }
       ],
-      "check": { "reviewed": true, "note": "Reviewer confirmed Article 37 of 保健師助産師看護師法, including the 臨時応急の手当 exception, in the law text and restated it more exactly in japan." }
+      "check": {
+        "reviewed": true,
+        "note": "Reviewer confirmed Article 37 of 保健師助産師看護師法, including the 臨時応急の手当 exception, in the law text and restated it more exactly in japan.",
+        "blind": [
+          3
+        ]
+      }
     },
     {
       "id": "115A119",
@@ -331,10 +431,22 @@
       ],
       "japan": "A 救護所 (first-aid station) is a temporary medical post set up in a disaster, often at an 避難所 (evacuation shelter) such as a school. Japan's standard トリアージタッグ (triage tag), published in 1996 by a national study group that included the Ministry of Health and Welfare, uses four colours: red, I, 最優先治療群 (top-priority treatment); yellow, II, 待機的治療群 (treatment can wait); green, III, 保留群 (minor, can be deferred); black, 0, not breathing even with the airway opened, or dead. Tokyo's triage handbook tells staff to set aside at least three spaces, marked by colour, so that groups I, II and III are clearly kept apart.",
       "refs": [
-        { "label": "東京都: トリアージハンドブック (平成31年1月, 福祉保健局作成): トリアージタッグ標準化の経緯, トリアージカテゴリー, トリアージの実施要項", "url": "https://www.hokeniryo.metro.tokyo.lg.jp/documents/d/hokeniryo/handbook-1" },
-        { "label": "東京都保健医療局: トリアージ (トリアージの実施基準)", "url": "https://www.hokeniryo.metro.tokyo.lg.jp/iryo/kyuukyuu/saigai/triage.html" }
+        {
+          "label": "東京都: トリアージハンドブック (平成31年1月, 福祉保健局作成): トリアージタッグ標準化の経緯, トリアージカテゴリー, トリアージの実施要項",
+          "url": "https://www.hokeniryo.metro.tokyo.lg.jp/documents/d/hokeniryo/handbook-1"
+        },
+        {
+          "label": "東京都保健医療局: トリアージ (トリアージの実施基準)",
+          "url": "https://www.hokeniryo.metro.tokyo.lg.jp/iryo/kyuukyuu/saigai/triage.html"
+        }
       ],
-      "check": { "reviewed": true, "note": "Reviewer confirmed the triage colours and categories in Tokyo's triage handbook, corrected black (no breathing after airway opening, or dead), added the Japanese category names, the 1996 standard tag and the rule on separate colour-coded spaces, with sources." }
+      "check": {
+        "reviewed": true,
+        "note": "Reviewer confirmed the triage colours and categories in Tokyo's triage handbook, corrected black (no breathing after airway opening, or dead), added the Japanese category names, the 1996 standard tag and the rule on separate colour-coded spaces, with sources.",
+        "blind": [
+          5
+        ]
+      }
     },
     {
       "id": "115A120",
@@ -355,7 +467,12 @@
         "Incorrect: Nausea is a sign of Mr. C's shock; getting ready for vomit does nothing about the bleeding that threatens his life.",
         "Correct: Falling blood pressure, rising pulse and guarding mean abdominal bleeding and shock; a venous line for fluids comes first."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          4
+        ]
+      }
     }
   ],
   "scenarios": [

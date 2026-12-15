@@ -25,7 +25,12 @@
           "url": "https://www.msdmanuals.com/ja-jp/professional/22-%E5%A4%96%E5%82%B7%E3%81%A8%E4%B8%AD%E6%AF%92/%E9%AA%A8%E6%8A%98/%E4%B8%8A%E8%85%95%E9%AA%A8%E9%81%A0%E4%BD%8D%E7%AB%AF%E9%AA%A8%E6%8A%98"
         }
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115B107",
@@ -47,7 +52,12 @@
         "Incorrect: 気にしなくていい (you need not worry) brushes aside the concern she has just voiced instead of accepting it."
       ],
       "japan": "In Japanese hospitals a parent often stays with a young child or comes in at mealtimes (付き添い), so a mother who also has a toddler at home carries a heavy load. お姉ちゃん (big sister) is how the eldest girl is addressed in the family, and お姉ちゃんだから (because you are the big sister) is a common way of asking her to put up with things.",
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          1
+        ]
+      }
     },
     {
       "id": "115B108",
@@ -69,7 +79,12 @@
         "Correct: The nurse explains directly to A-chan at her level so that she understands and can take part willingly; this is preparation of the child."
       ],
       "japan": "プレパレーション (preparation: explaining a procedure to a child beforehand in a way suited to the child's development) and インフォームド・アセント (informed assent: the child's own agreement, alongside the parent's consent) are set terms in Japanese pediatric nursing and appear regularly in this exam.",
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115B109",
@@ -105,7 +120,13 @@
           "url": "https://www.city.matsudo.chiba.jp/kosodate/matsudodekosodate/kosodatenavi/ninshinshitara/mamapapa/text.files/shussanosan29.pdf"
         }
       ],
-      "check": { "reviewed": true, "note": "Reviewer confirmed post-term from 42 weeks 0 days (JSOG 2026 guideline draft, NCCHD) and the onset-of-labor definition (10 minutes or six an hour) against Japanese sources, and added references for them." }
+      "check": {
+        "reviewed": true,
+        "note": "Reviewer confirmed post-term from 42 weeks 0 days (JSOG 2026 guideline draft, NCCHD) and the onset-of-labor definition (10 minutes or six an hour) against Japanese sources, and added references for them.",
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115B110",
@@ -137,7 +158,13 @@
           "url": "https://himeji.jrc.or.jp/data/media/himeji-jrc/page/diagnosis/sanfujinka/karada.pdf"
         }
       ],
-      "check": { "reviewed": true, "note": "Reviewer removed the 40 to 60/min normal breathing range from option 2's line, which made 38/min look abnormal (Japanese sources vary), added the 120 to 160/min heart-rate range, and added a Japanese source for the 10 percent weight loss and neonatal menstruation." }
+      "check": {
+        "reviewed": true,
+        "note": "Reviewer removed the 40 to 60/min normal breathing range from option 2's line, which made 38/min look abnormal (Japanese sources vary), added the 120 to 160/min heart-rate range, and added a Japanese source for the 10 percent weight loss and neonatal menstruation.",
+        "blind": [
+          3
+        ]
+      }
     },
     {
       "id": "115B111",
@@ -173,7 +200,13 @@
           "url": "https://tokyo-mc.hosp.go.jp/byouin_koukai/template_R02/cp/0000000787.pdf"
         }
       ],
-      "check": { "reviewed": true, "note": "Reviewer softened the statement that incubator phototherapy is given in the nursery to 'usually', and added two hospital care plans that confirm the eye mask, diaper only, continued feeding and interrupted rooming-in." }
+      "check": {
+        "reviewed": true,
+        "note": "Reviewer softened the statement that incubator phototherapy is given in the nursery to 'usually', and added two hospital care plans that confirm the eye mask, diaper only, continued feeding and interrupted rooming-in.",
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115B112",
@@ -195,7 +228,13 @@
         "Incorrect: Telling her to stop the リストカット (wrist cutting) forbids her way of coping without hearing the distress behind it."
       ],
       "japan": "Here the exam prints the newer Japanese name, ボーダーラインパーソナリティ症, with the older 境界性パーソナリティ障害 in 〈 〉. Japanese psychiatry is moving from 障害 to 症 in disorder names, but both are in use: the same paper still writes 心的外傷後ストレス障害 for PTSD. リストカット (wrist cutting) is the everyday word for this form of 自傷行為 (self-harm). 意識清明 means fully conscious.",
-      "check": { "reviewed": true, "note": "Reviewer narrowed the naming note: the exam does not print 症 names throughout (this paper still writes 心的外傷後ストレス障害), so it now says only what this question shows. Also corrected 見捨てられ to 見捨てられ不安 (fear of abandonment)." }
+      "check": {
+        "reviewed": true,
+        "note": "Reviewer narrowed the naming note: the exam does not print 症 names throughout (this paper still writes 心的外傷後ストレス障害), so it now says only what this question shows. Also corrected 見捨てられ to 見捨てられ不安 (fear of abandonment).",
+        "blind": [
+          2
+        ]
+      }
     },
     {
       "id": "115B113",
@@ -219,7 +258,14 @@
         "Correct: A fixed daytime hour to talk is limit setting: it gives structure and assures A she will be heard, without rejecting her."
       ],
       "japan": "担当看護師 is the nurse assigned to one patient for the stay (a primary nurse); 担当から外す means to take that nurse off the patient. カンファレンス is the ward team's case meeting. 深夜 means late at night; in the three-shift system 深夜勤 is the late-night shift, when few nurses are on duty.",
-      "check": { "reviewed": true, "note": "Reviewer renamed the behaviour described in why (idealising, then turning against a carer and dividing the staff) as スプリッティング (splitting) instead of 操作 (manipulation)." }
+      "check": {
+        "reviewed": true,
+        "note": "Reviewer renamed the behaviour described in why (idealising, then turning against a carer and dividing the staff) as スプリッティング (splitting) instead of 操作 (manipulation).",
+        "blind": [
+          4,
+          5
+        ]
+      }
     },
     {
       "id": "115B114",
@@ -240,7 +286,12 @@
         "Incorrect: Deliberate exposure to something that recalls trauma is not for a nurse to suggest casually; it can hurt her again.",
         "Correct: Praising her for expressing fear in words, not in behaviour, strengthens a healthier way of coping."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115B115",
@@ -272,7 +323,13 @@
           "url": "https://www.mhlw.go.jp/content/10701000/001442302.pdf"
         }
       ],
-      "check": { "reviewed": true, "note": "Reviewer reworded the naming note so it says only what is confirmed (the society's proposal to use 症 for 障害; both names in use) and added a source for it." }
+      "check": {
+        "reviewed": true,
+        "note": "Reviewer reworded the naming note so it says only what is confirmed (the society's proposal to use 症 for 障害; both names in use) and added a source for it.",
+        "blind": [
+          1
+        ]
+      }
     },
     {
       "id": "115B116",
@@ -300,7 +357,13 @@
           "url": "https://www.mhlw.go.jp/kokoro/parent/mental/know/know_02.html"
         }
       ],
-      "check": { "reviewed": true, "note": "Reviewer softened 'most employees in Japanese cities commute by train' to many in large cities, and made the definition of 広場恐怖 (agoraphobia) precise." }
+      "check": {
+        "reviewed": true,
+        "note": "Reviewer softened 'most employees in Japanese cities commute by train' to many in large cities, and made the definition of 広場恐怖 (agoraphobia) precise.",
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115B117",
@@ -332,7 +395,12 @@
           "url": "https://www.mhlw.go.jp/content/001305530.pdf"
         }
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115B118",
@@ -360,7 +428,12 @@
           "url": "https://www.mhlw.go.jp/content/10800000/001064197.pdf"
         }
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          2
+        ]
+      }
     },
     {
       "id": "115B119",
@@ -392,7 +465,13 @@
           "url": "https://www.bousai.go.jp/taisaku/kyuujo/pdf/siryo1-1.pdf"
         }
       ],
-      "check": { "reviewed": true, "note": "Reviewer added that a designated city (救助実施市) may itself carry out relief under the Disaster Relief Act, as the Cabinet Office overview states." }
+      "check": {
+        "reviewed": true,
+        "note": "Reviewer added that a designated city (救助実施市) may itself carry out relief under the Disaster Relief Act, as the Cabinet Office overview states.",
+        "blind": [
+          1
+        ]
+      }
     },
     {
       "id": "115B120",
@@ -420,7 +499,12 @@
           "url": "https://www.mhlw.go.jp/content/000805675.pdf"
         }
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          1
+        ]
+      }
     }
   ],
   "scenarios": [

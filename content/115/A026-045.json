@@ -19,7 +19,12 @@
         "Incorrect: Contraction uses up グリコゲン (glycogen) as fuel for ATP; what builds up with hard exercise is 乳酸 (lactate). 蓄積 means accumulation.",
         "Correct: Neither the myosin nor the actin filament changes length; they slide past each other and the sarcomere shortens."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115A027",
@@ -40,7 +45,13 @@
         "Incorrect: The spinothalamic second neuron runs from the cord straight to the thalamus; the medullary relay belongs to the 後索 (dorsal column) pathway for fine touch and position sense.",
         "Correct: The second neuron of the spinothalamic tract ends in the thalamus and synapses there with the neuron that projects to the cerebral cortex."
       ],
-      "check": { "reviewed": true, "note": "Reviewer: each line on option 3 said a medullary relay has nothing to do with pain, which is too broad (facial pain relays in the spinal trigeminal nucleus); reworded to contrast the spinothalamic and dorsal column pathways." }
+      "check": {
+        "reviewed": true,
+        "note": "Reviewer: each line on option 3 said a medullary relay has nothing to do with pain, which is too broad (facial pain relays in the spinal trigeminal nucleus); reworded to contrast the spinothalamic and dorsal column pathways.",
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115A028",
@@ -61,7 +72,12 @@
         "Incorrect: 温度 (temperature) is not the stimulus of the storage reflex.",
         "Correct: 伸展 (stretch) of the bladder wall by the collecting urine excites the stretch receptors and sets off the storage reflex."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115A029",
@@ -83,11 +99,17 @@
         "Incorrect: APTT measures the intrinsic clotting pathway and is used to monitor heparin; it does not show whether a thrombus exists."
       ],
       "refs": [
-        { "label": "MSDマニュアル プロフェッショナル版: 肺塞栓症 (PE), sections on D-dimer and imaging", "url": "https://www.msdmanuals.com/ja-jp/professional/05-肺疾患/肺塞栓症/肺塞栓症-pe" }
+        {
+          "label": "MSDマニュアル プロフェッショナル版: 肺塞栓症 (PE), sections on D-dimer and imaging",
+          "url": "https://www.msdmanuals.com/ja-jp/professional/05-肺疾患/肺塞栓症/肺塞栓症-pe"
+        }
       ],
       "check": {
         "reviewed": true,
-        "note": "Doubt about the wording of the stem, not about which option to choose. D-dimer is sensitive but not specific: it is an exclusion test, and a raised value does not confirm pulmonary thromboembolism. The definitive diagnosis is by imaging (contrast-enhanced CT, lung scintigraphy, pulmonary angiography). Option 1 is the only one of the four that is used in the diagnosis at all, so the key stands, but 確定診断 is not an accurate description of its role."
+        "note": "Doubt about the wording of the stem, not about which option to choose. D-dimer is sensitive but not specific: it is an exclusion test, and a raised value does not confirm pulmonary thromboembolism. The definitive diagnosis is by imaging (contrast-enhanced CT, lung scintigraphy, pulmonary angiography). Option 1 is the only one of the four that is used in the diagnosis at all, so the key stands, but 確定診断 is not an accurate description of its role.",
+        "blind": [
+          1
+        ]
       }
     },
     {
@@ -111,11 +133,25 @@
       ],
       "japan": "国民皆保険 (universal health insurance): in principle everyone living in Japan belongs to one public scheme. 被用者保険 is for employees and their dependants: 協会けんぽ (Japan Health Insurance Association, mainly smaller companies), 健康保険組合 (health insurance societies of larger companies), 共済組合 (mutual aid associations of public servants and private school staff), 船員保険 (seamen). 国民健康保険 is for the self-employed, the retired and others under 75. At 75 everyone moves to the 後期高齢者医療制度. Figures at the end of fiscal 2021, from 医療保険に関する基礎資料 of the 厚生労働省 (Ministry of Health, Labour and Welfare): employees' insurance 61.94% of the population, National Health Insurance 22.43%, the system for 75 and over 14.74%. A 20% co-payment for part of those aged 75 and over was added in October 2022, after the year asked about. 先進医療 is handled under 保険外併用療養費 (payment for insured care combined with uninsured care).",
       "refs": [
-        { "label": "厚生労働省 医療保険に関する基礎資料 令和3年度, p.4 令和3年度末の医療保険適用人口", "url": "https://www.mhlw.go.jp/content/kiso_r03.pdf" },
-        { "label": "厚生労働省 先進医療の概要について", "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/sensiniryo/index.html" },
-        { "label": "厚生労働省 医療費の一部負担(自己負担)割合について", "url": "https://www.mhlw.go.jp/bunya/shakaihosho/iryouseido01/dl/info02d-37.pdf" }
+        {
+          "label": "厚生労働省 医療保険に関する基礎資料 令和3年度, p.4 令和3年度末の医療保険適用人口",
+          "url": "https://www.mhlw.go.jp/content/kiso_r03.pdf"
+        },
+        {
+          "label": "厚生労働省 先進医療の概要について",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/sensiniryo/index.html"
+        },
+        {
+          "label": "厚生労働省 医療費の一部負担(自己負担)割合について",
+          "url": "https://www.mhlw.go.jp/bunya/shakaihosho/iryouseido01/dl/info02d-37.pdf"
+        }
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115A031",
@@ -138,12 +174,29 @@
       ],
       "japan": "障害者虐待防止法 (enacted 2011) covers abuse by 養護者 (family and other caregivers), by staff of welfare facilities and services for persons with disabilities, and by 使用者 (employers). Confidentiality duties do not prevent a report. 児童福祉法 Article 22: prefectures, cities and other municipalities that have a welfare office must provide delivery in a 助産施設 when a pregnant woman who, for economic reasons, cannot have a hospital delivery although it is needed for her health applies for it. 母子保健法 covers the 母子健康手帳 (maternal and child health handbook) and health checks of pregnant women, infants and young children. 医療的ケア児支援法 (2021), Article 10: those who establish schools are to place nurses so that a child can receive medical care without a parent attending. The legal age for drinking stayed at 20 when the age of majority was lowered to 18 in 2022.",
       "refs": [
-        { "label": "e-Gov 法令検索: 障害者虐待防止法, Articles 7, 16, 22", "url": "https://laws.e-gov.go.jp/law/423AC1000000079" },
-        { "label": "e-Gov 法令検索: 医療的ケア児及びその家族に対する支援に関する法律, Article 10", "url": "https://laws.e-gov.go.jp/law/503AC0000000081" },
-        { "label": "e-Gov 法令検索: 児童福祉法, Articles 22 and 36", "url": "https://laws.e-gov.go.jp/law/322AC0000000164" },
-        { "label": "e-Gov 法令検索: 二十歳未満ノ者ノ飲酒ノ禁止ニ関スル法律, Article 1", "url": "https://laws.e-gov.go.jp/law/211AC1000000020" }
+        {
+          "label": "e-Gov 法令検索: 障害者虐待防止法, Articles 7, 16, 22",
+          "url": "https://laws.e-gov.go.jp/law/423AC1000000079"
+        },
+        {
+          "label": "e-Gov 法令検索: 医療的ケア児及びその家族に対する支援に関する法律, Article 10",
+          "url": "https://laws.e-gov.go.jp/law/503AC0000000081"
+        },
+        {
+          "label": "e-Gov 法令検索: 児童福祉法, Articles 22 and 36",
+          "url": "https://laws.e-gov.go.jp/law/322AC0000000164"
+        },
+        {
+          "label": "e-Gov 法令検索: 二十歳未満ノ者ノ飲酒ノ禁止ニ関スル法律, Article 1",
+          "url": "https://laws.e-gov.go.jp/law/211AC1000000020"
+        }
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115A032",
@@ -166,11 +219,25 @@
       ],
       "japan": "廃棄物の処理及び清掃に関する法律 (廃棄物処理法, Waste Management and Public Cleansing Act) divides waste in two. 産業廃棄物: the kinds named in the Act that arise from business activity; the business itself is responsible (Articles 3 and 11). 一般廃棄物: everything else, household waste and the rest of business waste; the 市町村 (municipality) collects and disposes of it (Article 6-2). 感染性廃棄物 from hospitals and clinics is specially controlled waste; sharps go in a rigid puncture-proof container, and the biohazard mark is yellow for sharps, red for liquids and orange for solids. A 2005 notice of the 環境省 (Ministry of the Environment) states that 在宅医療廃棄物 (waste from home medical care) is general waste, and gives as the most desirable method for now that needles and other sharps be brought to a medical institution and treated as infectious waste, the rest being handled by the municipality.",
       "refs": [
-        { "label": "e-Gov 法令検索: 廃棄物の処理及び清掃に関する法律, Articles 2, 3, 6-2, 11", "url": "https://laws.e-gov.go.jp/law/345AC0000000137" },
-        { "label": "環境省 通知 在宅医療に伴い家庭から排出される廃棄物の適正処理について (平成17年9月8日)", "url": "https://www.env.go.jp/hourei/11/000151.html" },
-        { "label": "環境省 廃棄物処理法に基づく感染性廃棄物処理マニュアル (令和8年4月), 1.4 感染性廃棄物の判断基準", "url": "https://www.env.go.jp/content/900534354.pdf" }
+        {
+          "label": "e-Gov 法令検索: 廃棄物の処理及び清掃に関する法律, Articles 2, 3, 6-2, 11",
+          "url": "https://laws.e-gov.go.jp/law/345AC0000000137"
+        },
+        {
+          "label": "環境省 通知 在宅医療に伴い家庭から排出される廃棄物の適正処理について (平成17年9月8日)",
+          "url": "https://www.env.go.jp/hourei/11/000151.html"
+        },
+        {
+          "label": "環境省 廃棄物処理法に基づく感染性廃棄物処理マニュアル (令和8年4月), 1.4 感染性廃棄物の判断基準",
+          "url": "https://www.env.go.jp/content/900534354.pdf"
+        }
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115A033",
@@ -191,7 +258,12 @@
         "Incorrect: 自己中心性 (egocentrism) is Piaget's term for the young child's inability to take another person's point of view; it has nothing to do with this change.",
         "Incorrect: 自己同一性 (ego identity, Erikson) is the sense of who one is, the developmental task of adolescence; it is not what moved this patient."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          2
+        ]
+      }
     },
     {
       "id": "115A034",
@@ -212,7 +284,12 @@
         "Correct: The foot swings outward while the knee stays in place, so the femur is rotating inward: internal rotation.",
         "Incorrect: 内転 (adduction) carries the whole thigh toward the midline; the thigh has not moved sideways."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          3
+        ]
+      }
     },
     {
       "id": "115A035",
@@ -233,7 +310,12 @@
         "Incorrect: 脊柱の生理的弯曲 (the natural curves of the spine) are supported by small pillows at the neck and the lower back, not behind the knees.",
         "Incorrect: 尖足 (foot drop, the ankle fixed in plantar flexion) is prevented by supporting the soles with a footboard or pillow to keep the ankle at a right angle."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          2
+        ]
+      }
     },
     {
       "id": "115A036",
@@ -254,7 +336,12 @@
         "Incorrect: 筋性防御 (muscular guarding), the abdominal wall tightening under the examiner's hand, is felt on palpation.",
         "Incorrect: 腫瘤の硬さ (the hardness of a mass) is judged by touch, on palpation."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          1
+        ]
+      }
     },
     {
       "id": "115A037",
@@ -275,7 +362,12 @@
         "Incorrect: In 水欠乏性脱水 (water-deficit, hypertonic dehydration) antidiuretic hormone secretion rises and a small amount of concentrated urine is passed: high specific gravity.",
         "Incorrect: In ネフローゼ症候群 (nephrotic syndrome) a large amount of protein passes into a reduced volume of urine, which raises the specific gravity."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          2
+        ]
+      }
     },
     {
       "id": "115A038",
@@ -296,7 +388,12 @@
         "Incorrect: One cycle of non-REM and REM sleep takes about 90 minutes, so an adult goes through 4 or 5 cycles a night, not 10.",
         "Correct: In old age sleep is shallow and shifted earlier; waking in the night and waking early in the morning are common."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115A039",
@@ -317,7 +414,12 @@
         "Incorrect: ローリング法 (rolling method): the side of the bristles is laid on the gum and rolled toward the biting edge. It massages the gum but misses the gum margin.",
         "Incorrect: スクラビング法 (scrubbing method): bristle tips at a right angle to the tooth surface, short horizontal strokes. Good for tooth surfaces, not aimed into the pocket."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          1
+        ]
+      }
     },
     {
       "id": "115A040",
@@ -338,7 +440,12 @@
         "Incorrect: Dress the arm with the drip first, so the right sleeve goes on before the left.",
         "Correct: Bottle first, then the arm, through the right sleeve; the line then runs through the sleeve without being disconnected."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115A041",
@@ -359,7 +466,12 @@
         "Incorrect: 間接圧迫止血法 (indirect pressure) presses the artery on the heart side of the wound against bone; it supplements direct pressure and is not the first choice.",
         "Correct: Pressing directly on the wound through gauze is the basic and most reliable method, and it works well on the scalp."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          4
+        ]
+      }
     },
     {
       "id": "115A042",
@@ -382,10 +494,22 @@
       ],
       "japan": "介護保険法 (Long-Term Care Insurance Act). ケアマネジメント is the work of the 介護支援専門員 (care manager): assessment, draft plan, サービス担当者会議, delivery of services, monitoring. For a person at home certified as 要介護 (care levels 1 to 5), a care manager of a 居宅介護支援事業所 (home care support office) writes the 居宅サービス計画. For 要支援 (support levels 1 and 2), the 介護予防サービス計画 (care-prevention plan) is drawn up by the 地域包括支援センター (community comprehensive support center), which the municipality sets up or entrusts to a provider, or by a home care support office that the municipality has designated for this (Article 115-22). For a resident of a care facility, the facility's own care manager writes the 施設サービス計画. The standards for home care support (Article 13) say the meeting is based on the participation of the user and family, and ask the care manager to try to place in the plan services outside the insurance as well, including voluntary activities of local residents.",
       "refs": [
-        { "label": "e-Gov 法令検索: 指定居宅介護支援等の事業の人員及び運営に関する基準, Article 13 items 4 and 9", "url": "https://laws.e-gov.go.jp/law/411M50000100038" },
-        { "label": "e-Gov 法令検索: 介護保険法, Articles 8, 8-2, 115-22, 115-46", "url": "https://laws.e-gov.go.jp/law/409AC0000000123" }
+        {
+          "label": "e-Gov 法令検索: 指定居宅介護支援等の事業の人員及び運営に関する基準, Article 13 items 4 and 9",
+          "url": "https://laws.e-gov.go.jp/law/411M50000100038"
+        },
+        {
+          "label": "e-Gov 法令検索: 介護保険法, Articles 8, 8-2, 115-22, 115-46",
+          "url": "https://laws.e-gov.go.jp/law/409AC0000000123"
+        }
       ],
-      "check": { "reviewed": true, "note": "Reviewer: japan said care-prevention plans are the business of the community comprehensive support center only; under 介護保険法 Article 115-22 a designated home care support office may now also do this, so corrected. Converted e-Gov API refs to law pages." }
+      "check": {
+        "reviewed": true,
+        "note": "Reviewer: japan said care-prevention plans are the business of the community comprehensive support center only; under 介護保険法 Article 115-22 a designated home care support office may now also do this, so corrected. Converted e-Gov API refs to law pages.",
+        "blind": [
+          2
+        ]
+      }
     },
     {
       "id": "115A043",
@@ -408,10 +532,21 @@
       ],
       "japan": "訪問看護 (visiting nursing, home-visit nursing) is given from a 訪問看護ステーション (visiting nursing station) under medical insurance or under long-term care insurance; in both cases the 主治医 must first issue a 訪問看護指示書. The ministry's form (別紙様式16) has: the instruction period, main diagnoses, present condition and drugs, level of independence in daily life, depth of pressure ulcers, devices fitted or in use, points of caution and instructions, emergency contact. It is valid for up to 6 months. When the condition suddenly worsens, the physician can add a 特別訪問看護指示書 (special instruction), which allows frequent visits under medical insurance for up to 14 days.",
       "refs": [
-        { "label": "厚生労働省 別紙様式16 訪問看護指示書・在宅患者訪問点滴注射指示書 (form)", "url": "https://www.mhlw.go.jp/content/12400000/000778219.docx" },
-        { "label": "厚生労働省 保発0305第12号 (令和6年3月5日) 訪問看護療養費に係る指定訪問看護の費用の額の算定方法の一部改正に伴う実施上の留意事項について", "url": "https://www.mhlw.go.jp/content/12404000/001241054.pdf" }
+        {
+          "label": "厚生労働省 別紙様式16 訪問看護指示書・在宅患者訪問点滴注射指示書 (form)",
+          "url": "https://www.mhlw.go.jp/content/12400000/000778219.docx"
+        },
+        {
+          "label": "厚生労働省 保発0305第12号 (令和6年3月5日) 訪問看護療養費に係る指定訪問看護の費用の額の算定方法の一部改正に伴う実施上の留意事項について",
+          "url": "https://www.mhlw.go.jp/content/12404000/001241054.pdf"
+        }
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          2
+        ]
+      }
     },
     {
       "id": "115A044",
@@ -432,7 +567,12 @@
         "Incorrect: Eating by oneself is a basic ADL. The IADL item about food is preparing the meal, not eating it.",
         "Incorrect: Bathing (お風呂に入る is to take a bath) is a basic ADL."
       ],
-      "check": { "reviewed": true }
+      "check": {
+        "reviewed": true,
+        "blind": [
+          1
+        ]
+      }
     },
     {
       "id": "115A045",
@@ -454,7 +594,13 @@
         "Incorrect: Knowing where to buy supplies matters for daily management at home; on the trip he needs to carry them and be able to use them."
       ],
       "japan": "A person with a stoma is called an オストメイト (ostomate) in Japan. Many stations, public buildings and shopping centers have multipurpose toilets equipped for ostomates, shown by the オストメイトマーク sign, where a pouch can be emptied or an appliance changed. A person with a permanent stoma can apply for a 身体障害者手帳 (physical disability certificate), and municipalities then provide stoma appliances as 日常生活用具 (daily living equipment); the details differ by municipality.",
-      "check": { "reviewed": true, "note": "Reviewer: stem rendered 人工肛門造設術 as colostomy surgery, which is narrower than the Japanese (人工肛門 also covers ileostomy); now translated as surgery to create an artificial anus." }
+      "check": {
+        "reviewed": true,
+        "note": "Reviewer: stem rendered 人工肛門造設術 as colostomy surgery, which is narrower than the Japanese (人工肛門 also covers ileostomy); now translated as surgery to create an artificial anus.",
+        "blind": [
+          2
+        ]
+      }
     }
   ],
   "scenarios": []
