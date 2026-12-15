@@ -1,8 +1,10 @@
-// Where progress is kept: IndexedDB, behind the few calls the app needs. Cards are one record each under the
-// item's name, so an answer writes a record or two, never the whole deck.
+// Where progress is kept: IndexedDB, behind the few calls the app needs. A question's history and a word's card
+// are one record each under its name, so an answer writes a record or two, never everything.
+// From JLPT Prep (https://github.com/dcakagi/JLPT-Prep), MIT.
 
 export type Put = { store: StoreName; key: string; value: unknown }
-export type StoreName = 'cards' | 'kv'
+export type StoreName = 'cards' | 'answers' | 'kv'
+const STORES: StoreName[] = ['cards', 'answers', 'kv']
 
 export type Store = {
   /** Everything in a store, by key. */
@@ -15,7 +17,7 @@ export type Store = {
   lasting: boolean
 }
 
-const NAME = 'jlpt-prep'
+const NAME = 'jrn-prep'
 
 function done<T>(req: IDBRequest<T>): Promise<T> {
   return new Promise((ok, fail) => { req.onsuccess = () => ok(req.result); req.onerror = () => fail(req.error) })
@@ -25,7 +27,7 @@ export async function openStore(name = NAME): Promise<Store> {
   let db: IDBDatabase
   try {
     const req = indexedDB.open(name, 1)
-    req.onupgradeneeded = () => { for (const s of ['cards', 'kv']) if (!req.result.objectStoreNames.contains(s)) req.result.createObjectStore(s) }
+    req.onupgradeneeded = () => { for (const s of STORES) if (!req.result.objectStoreNames.contains(s)) req.result.createObjectStore(s) }
     db = await done(req)
   } catch {
     return memoryStore()
@@ -57,7 +59,7 @@ export async function openStore(name = NAME): Promise<Store> {
 
 /** Kept in memory only: for tests, and for a browser that refuses IndexedDB. */
 export function memoryStore(): Store {
-  const stores: Record<StoreName, Map<string, unknown>> = { cards: new Map(), kv: new Map() }
+  const stores: Record<StoreName, Map<string, unknown>> = { cards: new Map(), answers: new Map(), kv: new Map() }
   return {
     lasting: false,
     all: async <T>(store: StoreName) => new Map(structuredClone([...stores[store]]) as [string, T][]),
