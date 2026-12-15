@@ -6,24 +6,24 @@
       "en": {
         "stem": "Which explanation of the regional liaison clinical pathway, given to Mr. A by a nurse of the recovery-phase rehabilitation hospital, is appropriate?",
         "options": [
-          "\"We will provide your treatment plan to the care manager.\"",
+          "\"We will provide the treatment plan to the care manager.\"",
           "\"The content of your treatment has been handed over to us from the acute-care hospital.\"",
           "\"The medical social worker will decide your care services after discharge.\"",
           "\"We will report the content of your rehabilitation to the municipality where you live.\""
         ]
       },
-      "why": "A 地域連携クリニカルパス (regional liaison clinical pathway) is one 診療計画 (treatment plan), made at the acute-care hospital and shared by every medical institution that treats the patient, from 急性期 (acute phase) through 回復期 (recovery phase) to the family clinic. The recovery-phase hospital therefore already knows the treatment given and the patient's state, and continues it without starting over: 引き継いでいます (we have taken it over). The pathway does not hand the plan to the care manager, let a social worker decide services, or report to the municipality.",
+      "why": "By the ministry's definition, a 地域連携クリニカルパス (regional liaison clinical pathway) is a 診療計画 (treatment plan) for going from the acute-care hospital through the 回復期 (recovery phase) hospital to home, shared by every medical institution that treats the patient. The recovery-phase hospital therefore knows the treatment given and his state on arrival, and continues without starting over: 引き継いでいます (we have taken it over). Information may also reach the care manager at discharge, but that is not what defines the pathway; a social worker does not decide his services, and nothing is reported to the municipality.",
       "each": [
-        "Incorrect: The pathway's 診療計画 (treatment plan) is shared among the medical institutions treating him; the 介護支援専門員 (care manager) writes a separate ケアプラン (care plan).",
+        "Incorrect: By the ministry's definition the pathway is a 診療計画 (treatment plan) shared by the medical institutions treating him; passing it to the 介護支援専門員 (care manager) is not its core.",
         "Correct: The recovery-phase hospital continues treatment along the plan received from the 急性期病院 (acute-care hospital), which is exactly what the pathway is for.",
         "Incorrect: Mr. A chooses his own care services and the care manager plans them; a 医療ソーシャルワーカー (medical social worker) advises but does not decide.",
-        "Incorrect: The pathway links medical institutions; it has no step of reporting rehabilitation to the 市町村 (municipality)."
+        "Incorrect: The pathway links those who treat and care for him; it has no step of reporting rehabilitation to the 市町村 (municipality)."
       ],
-      "japan": "地域連携クリニカルパス, also written 地域連携クリティカルパス, is used in Japan for conditions such as stroke and hip fracture. The acute-care hospital, the 回復期リハビリテーション病院 (recovery-phase rehabilitation hospital) and the かかりつけ医 (family doctor) each have a stated part, and the patient is shown the whole course in advance. The aim is 地域完結型医療: care completed within the region, not within one hospital. The ministry's definition speaks of sharing among 医療機関 (medical institutions).",
+      "japan": "地域連携クリニカルパス, also written 地域連携クリティカルパス, is used in Japan for conditions such as stroke and hip fracture. The acute-care hospital, the 回復期リハビリテーション病院 (recovery-phase rehabilitation hospital) and the かかりつけ医 (family doctor) each have a stated part, and the patient is shown the whole course in advance. The aim is 地域完結型医療: care completed within the region, not within one hospital. The ministry's definition speaks of sharing among 医療機関 (medical institutions). Under the medical fee rules for the 地域連携診療計画, the plan may also be shared with care providers, among them the care manager's 居宅介護支援事業者 (home care support office).",
       "refs": [
         { "label": "Ministry of Health, Labour and Welfare: 地域連携クリティカルパスとは (Central Social Insurance Medical Council material, 31 October 2007)", "url": "https://www.mhlw.go.jp/shingi/2007/10/dl/s1031-5e.pdf" }
       ],
-      "check": { "reviewed": false, "note": "Key not doubted. Option 1 is the closest distractor: in practice hospitals do pass information to the care manager at discharge. It is explained as wrong on the ministry's definition, by which the pathway is the plan shared among the treating medical institutions." }
+      "check": { "reviewed": true, "note": "Key not doubted. Option 1 is the closest distractor: in practice hospitals do pass information to the care manager at discharge. It is explained as wrong on the ministry's definition, by which the pathway is the plan shared among the treating medical institutions. Reviewer: the fee-schedule rules for the 地域連携診療計画 let it be shared with care providers too, including the care manager's office, so why and the line on option 1 no longer say the pathway never reaches the care manager, only that this is not its core; japan says so." }
     },
     {
       "id": "115A092",
@@ -42,20 +42,20 @@
         "Incorrect: A 発生届 (case notification) is made by a physician, and 感染性胃腸炎 (infectious gastroenteritis) is reported only by designated sentinel clinics, never by a visiting nurse.",
         "Correct: Washing with soap and running water removes the virus from the hands; with right hemiparesis he may not manage it, so the nurse checks.",
         "Incorrect: He lives alone and needs 訪問介護 (home-visit care); the nurse shares infection precautions with the care manager and helpers instead of stopping it.",
-        "Incorrect: Ordinary washing does not inactivate the virus; clothing soiled with 吐物 (vomit) is disinfected with hot water or sodium hypochlorite and washed separately."
+        "Incorrect: Ordinary washing does not inactivate the virus; clothing soiled with 吐物 (vomit) is pre-washed gently, then disinfected in hot water at 85 ℃ or with sodium hypochlorite."
       ],
       "japan": "感染症法 (Infectious Diseases Control Law): 感染性胃腸炎 is a 五類感染症 (category V infectious disease) under 定点把握 (sentinel surveillance). Designated pediatric sentinel clinics report weekly totals to the 保健所 (public health center); other physicians do not notify single cases. The ministry's norovirus guidance: wash hands with soap and running water, for which alcohol hand rub is not a substitute; soiled linen is first washed gently in water with detergent, then disinfected by hot-water washing at 85 ℃ for 1 minute or more, or with sodium hypochlorite.",
       "refs": [
         { "label": "Ministry of Health, Labour and Welfare: 感染症法に基づく医師の届出のお願い (list of notifiable diseases; 感染性胃腸炎 under sentinel surveillance)", "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/kekkaku-kansenshou11/01.html" },
         { "label": "Ministry of Health, Labour and Welfare: ノロウイルスに関するQ&A (handwashing; handling of soiled linen)", "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuchu/kanren/yobou/040204-1.html" }
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true, "note": "Reviewer: the line on option 4 no longer says soiled clothing is washed separately, which the cited ministry Q&A does not say; it now follows the Q&A (gentle pre-wash, then 85 ℃ hot water or sodium hypochlorite)." }
     },
     {
       "id": "115A093",
       "subject": "zaitaku",
       "en": {
-        "stem": "Two months after discharge, when the home-visit nurse visited, Mr. A's eldest son consulted her: \"Recently my father has come to talk to me a lot, but sometimes he gets irritated because what he wants to say does not get across. I don't know how to respond.\"\nRegarding communication with Mr. A, which advice to the family is appropriate?",
+        "stem": "Two months after discharge, when the home-visit nurse visited, Mr. A's eldest son consulted the nurse:\"Recently my father has come to talk to me a lot, but sometimes he gets irritated because what he wants to say does not get across. I don't know how to respond.\"\nRegarding communication with Mr. A, which advice to the family is appropriate?",
         "options": [
           "\"Let's ask Mr. A to say it again, many times over.\"",
           "\"When Mr. A says something wrong, let's correct him.\"",
@@ -70,7 +70,7 @@
         "Correct: Short, simple sentences spoken slowly are easier to follow in aphasia and keep the exchange calm for both sides.",
         "Incorrect: The reverse is true. 表情 (facial expression), gesture and pointing carry what his words cannot, so they are watched closely."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115A094",
@@ -84,15 +84,15 @@
           "Deep vein thrombosis (DVT)"
         ]
       },
-      "why": "The respiratory data decide it. %VC 78 % (below 80 %) and FEV1% 67 % (below 70 %) show 混合性換気障害 (mixed ventilatory impairment), and he smoked 20 cigarettes a day from age 20 until surgery was decided, so sputum is abundant. Thoracotomy plus laparotomy brings wound pain, shallow breathing and a weak cough; retained sputum then blocks bronchi and causes 無気肺 (atelectasis). 最も起こる可能性の高い asks for the most likely complication. His coagulation values, glucose and BMI give no special risk of bleeding, 縫合不全 (anastomotic leakage) or DVT.",
+      "why": "The respiratory data decide it. %VC 78 % (below 80 %) and FEV1% 67 % (below 70 %) show 混合性換気障害 (mixed ventilatory impairment), and he smoked 20 cigarettes a day from age 20 until surgery was decided, so airway secretions are likely to be increased. Thoracotomy plus laparotomy brings wound pain, shallow breathing and a weak cough; retained sputum then blocks bronchi and causes 無気肺 (atelectasis). 最も起こる可能性の高い asks for the most likely complication. His coagulation values, glucose and BMI give no special risk of bleeding, 縫合不全 (anastomotic leakage) or DVT.",
       "each": [
-        "Incorrect: Hb, platelet count and prothrombin time are within normal limits, so there is no tendency to 出血 (bleeding).",
+        "Incorrect: Hb, platelet count and prothrombin time are normal or nearly so, so there is no tendency to 出血 (bleeding).",
         "Correct: Long heavy smoking, impaired lung function and an operation opening chest and abdomen make sputum retention and 無気肺 (atelectasis) the most likely.",
         "Incorrect: 縫合不全 (anastomotic leakage) is favored by malnutrition and diabetes; his protein values are only slightly low and glucose and HbA1c are normal.",
         "Incorrect: 深部静脈血栓症 (deep vein thrombosis) is guarded against in every surgical patient, but he is not obese and the data show no special risk."
       ],
       "japan": "Japanese practice and this exam use the ブリンクマン指数 (Brinkman index): cigarettes per day multiplied by years of smoking. Here 20 a day for 36 years gives 720, a heavy smoking history. In Japanese lung function reports %VC is ％肺活量 and FEV1% is 1秒率; %VC under 80 % is 拘束性 (restrictive), FEV1% under 70 % is 閉塞性 (obstructive), and both together are 混合性 (mixed).",
-      "check": { "reviewed": false }
+      "check": { "reviewed": true, "note": "Reviewer: why no longer states as fact that his sputum is abundant (an inference from smoking), and the line on option 1 says Hb and the other values are normal or nearly so, since Hb 13.6 g/dL sits at the lower edge of the male range." }
     },
     {
       "id": "115A095",
@@ -113,7 +113,7 @@
         "Incorrect: A bag above the 挿入部 (insertion site) lets drainage flow back and risks infection; bags are kept lower than the site.",
         "Correct: Comparing the 固定位置 (fixation position) and markings before and after mobilization finds slipping, pulling out or kinking early."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115A096",
@@ -134,7 +134,7 @@
         "Incorrect: He manages only 50 to 70 % of small meals; frequent small meals and 間食 (snacks) are needed to secure his intake.",
         "Incorrect: Washing food down sends food and fluid through quickly and risks choking, aspiration and regurgitation; he should pause and chew more."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115A097",
@@ -156,7 +156,7 @@
         "Incorrect: HbA1c 8.5 % is above the usual goal of under 7.0 %, so 血糖コントロール (blood glucose control) is poor."
       ],
       "japan": "The 日本糖尿病学会 (Japan Diabetes Society) sets the HbA1c goal for preventing complications at under 7.0 %. 糖尿病性腎症 (diabetic nephropathy) has for many years been the most common primary disease among patients newly starting dialysis in Japan, so this course, from 微量アルブミン尿 (microalbuminuria) to renal failure, is a standard exam case.",
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115A098",
@@ -177,8 +177,8 @@
         "Correct: A catheter is placed surgically in the 腹腔 (peritoneal cavity), and dialysis fluid is run in and drained out through it.",
         "Incorrect: Slow, continuous removal of water and solutes makes the burden on the 心血管系 (cardiovascular system) smaller than in hemodialysis."
       ],
-      "japan": "In Japan nearly all dialysis patients receive 血液透析 (hemodialysis) at a hospital or clinic, usually 3 times a week, which is what Ms. A says she cannot manage; 腹膜透析 is chosen by a small minority. The usual form is 連続携行式腹膜透析 (CAPD), in which the patient changes the bag of fluid several times a day at home or at work and attends the hospital only once or twice a month.",
-      "check": { "reviewed": false }
+      "japan": "In Japan nearly all dialysis patients receive 血液透析 (hemodialysis) at a hospital or clinic, usually 3 times a week, which is what Ms. A says she cannot manage; 腹膜透析 is chosen by a small minority. One form, started in the next question, is 連続携行式腹膜透析 (CAPD), in which the patient changes the bag of fluid several times a day at home or at work and attends the hospital only once or twice a month; in the other, APD, a machine exchanges the fluid during the night.",
+      "check": { "reviewed": true, "note": "Reviewer: japan no longer calls CAPD the usual form of peritoneal dialysis in Japan (APD, exchanges by machine overnight, is the other form); it now names both." }
     },
     {
       "id": "115A099",
@@ -204,7 +204,7 @@
         { "label": "Japanese Society of Nephrology: 慢性腎臓病に対する食事療法基準 2014年版 (table for stage 5D, peritoneal dialysis)", "url": "https://jsn.or.jp/journal/document/56_5/553-599.pdf" },
         { "label": "Japanese Society for Dialysis Therapy: 腹膜透析ガイドライン 2019, Part 1 第三章 栄養管理 (energy, protein, salt, potassium)", "url": "https://www.jsdt.or.jp/tools/file/download.cgi/2655/PDGL2019_06Part1第三章_栄養管理.pdf" }
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115A100",
@@ -228,7 +228,7 @@
         "Correct: Shouting and moving the arms during sleep at night is レム睡眠行動障害 (REM sleep behavior disorder)."
       ],
       "japan": "要介護認定 (certification of long-term care need) under the 介護保険法 (Long-Term Care Insurance Act): the person applies to the municipality and is graded 要支援1 or 2 (support levels, the lightest) or 要介護1 to 5 (care levels). 要支援 opens the way to 予防給付 (preventive benefits), on which the next two questions turn.",
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115A101",
@@ -253,7 +253,7 @@
       "refs": [
         { "label": "Ministry of Health, Labour and Welfare: 介護保険における住宅改修 (types of modification, limit, procedure)", "url": "https://www.mhlw.go.jp/general/seido/toukatsu/suishin/dl/07.pdf" }
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     },
     {
       "id": "115A102",
@@ -264,7 +264,7 @@
           "\"Let's go for a walk every day.\"",
           "\"There is a service that lets you exercise inside your home.\"",
           "\"Let's ask the doctor about it at your next visit.\"",
-          "\"You can use outpatient rehabilitation for preventive long-term care (day care).\""
+          "\"You can use outpatient rehabilitation for preventive long-term care.\""
         ]
       },
       "why": "Mr. A is certified 要支援1 (support level 1), so he can use the 予防給付 (preventive benefits) of long-term care insurance. 介護予防通所リハビリテーション (outpatient rehabilitation for preventive long-term care) offers exercise planned by therapists for his すくみ足 (freezing of gait: the foot will not come forward) and, because he goes out to a facility, contact with other people, which is what he asks for. 最も適切 asks for the best fit: unsupervised daily walks risk falls, exercise at home gives no contact, and waiting for the next visit leaves his question unanswered.",
@@ -278,7 +278,7 @@
       "refs": [
         { "label": "WAM NET (Welfare and Medical Service Agency): 介護予防通所リハビリテーション（デイケア）", "url": "https://www.wam.go.jp/content/wamnet/sppub/kaigo/handbook/service/c078-p02-02-Kaigo-32.html" }
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true, "note": "Reviewer: removed '(day care)' from the English of option 4, which the Japanese does not have; japan still explains that the service is called デイケア. The WAM NET ref was checked and says what it is cited for." }
     },
     {
       "id": "115A103",
@@ -292,24 +292,25 @@
           "Respiratory failure"
         ]
       },
-      "why": "Japan's pediatric asthma guideline grades 発作強度 (attack severity) in four steps: 小発作 (mild attack), 中発作 (moderate attack), 大発作 (severe attack) and 呼吸不全 (respiratory failure). A-chan is conscious and answers questions, has marked 喘鳴 (wheezing), speaks 途切れ途切れ (haltingly, in broken-off pieces) and has SpO2 93 %. SpO2 of 92 to 95 % with speech broken into phrases is the moderate grade. In a mild attack the child speaks in sentences with SpO2 96 % or more; in a severe attack SpO2 is 91 % or less and speech comes one word at a time.",
+      "why": "Japan's pediatric asthma guideline grades 発作強度 (attack severity) as 小発作 (mild attack), 中発作 (moderate attack), 大発作 (severe attack) or 呼吸不全 (respiratory failure). Two findings place A-chan in the moderate grade: SpO2 93 %, within the moderate band of 92 to 95 % in room air, and 途切れ途切れに話した (spoke haltingly), read as speech broken into phrases. She is alert and answers questions. A mild attack has SpO2 96 % or more and speech in sentences; a severe attack has SpO2 91 % or less and speech one word at a time. Her marked 喘鳴 (wheezing) is a severe sign, but the official answer rests on SpO2 and speech.",
       "each": [
         "Incorrect: In 小発作 (mild attack) wheezing is slight, the child speaks in whole sentences and SpO2 is 96 % or more.",
-        "Correct: Marked wheezing, speech broken into phrases, clear consciousness and SpO2 93 %, within 92 to 95 %, fit 中発作 (moderate attack).",
-        "Incorrect: 大発作 (severe attack) shows SpO2 91 % or less, speech one word at a time or impossible, marked retractions and sometimes cyanosis.",
+        "Correct: SpO2 93 %, within 92 to 95 %, speech broken into phrases and clear consciousness fit 中発作 (moderate attack).",
+        "Incorrect: 大発作 (severe attack) brings SpO2 91 % or less and speech one word at a time; her marked wheezing is a severe sign, but SpO2 and speech are moderate.",
         "Incorrect: In 呼吸不全 (respiratory failure) wheezing lessens or disappears, consciousness is lowered and cyanosis is present."
       ],
-      "japan": "The grades come from the 小児気管支喘息治療・管理ガイドライン (Japanese pediatric guideline for the treatment and management of asthma) of the 日本小児アレルギー学会 (Japanese Society of Pediatric Allergy and Clinical Immunology), and the exam expects their Japanese names. SpO2 in room air: 小発作 96 % or more, 中発作 92 to 95 %, 大発作 91 % or less. Speech: sentences in 小発作, 句で区切る (broken into phrases) in 中発作, 一語区切り (one word at a time) in 大発作.",
+      "japan": "The grades come from the 小児気管支喘息治療・管理ガイドライン (Japanese pediatric guideline for the treatment and management of asthma) of the 日本小児アレルギー学会 (Japanese Society of Pediatric Allergy and Clinical Immunology), and the exam expects their Japanese names. SpO2 in room air: 小発作 96 % or more, 中発作 92 to 95 %, 大発作 91 % or less. Speech: sentences in 小発作, 句で区切る (broken into phrases) in 中発作, 一語区切り (one word at a time) in 大発作, impossible in 呼吸不全. The guideline's table lists 著明 (marked) wheezing under 大発作; the answer here follows SpO2 and speech.",
       "refs": [
-        { "label": "Medical Note: article on bronchial asthma in children by physicians of the National Center for Child Health and Development (table of the four attack grades with SpO2 bands)", "url": "https://medicalnote.jp/contents/150908-000007-QLIBHY" }
+        { "label": "Allergology International 71 (2022): Executive summary, Japanese pediatric guideline for the treatment and management of asthma (JPGL) 2020, Table 5 (intensity of acute exacerbation: speech, wheezing, SpO2)", "url": "https://www.jstage.jst.go.jp/article/allergolint/71/4/71_472/_article" },
+        { "label": "Medical Note (2015): article on bronchial asthma in children by physicians of the National Center for Child Health and Development (table of the four attack grades with SpO2 bands and speech)", "url": "https://medicalnote.jp/contents/150908-000007-QLIBHY" }
       ],
-      "check": { "reviewed": false, "note": "Key not doubted, but the guideline's own severity table could not be opened in this session (the society's web PDF holds only supplementary tables). The SpO2 bands and speech criteria were confirmed on a secondary page (Medical Note). 途切れ途切れに話した is read as 句で区切る (moderate), not 一語区切り (severe); SpO2 93 % supports that reading." }
+      "check": { "reviewed": true, "note": "The guideline's own severity table could not be opened by the writer (the society's web PDF holds only supplementary tables); the SpO2 bands and speech criteria were confirmed on a secondary page (Medical Note). 途切れ途切れに話した is read as 句で区切る (moderate), not 一語区切り (severe); SpO2 93 % supports that reading. Reviewer: bands and speech grades confirmed in the guideline's English tables (Allergol Int 2020 and 2022; the 2022 summary added as a ref), which list marked wheezing (喘鳴著明) under 大発作 and grade by the most severe main finding, so the key, resting on SpO2 and speech, is slightly doubtful; why, each and japan no longer call marked wheezing a moderate sign." }
     },
     {
       "id": "115A104",
       "subject": "shoni",
       "en": {
-        "stem": "In the emergency outpatient department a bronchodilator was given by inhalation, but because even after the inhalation her respiratory rate was 32/min and her percutaneous arterial oxygen saturation (SpO2) 94 % (room air), she was to be admitted. After admission, oxygen by nasal cannula and an intravenous drip infusion were started, and intravenous injection of a steroid 3 times a day and inhalation of a bronchodilator 4 times a day were started.\nThe next day her vital signs were body temperature 36.8 ℃, respiratory rate 22/min, heart rate 94/min and percutaneous arterial oxygen saturation (SpO2) 97 % (room air), and oxygen administration was stopped. Wheezing was heard on auscultation. A-chan began to talk with energy, saying things like \"I feel better. I'm hungry,\" and smiles were seen.\nWhich nursing care for A-chan at this time is appropriate?",
+        "stem": "In the emergency outpatient department a bronchodilator was given by inhalation, but because even after the inhalation her respiratory rate was 32/min and her percutaneous arterial oxygen saturation (SpO2) 94 % (room air), she was to be admitted. After admission, oxygen by nasal cannula and an intravenous drip infusion were started, and intravenous injection of a steroid 3 times a day and inhalation of a bronchodilator 4 times a day were started.\nThe next day her vital signs were body temperature 36.8 ℃, respiratory rate 22/min, heart rate 94/min and percutaneous arterial oxygen saturation (SpO2) 97 % (room air), and oxygen administration was stopped. Wheezing was heard on auscultation. A-chan talked with energy, saying things like \"I feel better. I'm hungry,\" and smiles came to be seen.\nWhich nursing care for A-chan at this time is appropriate?",
         "options": [
           "Encourage her to bring up sputum.",
           "Encourage chest breathing.",
@@ -324,7 +325,7 @@
         "Incorrect: Fluids are encouraged, because too little water makes sputum sticky and hard to bring up.",
         "Incorrect: とろみ食 (thickened diet) is for people who cannot swallow safely; she swallows normally and can eat ordinary food."
       ],
-      "check": { "reviewed": false }
+      "check": { "reviewed": true, "note": "Reviewer: corrected the stem's last sentence to follow the Japanese: she talked with energy, and smiles came to be seen (ようになった belongs to the smiles)." }
     },
     {
       "id": "115A105",
@@ -346,7 +347,7 @@
         "Correct: Telling the 担任の先生 (homeroom teacher) about a continuing cough lets adults at school help early and builds her self-management."
       ],
       "japan": "In a Japanese elementary school each class has a 担任 (homeroom teacher) who is with the children most of the day, and the school has a 養護教諭 (yogo teacher, the school's health teacher) in the 保健室 (health room). For a child with asthma the doctor can fill in a 学校生活管理指導表 (school life management guidance form, the version for allergic diseases), which tells the school about care needed in exercise and what to do in an attack.",
-      "check": { "reviewed": false }
+      "check": { "reviewed": true }
     }
   ],
   "scenarios": [
