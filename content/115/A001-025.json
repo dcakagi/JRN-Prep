@@ -1,0 +1,426 @@
+{
+  "questions": [
+    {
+      "id": "115A001",
+      "subject": "shakai",
+      "en": {
+        "stem": "In the projected future population of Japan according to the Reiwa 5 (2023) projection, which is closest to the projected future population for Reiwa 42 (2060)?",
+        "options": ["66 million people", "96 million people", "106 million people", "126 million people"]
+      },
+      "why": "The 日本の将来推計人口 (Population Projections for Japan), 令和5年推計 (2023 projection), in its standard medium-fertility, medium-mortality variant, puts the total population at about 9,615万人 (96.15 million) in 2060. It starts from 1億2,615万人 (126.15 million) at the 2020 census, falls below 1億人 (100 million) in 2056 and reaches 8,700万人 (87 million) in 2070. 最も近い means 'closest'. Read the units with care: 万 is ten thousand and 億 is a hundred million, so 9,600万人 is 96 million people.",
+      "each": [
+        "Incorrect: 6,600万人 (66 million) is far too low; even for 2070 the projection is about 8,700万人 (87 million).",
+        "Correct: 9,600万人 (96 million) matches the projected 9,615万人 for 2060.",
+        "Incorrect: 1億600万人 (106 million) is about the level projected for the late 2040s, before the fall below 100 million in 2056.",
+        "Incorrect: 1億2,600万人 (126 million) is the 2020 census population, the starting point of the projection, not the 2060 figure."
+      ],
+      "japan": "The projection is made by the 国立社会保障・人口問題研究所 (National Institute of Population and Social Security Research) after each 国勢調査 (national census); the 令和5年推計 starts from the 2020 census and runs to 2070. Unless a question says otherwise, the figures quoted are the 出生中位・死亡中位 (medium fertility, medium mortality) variant. In the same projection the share of people aged 65 and over rises from 28.6 % in 2020 to 38.7 % in 2070.",
+      "refs": [
+        { "label": "国立社会保障・人口問題研究所「日本の将来推計人口（令和5年推計）推計結果の概要」（厚生労働省 社会保障審議会人口部会 資料）", "url": "https://www.mhlw.go.jp/content/12601000/001091141.pdf" },
+        { "label": "内閣府「令和6年版高齢社会白書」第1章第1節 図1-1-2 高齢化の推移と将来推計（2060年 9,615万人）", "url": "https://www8.cao.go.jp/kourei/whitepaper/w-2024/zenbun/pdf/1s1s_01.pdf" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A002",
+      "subject": "shakai",
+      "en": {
+        "stem": "Among the causes and motives of persons who died by suicide in the National Police Agency's 'Situation of suicides during Reiwa 4 (2022)', which is the most frequent?",
+        "options": ["Family problems", "Work problems", "Health problems", "Economic and livelihood problems"]
+      },
+      "why": "In the 令和4年 (2022) statistics, 健康問題 (health problems) was by far the most frequent 原因・動機 (cause or motive), recorded for 12,774 people, against 4,775 for family problems, 4,697 for economic and livelihood problems and 2,968 for work problems. The total number of suicides was 21,881. Up to four causes can be recorded for one person, so the categories overlap. 最も多い means 'the most frequent'.",
+      "each": [
+        "Incorrect: 家庭問題 (family problems) came second, with 4,775.",
+        "Incorrect: 勤務問題 (work problems) was the smallest of these four, with 2,968.",
+        "Correct: 健康問題 (health problems), which covers depression and other mental and physical illness, was first with 12,774.",
+        "Incorrect: 経済・生活問題 (economic and livelihood problems) came third, with 4,697."
+      ],
+      "japan": "The 警察庁 (National Police Agency) compiles 自殺統計 (suicide statistics) from police records, and the yearly report is published together with the 厚生労働省 (Ministry of Health, Labour and Welfare). 健康問題 was the leading category in every year from 2013 to 2022, so the exam asks for the ranking rather than the number. From 2022 up to four causes per person are counted (three before), so the 2022 figures cannot simply be compared with earlier years.",
+      "refs": [
+        { "label": "厚生労働省自殺対策推進室・警察庁生活安全局生活安全企画課「令和4年中における自殺の状況」（令和5年3月14日）", "url": "https://www.mhlw.go.jp/content/R4kakutei01.pdf" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A003",
+      "subject": "jintai",
+      "en": {
+        "stem": "Which is a characteristic of REM sleep?",
+        "options": ["Skeletal muscles become tense.", "It is accompanied by rapid eye movements.", "Dissipation of body heat increases.", "Activity of the cerebral cortex decreases."]
+      },
+      "why": "レム睡眠 (REM sleep) takes its name from 急速な眼球運動 (rapid eye movements): REM stands for rapid eye movement. In this stage the 大脳皮質 (cerebral cortex) is active, with an EEG close to that of waking, and most vivid dreaming occurs, while the 骨格筋 (skeletal muscles) lose their tone. The other options describe non-REM sleep, in which cortical activity falls, or state the opposite of what happens in REM sleep. 特徴 means 'characteristic'.",
+      "each": [
+        "Incorrect: In REM sleep skeletal muscle tone is lost, apart from the eye muscles and the diaphragm; the body is limp, not tense.",
+        "Correct: Rapid eye movements under the closed lids give REM sleep its name.",
+        "Incorrect: Heat loss through skin vessels and sweating rises as non-REM sleep begins, lowering core temperature; in REM sleep temperature regulation is weak.",
+        "Incorrect: The cortex is active in REM sleep and dreams occur; reduced cortical activity with slow waves is typical of deep non-REM sleep."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A004",
+      "subject": "shippei",
+      "en": {
+        "stem": "Which is distributed in soil and causes infection?",
+        "options": ["Tubercle bacillus (Mycobacterium tuberculosis)", "Cholera bacillus (Vibrio cholerae)", "Tetanus bacillus (Clostridium tetani)", "Campylobacter"]
+      },
+      "why": "破傷風菌 (tetanus bacillus, Clostridium tetani) is an anaerobic, spore-forming rod whose spores are widespread in 土壌 (soil). They enter through a wound dirtied with soil, germinate where oxygen is low and release a neurotoxin that causes muscle rigidity and spasms. Tetanus does not pass from person to person. The other three reach people through the air, water or food. 土壌中に分布し means 'distributed in soil'; 感染を引き起こす means 'causes infection'.",
+      "each": [
+        "Incorrect: 結核菌 (tubercle bacillus) passes from person to person in airborne droplet nuclei: 空気感染 (airborne infection).",
+        "Incorrect: コレラ菌 (Vibrio cholerae) spreads through water or food contaminated with faeces: 経口感染 (oral infection).",
+        "Correct: Spores of 破傷風菌 live in soil and infect through wounds.",
+        "Incorrect: カンピロバクター lives in the intestines of poultry and livestock and causes food poisoning, typically from undercooked chicken."
+      ],
+      "japan": "Under the 感染症法 (Infectious Diseases Control Act), tuberculosis is a category 2 infection (二類感染症), cholera category 3 (三類感染症) and tetanus category 5 (五類感染症); doctors must report all three. Tetanus toxoid is part of the routine childhood combination vaccine (定期接種) under the 予防接種法 (Immunization Act).",
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A005",
+      "subject": "shakai",
+      "en": {
+        "stem": "Whose work is it to draw up a home care service plan (care plan)?",
+        "options": ["Nurse", "Certified care worker", "Care manager (long-term care support specialist)", "Mental health social worker"]
+      },
+      "why": "Under the 介護保険法 (Long-Term Care Insurance Act), the 居宅サービス計画 (home care service plan, usually called ケアプラン) for a person who needs long-term care and lives at home is drawn up by a 介護支援専門員 (care manager, literally long-term care support specialist). The care manager assesses the person's needs, writes the plan and coordinates the service providers. 業務とする means 'has as their work'.",
+      "each": [
+        "Incorrect: A 看護師 (nurse) gives nursing care and may join the care team, but writing the care plan is not the nurse's statutory work.",
+        "Incorrect: A 介護福祉士 (certified care worker) gives hands-on personal care and advises on care.",
+        "Correct: The 介護支援専門員 (care manager) assesses needs, writes the care plan and coordinates services.",
+        "Incorrect: A 精神保健福祉士 (mental health social worker) supports people with mental disorders in daily life and return to society."
+      ],
+      "japan": "介護保険法 (Long-Term Care Insurance Act): a person certified as 要介護 (needing long-term care) uses home services according to a care plan, normally written by a care manager at a 居宅介護支援事業所 (home care support office). 介護支援専門員 is a qualification registered with the prefecture: nurses, care workers, social workers and others with at least five years of practice pass an examination and complete training. In daily speech they are called ケアマネジャー or ケアマネ.",
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A006",
+      "subject": "kiso",
+      "en": {
+        "stem": "In the hierarchy of basic needs of Maslow, A. H., which is the need to be a member of a group?",
+        "options": ["Safety needs", "Esteem needs", "Self-actualization needs", "Belongingness and love needs"]
+      },
+      "why": "Maslow orders five 基本的欲求 (basic needs) from the bottom: physiological, safety, belongingness and love, esteem, and self-actualization. Wanting to belong to a family, group or community and to be accepted and loved there is the third level, 所属と愛の欲求 (belongingness and love needs), also called the 社会的欲求 (social need). 集団の一員でありたい means 'wanting to be a member of a group'; 階層 means 'hierarchy'.",
+      "each": [
+        "Incorrect: 安全の欲求 (safety needs) is the wish for security, stability and freedom from danger; it is the second level.",
+        "Incorrect: 承認の欲求 (esteem needs) is the wish to be valued and respected by others and by oneself; it comes after belonging.",
+        "Incorrect: 自己実現の欲求 (self-actualization needs), the top level, is the wish to realize one's own potential.",
+        "Correct: 所属と愛の欲求 (belongingness and love needs) is the wish to belong to a group and be accepted in it."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A007",
+      "subject": "shippei",
+      "en": {
+        "stem": "Which is the cause of Down syndrome?",
+        "options": ["Chromosome 5", "Chromosome 13", "Chromosome 18", "Chromosome 21"]
+      },
+      "why": "Down症候群 (Down syndrome) is caused by an extra copy of 21番染色体 (chromosome 21): 21トリソミー (trisomy 21). Most cases come from non-disjunction when the egg or sperm is formed, and the frequency rises with the mother's age. Typical features are a characteristic face, low muscle tone, intellectual disability and congenital heart disease. 染色体 means 'chromosome' and 番 gives its number. The other options are the chromosomes of other well-known syndromes.",
+      "each": [
+        "Incorrect: Loss of part of the short arm of chromosome 5 causes 5p- syndrome (猫鳴き症候群, cri-du-chat syndrome).",
+        "Incorrect: An extra chromosome 13 causes 13トリソミー (trisomy 13, Patau syndrome).",
+        "Incorrect: An extra chromosome 18 causes 18トリソミー (trisomy 18, Edwards syndrome).",
+        "Correct: An extra chromosome 21 (21トリソミー, trisomy 21) causes Down syndrome."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A008",
+      "subject": "shoni",
+      "en": {
+        "stem": "Of the fine movements of the hands in infancy and early childhood, which becomes possible the earliest?",
+        "options": ["Using scissors.", "Drawing a round shape (circle).", "Grasping a rattle.", "Making a tower with building blocks."]
+      },
+      "why": "Fine motor development runs from grasping with the whole hand to precise use of the fingers. ガラガラを握る (grasping a rattle) appears at about 3 to 4 months, as the grasp reflex fades and the infant begins to hold objects. Stacking 積み木 (building blocks) comes after the first birthday, and drawing a 丸 (circle) and using はさみ (scissors) at about 3 years. 手先の運動 means 'movements of the hands and fingers', that is, fine motor skills; 最も早く means 'earliest'.",
+      "each": [
+        "Incorrect: Using scissors needs both hands working together and comes at about 3 years.",
+        "Incorrect: Drawing a circle comes at about 3 years, after scribbling in the second year.",
+        "Correct: Holding a rattle placed in the hand is possible at about 3 to 4 months, the earliest of the four.",
+        "Incorrect: Building a tower of two blocks comes at about 1 year to 1 year 6 months."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A009",
+      "subject": "shoni",
+      "en": {
+        "stem": "Which is a change in physical and physiological function seen in school age compared with infancy?",
+        "options": ["Rise in blood pressure", "Decrease in stomach capacity", "Decrease in bladder capacity", "Shift to abdominal breathing"]
+      },
+      "why": "As a child grows, the heart becomes larger and pumps more blood with each beat, so 血圧 (blood pressure) rises with age while the pulse and respiratory rates fall. Organs grow too: the capacity of the stomach and of the bladder increases, not decreases. Breathing changes from the 腹式呼吸 (abdominal breathing) of infants to thoraco-abdominal breathing in early childhood and 胸式呼吸 (thoracic breathing) by school age. 乳児期 is infancy, the first year; 学童期 is school age, about 6 to 12 years.",
+      "each": [
+        "Correct: Blood pressure is lowest in the newborn and infant and rises with age through school age.",
+        "Incorrect: 胃容量 (stomach capacity) increases with growth; it does not decrease.",
+        "Incorrect: 膀胱容量 (bladder capacity) increases with growth, and the child passes urine less often.",
+        "Incorrect: Infants already breathe abdominally; the change is away from it, towards thoracic breathing by school age."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A010",
+      "subject": "shakai",
+      "en": {
+        "stem": "In the Reiwa 4 (2022) Comprehensive Survey of Living Conditions, which is closest to the proportion of nuclear family households in the total number of households?",
+        "options": ["40 %", "50 %", "60 %", "70 %"]
+      },
+      "why": "In the 2022 国民生活基礎調査 (Comprehensive Survey of Living Conditions), 核家族世帯 (nuclear family households) are three types added together: 夫婦のみの世帯 (couple only) 24.5 %, 夫婦と未婚の子のみの世帯 (couple with unmarried children) 25.8 % and ひとり親と未婚の子のみの世帯 (single parent with unmarried children) 6.8 %. The sum is 57.1 % of 世帯総数 (all households), so 60 % is closest. Single-person households, 32.9 %, are not counted as nuclear family households.",
+      "each": [
+        "Incorrect: 40 % is too low; couple-only and couple-with-children households alone already make up about half.",
+        "Incorrect: 50 % is near, but the three nuclear family types add up to 57.1 %, which is closer to 60 %.",
+        "Correct: 24.5 + 25.8 + 6.8 = 57.1 %, closest to 60 %.",
+        "Incorrect: 70 % is too high; single-person households alone are 32.9 % of the total."
+      ],
+      "japan": "国民生活基礎調査 is run by the 厚生労働省 (Ministry of Health, Labour and Welfare): a large survey every three years (2022 was one) and a smaller one in the years between. In 2022 there were 54.31 million households. 単独世帯 (single-person households) was the largest single category of 世帯構造 (household structure), and 三世代世帯 (three-generation households) only 3.8 %. Households with a person aged 65 or over were 50.6 % of all households.",
+      "refs": [
+        { "label": "厚生労働省「2022（令和4）年 国民生活基礎調査の概況」結果の概要 I 世帯数と世帯人員の状況", "url": "https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa22/dl/02.pdf" },
+        { "label": "厚生労働省「2022（令和4）年 国民生活基礎調査の概況」用語の説明（世帯構造、核家族世帯の定義）", "url": "https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa22/dl/07.pdf" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A011",
+      "subject": "jintai",
+      "en": {
+        "stem": "Which has a hemostatic mechanism?",
+        "options": ["Plasma", "Intracellular fluid", "Cerebrospinal fluid", "Lymph"]
+      },
+      "why": "止血 (hemostasis, the stopping of bleeding) is a function of blood: platelets plug the injured vessel, and the coagulation factors dissolved in 血漿 (plasma) act in sequence until fibrinogen becomes fibrin and makes the clot firm. Plasma is the liquid part of blood; plasma that has lost its fibrinogen through clotting is 血清 (serum). Of the four body fluids listed, only plasma carries this clotting system. 止血機構 means 'mechanism of hemostasis'; 有する means 'has'.",
+      "each": [
+        "Correct: Plasma contains fibrinogen and the other coagulation factors that form a fibrin clot.",
+        "Incorrect: 細胞内液 (intracellular fluid) is the fluid inside cells, rich in potassium; it plays no part in clotting.",
+        "Incorrect: 脳脊髄液 (cerebrospinal fluid) cushions the brain and spinal cord; it is clear, with very little protein and few cells.",
+        "Incorrect: リンパ液 (lymph) returns tissue fluid to the veins and carries lymphocytes; stopping bleeding is not its role."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A012",
+      "subject": "shippei",
+      "en": {
+        "stem": "Which is a characteristic of a small amount of hematemesis due to gastric ulcer?",
+        "options": ["Frothy", "Acetone odor", "Ammonia odor", "Coffee-ground appearance"]
+      },
+      "why": "In 吐血 (hematemesis, vomiting of blood) from a 胃潰瘍 (gastric ulcer), a 少量 (small amount) of blood stays in the stomach long enough for gastric acid to change its hemoglobin into dark brown hematin. The vomit then looks like コーヒー残渣様 (like coffee grounds). Massive, rapid bleeding may come up red. Compare 喀血 (hemoptysis, blood coughed up from the airway), which is bright red and frothy. The two odor options belong to the breath in other diseases.",
+      "each": [
+        "Incorrect: 泡沫状 (frothy), bright red blood mixed with air is typical of 喀血 (hemoptysis) from the airways and lungs.",
+        "Incorrect: アセトン臭 (acetone odor) is the fruity breath of ketoacidosis, as in diabetes.",
+        "Incorrect: アンモニア臭 (ammonia odor) is described for the breath in uremia and severe liver failure, not for vomited blood.",
+        "Correct: Blood altered by gastric acid turns dark brown and looks like coffee grounds."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A013",
+      "subject": "shippei",
+      "en": {
+        "stem": "A figure of the abdomen is shown.\nWhich is the typical site of the abdominal pain seen in cholecystitis?",
+        "options": ["①", "②", "③", "④"]
+      },
+      "why": "The 胆囊 (gallbladder) lies under the liver in the right upper abdomen, so 胆囊炎 (cholecystitis) typically causes pain in the 右季肋部 (right hypochondrium), just below the right rib margin, often spreading to the right shoulder or back. The figure is drawn facing the patient, so the patient's right is on the left side of the picture: ① marks the right hypochondrium. 腹痛 means 'abdominal pain'; 典型的な部位 means 'typical site'.",
+      "each": [
+        "Correct: ① is the right hypochondrium (右季肋部), over the liver and gallbladder; pressing here during a deep breath causes pain (Murphy sign).",
+        "Incorrect: ② is the left hypochondrium (左季肋部), over the stomach, spleen and tail of the pancreas.",
+        "Incorrect: ③ is the patient's left lower abdomen (左下腹部), over the sigmoid colon; pain here suggests colonic disease such as diverticulitis.",
+        "Incorrect: ④ is the patient's right lower abdomen (右下腹部), the typical site of pain in 虫垂炎 (appendicitis)."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A014",
+      "subject": "shippei",
+      "en": {
+        "stem": "Which is a risk factor for deep vein thrombosis (DVT)?",
+        "options": ["Young age", "Excess fluid (overhydration)", "Prolonged bed rest", "Emaciation"]
+      },
+      "why": "A thrombus forms when blood flow is slow, when blood clots easily or when the vessel wall is injured (Virchow's triad). 長期臥床 (prolonged bed rest) takes away the pumping action of the calf muscles, so blood pools in the deep veins of the legs and a 深部静脈血栓症 (deep vein thrombosis) can form; a clot that breaks off may cause pulmonary embolism. Old age, dehydration and obesity also raise the risk: the opposites of the other three options. 危険因子 means 'risk factor'.",
+      "each": [
+        "Incorrect: 若年 (young age) is not a risk; the risk rises with 高齢 (old age).",
+        "Incorrect: 水分過多 (excess water) does not thicken the blood; 脱水 (dehydration) does, and that is the risk factor.",
+        "Correct: Long bed rest causes venous stasis in the legs, a main trigger of DVT.",
+        "Incorrect: るいそう (emaciation, marked thinness) is not a risk factor; 肥満 (obesity) is."
+      ],
+      "japan": "In Japan pulmonary embolism from a leg vein thrombus is widely known as エコノミークラス症候群 (economy class syndrome), and it is a recurring concern after large earthquakes, among evacuees who sleep in cars (車中泊). In hospital it is prevented by early ambulation, 弾性ストッキング (elastic stockings) and 間欠的空気圧迫法 (intermittent pneumatic compression).",
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A015",
+      "subject": "shippei",
+      "en": {
+        "stem": "Which is the causative substance of hepatic encephalopathy?",
+        "options": ["Purine bodies", "Ammonia", "Glucose", "Triglyceride"]
+      },
+      "why": "アンモニア (ammonia) is produced in the gut when bacteria break down protein, and a healthy liver turns it into urea. In severe liver failure, or when portal blood bypasses the liver through shunts, ammonia stays in the blood, reaches the brain and causes 肝性脳症 (hepatic encephalopathy): confusion, 羽ばたき振戦 (flapping tremor) and coma. Treatment therefore lowers ammonia, for example with lactulose and by preventing constipation. 原因物質 means 'causative substance'.",
+      "each": [
+        "Incorrect: プリン体 (purine bodies) are broken down to uric acid; an excess leads to hyperuricemia and gout.",
+        "Correct: Ammonia that the failing liver cannot detoxify acts on the brain.",
+        "Incorrect: グルコース (glucose) is the brain's fuel; very low or very high levels disturb consciousness in other ways, not as hepatic encephalopathy.",
+        "Incorrect: トリグリセライド (triglyceride, neutral fat) is linked to dyslipidemia, fatty liver and pancreatitis."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A016",
+      "subject": "kiso",
+      "en": {
+        "stem": "Positions for lumbar puncture are shown in the figure.\nWhich position is appropriate?",
+        "options": []
+      },
+      "why": "For 腰椎穿刺 (lumbar puncture) the needle passes between the spinous processes of the lower lumbar spine, at about the level of the ヤコビー線 (Jacoby line) joining the tops of the two iliac crests. The patient lies in the 側臥位 (lateral position) at the edge of the bed, hugs the knees, bends the neck forward and rounds the back like a shrimp; flexing the spine opens the spaces between the vertebrae. Picture 2 shows this. 体位 means 'body position'; 適切な means 'appropriate'.",
+      "each": [
+        "Incorrect: Picture 1 is 仰臥位 (supine position); the back lies against the bed and cannot be reached.",
+        "Correct: Picture 2 is the lateral position with the knees drawn up and the back rounded, which widens the lumbar interspinous spaces.",
+        "Incorrect: Picture 3 is 腹臥位 (prone position); the spine is not flexed, so the spaces between the vertebrae stay narrow.",
+        "Incorrect: Picture 4 is a half-prone position (シムス位, Sims position); the trunk is twisted and the back is not rounded."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A017",
+      "subject": "shippei",
+      "en": {
+        "stem": "Which has an immunosuppressive action?",
+        "options": ["Antihistamines", "Interferon", "Human immunoglobulin", "Adrenocortical steroids"]
+      },
+      "why": "副腎皮質ステロイド (adrenocortical steroids, corticosteroids such as prednisolone) suppress both inflammation and immunity: they reduce the production of cytokines and the number and function of lymphocytes. That is why they are used for autoimmune disease and against transplant rejection, and why 易感染 (susceptibility to infection) is a main adverse effect to watch for. The other three either block one mediator of allergy or add to the body's defences. 免疫抑制作用 means 'immunosuppressive action'.",
+      "each": [
+        "Incorrect: 抗ヒスタミン薬 (antihistamines) block histamine receptors and ease allergy symptoms; they do not suppress the immune system.",
+        "Incorrect: インターフェロン (interferon) is a cytokine with antiviral and antitumor actions that activates immune cells.",
+        "Incorrect: ヒト免疫グロブリン (human immunoglobulin) supplies antibodies, so it supports immunity passively.",
+        "Correct: Corticosteroids have strong anti-inflammatory and immunosuppressive actions."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A018",
+      "subject": "kiso",
+      "en": {
+        "stem": "Which is appropriate in meal assistance for a patient at risk of aspiration?",
+        "options": ["Choose a chopped diet.", "Choose foods with strong stickiness.", "Take the neck-flexed position during the meal.", "Promptly take the supine position after the meal."]
+      },
+      "why": "頸部前屈位 (the neck flexed forward, chin tucked) puts an angle between the pharynx and the trachea and narrows the entrance to the airway, so food passes more easily into the esophagus. With the neck extended, the pharynx and trachea form a straight line and 誤嚥 (aspiration, food or fluid entering the airway) becomes likely. Food should hold together as a soft bolus, and the patient stays upright after eating. 食事援助 means 'assistance with meals'; 適切な means 'appropriate'.",
+      "each": [
+        "Incorrect: きざみ食 (finely chopped food) scatters in the mouth and is hard to gather into a bolus, so pieces are easily aspirated.",
+        "Incorrect: Very sticky foods such as rice cake cling to the mouth and pharynx and can be aspirated or block the airway.",
+        "Correct: Flexing the neck forward during the meal protects the airway on swallowing.",
+        "Incorrect: Lying supine straight after eating invites reflux of stomach contents and aspiration; keep the upper body raised for a while."
+      ],
+      "japan": "きざみ食 is a standard texture category in Japanese hospital and care-home kitchens: ordinary dishes cut into small pieces, meant for people who chew poorly. For people who swallow poorly, liquids thickened with とろみ (thickener) and jelly or paste forms, the 嚥下調整食 (dysphagia diet), are used instead.",
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A019",
+      "subject": "kiso",
+      "en": {
+        "stem": "Which is appropriate for preventing errors in communication between health care staff?",
+        "options": ["Omit the units of drugs.", "Give orders for medication verbally.", "Repeat back the content of the information conveyed and confirm it with each other.", "Refrain from questions about unclear points in the information conveyed."]
+      },
+      "why": "Errors arise when a message is misheard, abbreviated or left unclear. 復唱 (repeating back what was said) lets the two sides 確認し合う (confirm with each other) that the same content was understood: the receiver repeats it and the sender confirms. This closed loop matters most for verbal orders and handovers. Units are stated in full, medication orders are given in writing as a rule, and anything unclear is asked about at once. 医療者間 means 'between health care staff'.",
+      "each": [
+        "Incorrect: Leaving out 単位 (units) such as mg or mL invites dosing errors; the unit is always stated.",
+        "Incorrect: 口頭 (verbal) orders are easily misheard; medication orders are written, and verbal ones are kept to emergencies and repeated back.",
+        "Correct: Repeating back and confirming closes the loop and catches mishearing.",
+        "Incorrect: 質問は控える (holding back questions) leaves doubts unresolved; unclear points must be asked about."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A020",
+      "subject": "kiso",
+      "en": {
+        "stem": "Which is used as a contact infection precaution?",
+        "options": ["Negative pressure room", "Gown", "Goggles", "N95 mask"]
+      },
+      "why": "接触感染予防策 (contact precautions) are added to standard precautions for pathogens spread by direct touch or through contaminated surfaces and equipment, such as MRSA, Clostridioides difficile, norovirus and scabies. Staff put on a ガウン (gown) and gloves when entering the room, so that hands and clothing do not carry the organism to the next patient, and take them off before leaving. The other items belong to airborne precautions or to protection from splashes. 使用する means 'use'.",
+      "each": [
+        "Incorrect: A 陰圧室 (negative pressure room) is for 空気感染 (airborne infection) such as tuberculosis, measles and chickenpox.",
+        "Correct: A gown, with gloves, keeps clothing and skin from contact with the patient and the surroundings.",
+        "Incorrect: ゴーグル (goggles) protect the eyes from splashes of blood or body fluid; they are not specific to contact precautions.",
+        "Incorrect: An N95 mask is worn by staff for airborne precautions."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A021",
+      "subject": "kiso",
+      "en": {
+        "stem": "In venous blood sampling, which is the purpose of checking whether the patient has any numbness immediately after the needle is inserted?",
+        "options": ["Prevention of infection", "Prevention of nerve injury", "Prevention of subcutaneous hematoma", "Prevention of vasovagal reaction"]
+      },
+      "why": "Nerves run close to the veins of the elbow and forearm, and the needle can touch one. しびれ (numbness or tingling) or an electric pain shooting toward the fingers right after 刺入 (insertion) is the warning sign. The nurse asks about it so that, if it is present, the needle is withdrawn at once and lasting 神経損傷 (nerve injury) is avoided. The other complications are prevented by different steps. 直後 means 'immediately after'; 目的 means 'purpose'.",
+      "each": [
+        "Incorrect: Infection is prevented by hand hygiene, skin disinfection and sterile single-use equipment, not by asking about numbness.",
+        "Correct: Numbness or shooting pain signals contact with a nerve; withdrawing the needle at once prevents nerve damage.",
+        "Incorrect: 皮下血腫 (subcutaneous hematoma) is prevented by firm pressure on the site after the needle is removed, without rubbing.",
+        "Incorrect: 血管迷走神経反応 (vasovagal reaction) shows as pallor, cold sweat and nausea; it is prevented by easing anxiety and sampling with the patient lying down."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A022",
+      "subject": "kiso",
+      "en": {
+        "stem": "Oxygen delivery devices are shown in the figure.\nWhich one allows the highest concentration of oxygen to be inhaled?",
+        "options": []
+      },
+      "why": "A リザーバー付きマスク (mask with a reservoir bag) stores oxygen in the bag while the patient breathes out, so each breath in draws oxygen-rich gas from the bag; it gives an inspired concentration of about 60 % or more, the highest of the four. A 鼻カニューレ (nasal cannula) and a 簡易酸素マスク (simple oxygen mask) are low-flow devices diluted by room air, and a ベンチュリーマスク (Venturi mask) gives a set, accurate but moderate concentration. 最も高濃度 means 'the highest concentration'.",
+      "each": [
+        "Incorrect: Picture 1, 鼻カニューレ (nasal cannula): low flow, roughly 24 to 44 %; the patient can eat and talk with it on.",
+        "Incorrect: Picture 2, 簡易酸素マスク (simple oxygen mask): about 40 to 60 %; it needs 5 L/min or more to wash out exhaled carbon dioxide.",
+        "Incorrect: Picture 3, ベンチュリーマスク (Venturi mask): a set concentration of about 24 to 50 %, stable whatever the breathing pattern.",
+        "Correct: Picture 4, リザーバー付きマスク (reservoir mask): 60 % or more at 6 L/min or above, with the bag kept inflated."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A023",
+      "subject": "kiso",
+      "en": {
+        "stem": "When the forearm has been immobilized by bandaging, which is appropriate as an observation item?",
+        "options": ["Presence or absence of chills", "Presence or absence of peripheral coldness", "Presence or absence of general malaise", "Whether or not the brachial artery can be palpated"]
+      },
+      "why": "A bandage wound too tightly compresses vessels and nerves, and the effect shows distal to it. After fixing the 前腕部 (forearm), the nurse checks the fingers for 末梢冷感 (coldness of the periphery), pallor or cyanosis, swelling, numbness and pain, and loosens or rewinds the bandage if any appear. The fingertips are left uncovered for this reason. Findings proximal to the bandage, and general symptoms, say nothing about it. 観察項目 means 'items to observe'; 有無 means 'presence or absence'.",
+      "each": [
+        "Incorrect: 悪寒 (chills) is a general symptom that goes with a rising fever, not a sign of a tight bandage.",
+        "Correct: Cold fingers show that blood flow distal to the bandage is impaired.",
+        "Incorrect: 全身倦怠感 (general malaise) is a whole-body symptom unrelated to local compression.",
+        "Incorrect: The 上腕動脈 (brachial artery) is proximal to a forearm bandage; circulation is judged distally, at the radial pulse and fingers."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A024",
+      "subject": "shippei",
+      "en": {
+        "stem": "Which is a strong opioid analgesic used for cancer pain?",
+        "options": ["Codeine", "Morphine", "Carbamazepine", "Loxoprofen", "Acetaminophen"]
+      },
+      "why": "モルヒネ (morphine) is the standard 強オピオイド (strong opioid) for moderate to severe がん性疼痛 (cancer pain); others are oxycodone, fentanyl and hydromorphone. In the WHO analgesic ladder, non-opioids such as NSAIDs and acetaminophen are for mild pain, weak opioids such as codeine and tramadol for mild to moderate pain, and strong opioids for moderate to severe pain. Adverse effects to manage are constipation, nausea and drowsiness, and respiratory depression in overdose. 鎮痛薬 means 'analgesic'.",
+      "each": [
+        "Incorrect: コデイン (codeine) is a weak opioid, also used as a cough suppressant.",
+        "Correct: Morphine is a strong opioid, the standard drug for moderate to severe cancer pain.",
+        "Incorrect: カルバマゼピン (carbamazepine) is an antiepileptic, sometimes used as an adjuvant for neuropathic pain; it is not an opioid.",
+        "Incorrect: ロキソプロフェン (loxoprofen) is a non-steroidal anti-inflammatory drug (NSAID), a non-opioid.",
+        "Incorrect: アセトアミノフェン (acetaminophen, paracetamol) is a non-opioid analgesic and antipyretic."
+      ],
+      "japan": "In Japan strong opioids are 医療用麻薬 (medical narcotics) under the 麻薬及び向精神薬取締法 (Narcotics and Psychotropics Control Act): on the ward they are kept in a locked, fixed safe, every dose is recorded, and leftover drug and empty ampoules are returned to the narcotics manager, not thrown away on the ward. ロキソプロフェン (brand name ロキソニン) is one of the most commonly used NSAIDs in Japan but is unfamiliar in many other countries.",
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A025",
+      "subject": "jintai",
+      "en": {
+        "stem": "Which is involved in the light reflex?",
+        "options": ["Oculomotor nerve", "Trochlear nerve", "Trigeminal nerve", "Abducens nerve", "Facial nerve"]
+      },
+      "why": "In the 対光反射 (pupillary light reflex), light on the retina is carried by the 視神経 (optic nerve, cranial nerve II) to the midbrain, and the return path is the parasympathetic fibers of the 動眼神経 (oculomotor nerve, III), which contract the sphincter of the pupil so that both pupils constrict: 縮瞳 (miosis). The optic nerve is not among the options, so the oculomotor nerve is the answer. Loss of the reflex with a dilated pupil suggests pressure on this nerve, as in brain herniation. 関与する means 'is involved in'.",
+      "each": [
+        "Correct: The oculomotor nerve (III) is the efferent path that constricts the pupil.",
+        "Incorrect: The 滑車神経 (trochlear nerve, IV) moves the eye through the superior oblique muscle.",
+        "Incorrect: The 三叉神経 (trigeminal nerve, V) carries sensation from the face and is the afferent path of the corneal reflex.",
+        "Incorrect: The 外転神経 (abducens nerve, VI) turns the eye outward through the lateral rectus muscle.",
+        "Incorrect: The 顔面神経 (facial nerve, VII) moves the muscles of facial expression and closes the eyelid in the corneal reflex."
+      ],
+      "check": { "reviewed": false }
+    }
+  ],
+  "scenarios": []
+}

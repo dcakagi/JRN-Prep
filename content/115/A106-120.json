@@ -1,0 +1,376 @@
+{
+  "questions": [
+    {
+      "id": "115A106",
+      "subject": "shoni",
+      "en": {
+        "stem": "Which has high priority in the support for A-chan?",
+        "options": [
+          "Reviewing infection control measures",
+          "Changing the form of the food",
+          "Controlling bowel movements",
+          "Controlling the sleep pattern"
+        ]
+      },
+      "why": "むせる (to choke or cough on food) means food is entering the airway: a risk of 誤嚥 (aspiration), pneumonia and suffocation, which threatens life before anything else here. きざみ食 (chopped diet) scatters in the mouth and is hard to gather into one bolus, and A-chan's strong 筋緊張 (muscle tone) with arching of the back makes swallowing harder still. So changing the 食事の形態 (form or texture of the food) to one that holds together, such as paste or thickened food, comes first. 優先度が高い asks which has high priority.",
+      "each": [
+        "Incorrect: Nothing in the case points to an infection problem, so 感染対策の見直し (reviewing infection control) is not the urgent need.",
+        "Correct: Choking on chopped food signals a risk of aspiration; a texture that holds together, such as paste or thickened food, makes eating safer.",
+        "Incorrect: 排便 (bowel movement) already comes regularly, once every 2 days with 浣腸 (enema), so it is under control.",
+        "Incorrect: Not sleeping at night happens only 時々 (sometimes) and is not dangerous; it comes after the risk of aspiration."
+      ],
+      "japan": "Japanese hospitals and care settings name diets by texture: きざみ食 (chopped), ペースト食 or ミキサー食 (paste, blended), とろみ (thickening added to liquids). It is commonly taught that きざみ食 scatters in the mouth and can be unsafe for a person with a swallowing problem. 全介助 means total assistance.",
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A107",
+      "subject": "shoni",
+      "en": {
+        "stem": "The mother said to the outpatient nurse, \"A's older sister B has recently been clinging to me and will not leave my side. Because I am caring for A, I have little time to be involved with B, so I would like to be able to spend unhurried time with B alone, even for a short while.\" The father is a company employee and comes home late at night. The father takes B-chan to the nursery, and the mother goes to pick her up, taking A-chan along. The parents want to bring up A-chan at home as far as possible, and they use home-visit nursing once a week for 1 hour.\nWhich is the most appropriate reply by the outpatient nurse to the mother at this time?",
+        "options": [
+          "\"Let's explain A-chan's situation to B-chan.\"",
+          "\"Let's have the father do the nursery pick-up as well.\"",
+          "\"Let's use Family Support, which will look after B-chan.\"",
+          "\"Let's consult about whether the home-visit nursing time can be set at the time of B-chan's pick-up.\""
+        ]
+      },
+      "why": "The mother's wish is exact: Bとだけじっくり関わる (to spend unhurried time with B alone). She fetches B from the 保育所 (nursery) with A-chan in tow, so if the weekly hour of 訪問看護 (home-visit nursing) is moved to お迎え (pick-up) time, the nurse cares for A-chan at home and the mother can go for B by herself. This uses a service the family already has, keeps care at home as the parents want, and needs only a 相談 (consultation) about timing. 最も適切 asks for the most appropriate reply.",
+      "each": [
+        "Incorrect: Explaining A-chan's condition to a 3-year-old does not give the mother and B the time alone that she asked for.",
+        "Incorrect: The father comes home late at night, so asking him to do the pick-up as well is not realistic.",
+        "Incorrect: ファミリーサポート would have someone else mind B; the mother wants more time with B herself, not less.",
+        "Correct: With the visiting nurse caring for A-chan at pick-up time, the mother can meet B alone, using a service the family already has."
+      ],
+      "japan": "訪問看護 (home-visit nursing) for a child is paid through medical insurance (医療保険), not long-term care insurance, and its day and hour are arranged with the 訪問看護ステーション (visiting nursing station). ファミリー・サポート・センター is a membership scheme set up by municipalities that matches families wanting help with child-rearing to local residents who offer it, for example minding a child or taking a child to and from the 保育所 (day nursery).",
+      "refs": [
+        { "label": "厚生労働省: ファミリー・サポート・センター事業の概要", "url": "https://www.mhlw.go.jp/topics/2004/bukyoku/koyou-l/5.html" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A108",
+      "subject": "shoni",
+      "en": {
+        "stem": "A-chan is now 2 years 2 months old. Up to now A-chan has not received treatment and education for development (ryoiku). The mother asked the visiting nurse, \"I would like to go to a place that promotes A's development. Whom should I ask to be introduced to one?\"\nWhich is the most appropriate person for the visiting nurse to introduce to A-chan's mother?",
+        "options": [
+          "Commissioned welfare volunteer (minsei-iin)",
+          "Consultation support specialist",
+          "A nursery teacher at a local nursery",
+          "A physician who makes home medical visits"
+        ]
+      },
+      "why": "A place that 発達を促す (promotes development) for a preschool child with a disability is 児童発達支援 (child development support), a day service under the 児童福祉法 (Child Welfare Act); this kind of care is called 療育. To use it the family applies to the municipality, and a 相談支援専門員 (consultation support specialist) hears the family's wishes, draws up the 障害児支援利用計画 (support use plan for a child with a disability) and links the family with suitable local providers. That makes this specialist the person to introduce. 最も適切 asks for the most appropriate.",
+      "each": [
+        "Incorrect: A 民生委員 is a local volunteer who listens to residents and links them to public offices, not a specialist in disability services for children.",
+        "Correct: The 相談支援専門員 plans and coordinates the use of disability services, including 児童発達支援 for young children.",
+        "Incorrect: A 保育士 (nursery teacher) at a local nursery cares for the children enrolled there; arranging 療育 for A-chan is not that role.",
+        "Incorrect: The physician doing 訪問診療 (home medical visits) treats A-chan; finding and arranging welfare services is the consultation support specialist's work."
+      ],
+      "japan": "療育 (ryoiku) means treatment and education together for a child with a disability. Under the 児童福祉法, 児童発達支援 is the day service for preschool children; the municipality decides on the benefit and issues a 受給者証 (recipient certificate). The plan for using it is normally made by a 相談支援専門員 at a designated 障害児相談支援事業所 (consultation support office for children with disabilities). 民生委員 are unpaid volunteers commissioned by the Minister of Health, Labour and Welfare, and each also serves as a 児童委員 (child welfare volunteer).",
+      "refs": [
+        { "label": "厚生労働省: 計画相談支援のしくみ (障害児支援利用計画, 相談支援専門員)", "url": "https://www.mhlw.go.jp/content/11704000/000707198.pdf" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A109",
+      "subject": "bosei",
+      "en": {
+        "stem": "Which of Ms. A's conditions at this time deviates from normal?",
+        "options": [
+          "Blood pressure",
+          "Frequency of bowel movements",
+          "Amount of weight gain",
+          "Not being aware of fetal movement"
+        ]
+      },
+      "why": "Her 非妊時体重 (pre-pregnancy weight) of 60 kg at 160 cm gives a BMI of about 23.4, a normal build, for which the guide for the whole pregnancy is a gain of 10 to 13 kg. She has gained 6 kg by 17 weeks, 4 kg of it in the last 4 weeks, about 1 kg a week, so the 体重の増加量 (amount of weight gain) is excessive. Her blood pressure, her usual bowel habit and not yet feeling 胎動 (fetal movement) at 17 weeks in a first pregnancy are all normal. 正常から逸脱している means deviates from normal.",
+      "each": [
+        "Incorrect: 120/78 mmHg is normal; hypertension in pregnancy means 140/90 mmHg or higher.",
+        "Incorrect: Once every 2 days is her habit from before pregnancy (妊娠前と変わらず), so it is not a deviation.",
+        "Correct: Gaining 4 kg in 4 weeks, 6 kg in all by 17 weeks, is too fast against a guide of 10 to 13 kg for the whole pregnancy.",
+        "Incorrect: A 初妊婦 (woman in her first pregnancy) usually first feels movement at around 18 to 20 weeks, so none at 17 weeks is normal."
+      ],
+      "japan": "Japan uses its own guide for weight gain in pregnancy by pre-pregnancy BMI (Japan Society of Obstetrics and Gynecology, 2021, used in the ministry's dietary guideline for pregnant women): under 18.5, 12 to 15 kg; 18.5 to under 25, 10 to 13 kg; 25 to under 30, 7 to 10 kg; 30 and over, decided individually with about 5 kg as the upper guide. 妊婦健康診査 (prenatal checkups) are about every 4 weeks until 23 weeks of pregnancy.",
+      "refs": [
+        { "label": "こども家庭庁: 妊娠前からはじめる妊産婦のための食生活指針 リーフレット (妊娠中の体重増加指導の目安)", "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/a29a9bee-4d29-482d-a63b-5f9cb8ea0aa2/848386e1/20230401_policies_boshihoken_shokuji_03.pdf" },
+        { "label": "農林水産省 食育白書: 妊産婦のための食生活指針の改定 (令和3年3月), 日本産科婦人科学会の目安 (令和3年3月8日)", "url": "https://www.maff.go.jp/j/syokuiku/wpaper/r3/r3_h/book/part2/chap1/b2_c1_3_01.html" },
+        { "label": "厚生労働省: 妊婦に対する健康診査についての望ましい基準 (平成27年厚生労働省告示第226号)", "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab4662" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A110",
+      "subject": "bosei",
+      "en": {
+        "stem": "22 weeks 2 days of pregnancy. At the prenatal checkup the course was going well for both mother and child. Ms. A hopes for a birth attended by her husband and says, \"After the birth my husband also plans to take childcare leave. We have only just moved to this area, so while I still can, I would like to make friends with mothers at about the same number of weeks of pregnancy and exchange all kinds of information.\"\nWhich is the most appropriate support for Ms. A at this time?",
+        "options": [
+          "Encourage her to take part in a parents' class.",
+          "Recommend that she draw up a birth plan.",
+          "Provide information on postpartum care.",
+          "Recommend that her husband accompany her to the prenatal checkups."
+        ]
+      },
+      "why": "Her stated need is to 仲良くなる (make friends) and 情報交換 (exchange information) with mothers at a similar 妊娠週数 (number of weeks of pregnancy), now, in an area she has just moved to. A 両親学級 (parents' class) gathers expectant couples at a similar stage, so she can meet peers there, and her husband, who will attend the birth and take 育児休業 (childcare leave), can join and prepare too. The other options are good care in general but do not answer what she asked for. 最も適切 asks for the most appropriate.",
+      "each": [
+        "Correct: A 両親学級 brings together expectant parents at a similar stage, so she can make friends and her husband can prepare with her.",
+        "Incorrect: A バースプラン (birth plan) helps her think about her own birth; it does not connect her with other mothers.",
+        "Incorrect: Information on 産後ケア (postpartum care) is for after the birth; her wish now is to meet other pregnant women.",
+        "Incorrect: Her husband coming to the 妊婦健康診査 (prenatal checkup) supports the couple but gives her no contact with other mothers."
+      ],
+      "japan": "母親学級 and 両親学級 (mothers' and parents' classes) are group classes on pregnancy, birth and baby care run by municipalities and by maternity hospitals; for someone new to an area they are the usual way to meet other expectant parents. 立ち合い分娩 means a birth attended by the partner. 育児休業 (childcare leave) can be taken by fathers as well as mothers. 産後ケア事業 is a municipal service under the 母子保健法 (Maternal and Child Health Act) that supports mother and baby after the birth.",
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A111",
+      "subject": "bosei",
+      "en": {
+        "stem": "Ms. A gave birth to a boy by vaginal delivery at 39 weeks 5 days of pregnancy. On postpartum day 1, her temperature is 37.1℃, pulse 85/min and blood pressure 110/75 mmHg. The uterine fundus is 1 fingerbreadth below the umbilicus, and a moderate amount of bloody lochia is seen, but the amount is decreasing. In the nipples, 2 milk ducts are open on both the left and the right, and milk secretion to the degree of oozing is seen. Ms. A says, \"I had pain in my lower abdomen like period pain, but it is gradually getting better. After the birth I had no urge to urinate and no real feeling that urine was coming out, but now I have the urge and I am passing urine properly.\"\nWhich is the correct assessment of Ms. A?",
+        "options": [
+          "Abnormal abdominal pain",
+          "Delayed involution of the uterus",
+          "Poor secretion of breast milk",
+          "Transient urinary disturbance"
+        ]
+      },
+      "why": "Everything she reports is the normal course of 産褥1日 (postpartum day 1) except one thing that has already passed. Just after the birth she had no 尿意 (urge to urinate) and no sense of voiding, which happens when the bladder and its nerves are pressed and stretched in labour; now the urge and urination are back. That is 一過性の排尿障害 (a transient urinary disturbance). The fundus at 1 横指 (fingerbreadth) below the navel, decreasing bloody 悪露 (lochia), easing 後陣痛 (afterpains) and milk that just oozes are all as expected on day 1.",
+      "each": [
+        "Incorrect: Period-like lower abdominal pain that is gradually easing is 後陣痛 (afterpains), the normal pain of the uterus contracting.",
+        "Incorrect: A fundus 1 fingerbreadth below the navel with decreasing bloody lochia on day 1 shows normal 子宮復古 (uterine involution).",
+        "Incorrect: On day 1, open ducts and milk that just oozes are normal; fuller secretion comes a few days later.",
+        "Correct: Loss of the urge to urinate right after the birth that has now recovered is a transient urinary disturbance."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A112",
+      "subject": "bosei",
+      "en": {
+        "stem": "Which is appropriate dietary guidance for Ms. A?",
+        "options": [
+          "\"Let's warm your meals.\"",
+          "\"Let's keep your stomach empty.\"",
+          "\"Let's eat when you feel like eating.\"",
+          "\"Let's think about nutrition and eat for the baby's sake.\""
+        ]
+      },
+      "why": "At 8 weeks she has つわり (morning sickness), which is strongest in early pregnancy and usually settles by itself. In this period the rule is to eat what she can, when she can, in small amounts: 食べたいときに食べる (eat when you feel like eating). The fetus is still very small and needs little, so there is no need to press for balanced nutrition now; fluids matter more. Warm food gives off more smell, and an empty stomach makes 吐き気 (nausea) worse. 適切なのはどれか asks which is appropriate.",
+      "each": [
+        "Incorrect: Warm food smells stronger, and smell is what sets off her nausea; cooled or cold food is easier to take.",
+        "Incorrect: 空腹 (an empty stomach) worsens nausea, especially in the morning; small, frequent snacks help.",
+        "Correct: During つわり she should eat what she wants, when she wants, in small amounts.",
+        "Incorrect: Urging nutrition for the baby adds pressure; in early pregnancy the fetus needs little and balance can wait."
+      ],
+      "japan": "つわり is the everyday Japanese word for the nausea and vomiting of early pregnancy; the severe form that needs treatment is 妊娠悪阻 (hyperemesis gravidarum). The smell of rice cooking, which she mentions, is a typical trigger in a Japanese household.",
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A113",
+      "subject": "bosei",
+      "en": {
+        "stem": "Ms. A said, \"I had not been thinking about becoming pregnant, so I cannot even imagine what kinds of things will happen to my body.\" The nurse decided to explain the changes that are likely to occur before the next prenatal checkup.\nWhich is appropriate as the content to explain to Ms. A?",
+        "options": [
+          "Constipation",
+          "Urine leakage",
+          "Low back and back pain",
+          "Cramps of the lower limbs"
+        ]
+      },
+      "why": "The question limits the time: 次の妊婦健康診査まで (until the next prenatal checkup). At 8 weeks checkups are about every 4 weeks, so this means up to about 12 weeks, still early pregnancy. In early pregnancy progesterone relaxes the smooth muscle of the bowel, and つわり (morning sickness) reduces food and fluid intake, so 便秘 (constipation) is likely. 尿漏れ (urine leakage), 腰背部痛 (low back and back pain) and 下肢のけいれん (cramps of the lower limbs) come with the large uterus and added weight of mid to late pregnancy.",
+      "each": [
+        "Correct: Progesterone slows the bowel from early pregnancy, and eating and drinking less with つわり adds to constipation.",
+        "Incorrect: Leaking urine comes late, when the large uterus presses on the bladder; early pregnancy brings 頻尿 (frequent urination), not leakage.",
+        "Incorrect: Low back and back pain appears from mid pregnancy, as the abdomen grows and posture changes.",
+        "Incorrect: Leg cramps (こむら返り) are a complaint of mid to late pregnancy, not of the weeks from 8 to 12."
+      ],
+      "japan": "Under the ministry's standard for 妊婦健康診査 (prenatal checkups), checkups are about every 4 weeks until 23 weeks, every 2 weeks from 24 to 35 weeks and every week from 36 weeks, about 14 in all. So at 8 weeks, before the next checkup means the coming 4 weeks.",
+      "refs": [
+        { "label": "厚生労働省: 妊婦に対する健康診査についての望ましい基準 (平成27年厚生労働省告示第226号)", "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab4662" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A114",
+      "subject": "bosei",
+      "en": {
+        "stem": "Ms. A's pregnancy progressed well, and she gave birth by normal delivery at 38 weeks 3 days of pregnancy. The postpartum course and milk secretion are going well. During discharge guidance on postpartum day 4 she says, \"I would like you to tell me about sex life after childbirth.\"\nWhich is an appropriate explanation to Ms. A?",
+        "options": [
+          "\"You do not need condoms.\"",
+          "\"Let's measure your basal body temperature and use it for contraception.\"",
+          "\"You will not become pregnant unless menstruation has resumed.\"",
+          "\"Let's avoid sexual intercourse until the checkup at 1 month after the birth.\""
+        ]
+      },
+      "why": "Until the 産後1か月の健診 (checkup at 1 month after the birth) the uterus, the birth canal and any perineal wound are still healing and 悪露 (lochia) continues, so intercourse risks infection and bleeding; the standard advice is to wait until recovery is confirmed at that checkup. After that, contraception is needed from the first intercourse, because ovulation comes before the first 月経 (menstruation) and cannot be predicted, even while breastfeeding. コンドーム (condoms) are the usual first method; 基礎体温 (basal body temperature) is unreliable after a birth.",
+      "each": [
+        "Incorrect: Condoms are needed; she can ovulate and conceive before her first period, and they also help prevent infection.",
+        "Incorrect: Broken sleep for night feeds and unsettled cycles make the 基礎体温 (basal body temperature) method unreliable after a birth.",
+        "Incorrect: Ovulation happens before the first period returns, so pregnancy is possible without 月経の再開 (the return of menstruation).",
+        "Correct: Intercourse is avoided until the 1-month checkup confirms that the uterus and birth canal have recovered."
+      ],
+      "japan": "In Japan the mother is examined about one month after the birth (産後1か月健診), usually at the hospital or clinic where she delivered and often together with the baby's 1-month checkup. It is the customary point at which she is told she may resume intercourse and bathing in a tub. 退院指導 means discharge guidance.",
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A115",
+      "subject": "seishin",
+      "en": {
+        "stem": "Which can be considered from Ms. A's findings at the visit?",
+        "options": [
+          "Anemia",
+          "Hypoglycemia",
+          "Liver dysfunction",
+          "Hypokalemia"
+        ]
+      },
+      "why": "K 2.7 mEq/L is clearly below the lower reference limit of about 3.5 mEq/L, so this is 低カリウム血症 (hypokalemia). Repeated 嘔吐 (vomiting) loses gastric acid and fluid, and the alkalosis and volume loss that follow drive potassium out through the kidneys. The 不整 (irregular) pulse fits: low potassium causes arrhythmias, a dangerous physical complication of 神経性過食症 (bulimia nervosa). Hb, blood glucose and the liver enzymes do not show the other three conditions. 所見から考えられる asks what can be considered from the findings.",
+      "each": [
+        "Incorrect: Hb 12.5 g/dL and red cells 4.0 million/μL are within the normal range for a woman; there is no 貧血 (anemia).",
+        "Incorrect: Blood glucose 92 mg/dL is normal, so there is no 低血糖 (hypoglycemia).",
+        "Incorrect: AST 30, ALT 35 and γ-GTP 29 are not raised enough to indicate 肝機能障害 (liver dysfunction).",
+        "Correct: K 2.7 mEq/L is low, the result of repeated vomiting, and it explains the irregular pulse."
+      ],
+      "japan": "Japanese results count red cells in 万 (units of 10,000): 赤血球400万/μL is 4.0 million/μL. 〈U/L〉 after IU/L is the exam printing the alternative unit. This question prints no reference ranges, so the common ones have to be known by heart, for example serum K of about 3.5 to 5.0 mEq/L.",
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A116",
+      "subject": "seishin",
+      "en": {
+        "stem": "On the day of her second outpatient visit, Ms. A consulted the outpatient nurse about how to live with bulimia nervosa, saying, \"I cannot stop binge eating. What should I do?\"\nWhich is appropriate as what the outpatient nurse says to her?",
+        "options": [
+          "\"Let's make every meal yourself (home-made).\"",
+          "\"Let's try keeping a record of the circumstances when you feel like binge eating.\"",
+          "\"Let's keep doing your best by your own strength, without borrowing your family's strength.\"",
+          "\"Let's get on the scale every day so that you can maintain your ideal weight.\""
+        ]
+      },
+      "why": "過食 (binge eating) in bulimia nervosa is usually set off by particular situations and feelings; here it began as responsible work increased. Having her 記録する (record) the 状況 (circumstances) when the urge comes, the self-monitoring used in cognitive behavioural therapy, lets her and the staff see the triggers and plan other ways of coping. It answers her question どうすればいい (what should I do) with something concrete she can start, without rules, blame or a focus on weight. 適切なのはどれか asks which is appropriate.",
+      "each": [
+        "Incorrect: Requiring every meal to be 手作り (home-made) adds a burden and a rule, and does not touch what triggers the binges.",
+        "Correct: Recording when and in what situation the urge comes shows the triggers and is the first step in learning to cope.",
+        "Incorrect: Recovery needs support; telling her to manage without 家族の力 (her family's help) isolates her.",
+        "Incorrect: Daily weighing and aiming at an 理想体重 (ideal weight) strengthen the preoccupation with weight that drives the illness."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A117",
+      "subject": "seishin",
+      "en": {
+        "stem": "Ms. A came to the clinic together with her mother at the time of a visit. The mother consulted the outpatient nurse: \"Her father does not usually talk with A very much, but when he finds her binge eating he scolds A, saying it is because she does not have enough self-control. I am troubled by the high cost of food. What should I do?\"\nWhich is appropriate as support that the nurse gives to the mother? Choose two.",
+        "options": [
+          "Introduce family psychoeducation and family associations.",
+          "Tell her that the effect of the illness on the household budget cannot be helped.",
+          "Instruct her to deal strictly with the abnormal eating behavior.",
+          "Explain Ms. A's illness and the outlook from now on.",
+          "Because the family is the cause, instruct them to change their attitude at once."
+        ]
+      },
+      "why": "The mother shows two needs: the family does not understand the illness (the father scolds, calling it 我慢が足りない, a lack of self-control), and she herself is distressed. So the nurse explains the 疾患 (illness) and the 今後の見通し (outlook from now on), and introduces 家族心理教育 (family psychoeducation) and a 家族会 (family association), where families learn how to respond and support one another. Blaming the family, telling them to be strict, or brushing aside the worry about money would add to the strain. 2つ選べ means choose two.",
+      "each": [
+        "Correct: Family psychoeducation and a 家族会 give the family knowledge, ways of responding and support from families in the same position.",
+        "Incorrect: Saying the cost is 仕方がない (cannot be helped) dismisses her worry instead of thinking it through with her.",
+        "Incorrect: Being strict or scolding raises Ms. A's shame and stress, and tends to increase binge eating and hiding it.",
+        "Correct: Explaining the illness and its outlook helps the parents see it as a disorder, not as weak will.",
+        "Incorrect: Calling the family the cause blames them; eating disorders have many factors, and the family is a partner in care."
+      ],
+      "japan": "家族会 are self-help groups of families of people with a mental illness, held at hospitals, 保健所 (public health centers) and in the community. 家族心理教育 is a structured programme in which staff give families information about the illness and work out with them how to cope.",
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A118",
+      "subject": "togo",
+      "en": {
+        "stem": "Which is appropriate as what the leader nurse directs?",
+        "options": [
+          "Ask the physical therapist to draw blood from the casualties.",
+          "Tell the nurses to carry out infusions on their own judgment.",
+          "Ask the clinical engineer to check that the medical devices are working.",
+          "Tell the medical staff to omit the act of having the casualties state their own names."
+        ]
+      },
+      "why": "In a disaster each profession still works within its legal scope, and the leader assigns tasks to match. A 臨床工学技士 (clinical engineer) is the specialist in operating and maintaining medical equipment such as ventilators, so asking for 動作確認 (a check that the devices work) after a strong earthquake is right. A 理学療法士 (physical therapist) may not draw blood, a nurse does not start 輸液 (infusion) on 自己判断 (one's own judgment) when physicians are present to give orders, and identity checks are never dropped. 指揮する means to direct.",
+      "each": [
+        "Incorrect: 採血 (drawing blood) is outside a physical therapist's scope; the nurses, physicians and laboratory technologist on the team are the ones who can.",
+        "Incorrect: Infusion is a medical act done on a physician's instruction; two physicians are on the team, so 自己判断 has no place.",
+        "Correct: Checking that medical devices work after the earthquake is the clinical engineer's own field.",
+        "Incorrect: Mix-ups are more likely in the confusion of a disaster, so having casualties state their names must not be omitted."
+      ],
+      "japan": "Scopes of practice are set by law. 臨床工学技士法: a clinical engineer operates and maintains 生命維持管理装置 (life-support equipment) under a physician's direction. 理学療法士及び作業療法士法: a physical therapist gives physical therapy as assistance in medical care. A 臨床検査技師 (clinical laboratory technologist) may draw blood on a physician's specific instruction. 保健師助産師看護師法 Article 37: a nurse must not give drugs or do similar medical acts without a physician's instruction, except 臨時応急の手当 (emergency first aid). 震度6強 (6 Upper) is the second highest of the 10 levels of Japan's seismic intensity scale.",
+      "refs": [
+        { "label": "厚生労働省: 臨床工学技士法 (昭和62年法律第60号)", "url": "https://www.mhlw.go.jp/web/t_doc?dataId=80029000&dataType=0&pageNo=1" },
+        { "label": "厚生労働省: 保健師助産師看護師法 (昭和23年法律第203号)", "url": "https://www.mhlw.go.jp/web/t_doc?dataId=80078000&dataType=0&pageNo=1" },
+        { "label": "厚生労働省: その他医療関係職種の業務等に関する法律による規定 (臨床検査技師, 理学療法士, 臨床工学技士)", "url": "https://www.mhlw.go.jp/stf/shingi/2r98520000028zea-att/2r985200000290ui.pdf" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A119",
+      "subject": "togo",
+      "en": {
+        "stem": "One hour after the disaster struck, a first-aid station was opened at an evacuation shelter in the town, and a nurse was dispatched from Hospital A in support. Simple cots, a treatment table, medical supplies and a whiteboard have been set up at the first-aid station. Preparations were made on the assumption that many casualties would come to the first-aid station in a few tens of minutes.\nWhich is given priority among the preparations made by the nurse at the first-aid station?",
+        "options": [
+          "Checking the expiry dates of the medical supplies",
+          "Securing nurses for a 24-hour system",
+          "Drawing up consent forms to be agreed (contracted) before medical procedures",
+          "Checking the list of emergency receiving destinations by medical institution",
+          "Securing areas where casualties wait, separated by triage category"
+        ]
+      },
+      "why": "Many casualties are expected in 数十分 (a few tens of minutes), so the preparation that cannot wait is the layout for トリアージ (triage): marking out 区域 (areas) where casualties wait by category, so that the seriously injured are separated, treated first and moved on without the station jamming. Without such areas, sorting on arrival cannot work. Staffing for 24 hours, consent forms and expiry dates matter less in the first hours, and the list of receiving hospitals is needed at the transport stage, after triage. 優先される means given priority.",
+      "each": [
+        "Incorrect: Checking 使用期限 (expiry dates) is stock management for ordinary times, not for the minutes before casualties arrive.",
+        "Incorrect: Securing nurses for a 24時間体制 (24-hour system) is planning for the days ahead, not for the next tens of minutes.",
+        "Incorrect: Writing 同意書 (consent forms) is paperwork that can wait; it does nothing to receive many casualties in the next tens of minutes.",
+        "Incorrect: The list of receiving hospitals is used at the transport stage, after the casualties have been triaged.",
+        "Correct: Waiting areas divided by triage category must be ready before the crowd arrives, so that sorting and treatment can start at once."
+      ],
+      "japan": "A 救護所 (first-aid station) is a temporary medical post set up in a disaster, often at an 避難所 (evacuation shelter) such as a school. Japan's triage tag uses four colours: red, category I, immediate treatment; yellow, II, treatment can wait; green, III, minor; black, 0, dead or beyond saving. Waiting and treatment areas are usually laid out by these colours.",
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A120",
+      "subject": "togo",
+      "en": {
+        "stem": "Two hours after the disaster struck, 2 casualties arrived at the first-aid station at the same time.\nMr. B (63 years old, male): He fell while evacuating and injured his right ankle. He says, \"I walked here on my own. The pain is at a level I can bear.\"\nTemperature 37.2℃, respiratory rate 12/min, pulse 82/min, blood pressure 140/80 mmHg, percutaneous arterial oxygen saturation 〈SpO2〉 97%. There is internal bleeding (bruising) at the right ankle. Marked sweating; no headache.\nMr. C (36 years old, male): He stumbled while evacuating and hit his right flank against a guardrail. He is holding his right flank, saying, \"It only hurts a little here.\"\nTemperature 37.4℃, respiratory rate 20/min, pulse 84/min, blood pressure 110/74 mmHg, percutaneous arterial oxygen saturation 〈SpO2〉 96%, no coldness of the skin; there is mild redness of the right flank but no swelling or external bleeding; no tension of the abdominal wall.\nAfter 10 minutes had passed, the nurse observed the two men.\nMr. B: The internal bleeding and swelling of the right ankle have increased slightly. Temperature 37.5℃. There is no change in the other vital signs.\nMr. C: He complains, \"My stomach hurts a little, and I feel sick.\" Temperature 37.4℃, respiratory rate 24/min, pulse 98/min, blood pressure 88/48 mmHg, percutaneous arterial oxygen saturation 〈SpO2〉 94%. Tension of the abdominal wall is present.\nWhich is given priority in the nurse's response at this time?",
+        "options": [
+          "Hydration (fluid replenishment) for Mr. B",
+          "Cooling Mr. B's neck",
+          "Preparing to deal with Mr. C's vomit",
+          "Preparing to secure a venous line for Mr. C"
+        ]
+      },
+      "why": "Mr. C hit his right 側腹部 (flank), and in 10 minutes his blood pressure has fallen to 88/48 mmHg while pulse and respirations have risen, with nausea and new 腹壁緊張 (tension of the abdominal wall, guarding). This is bleeding inside the abdomen moving into hemorrhagic shock, however mild he says the pain is. The nurse gets ready for 静脈路確保 (securing a venous line) so that fluids can start as soon as the physician orders, and he needs urgent transfer. Mr. B walked in and his vital signs are stable. 優先される means given priority.",
+      "each": [
+        "Incorrect: Mr. B is sweating heavily, so 水分補給 (hydration) is reasonable, but he is stable and can wait.",
+        "Incorrect: Mr. B's temperature is only 37.5℃ and he has no headache; cooling the neck is not urgent.",
+        "Incorrect: Nausea is a sign of Mr. C's shock; getting ready for vomit does nothing about the bleeding that threatens his life.",
+        "Correct: Falling blood pressure, rising pulse and guarding mean abdominal bleeding and shock; a venous line for fluids comes first."
+      ],
+      "check": { "reviewed": false }
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "115A106s",
+      "en": "A-chan (1 year 9 months old) lives in a family of four with the parents and an older sister, B-chan (3 years old), who attends a nursery. A-chan was born with severe asphyxia and has been diagnosed with cerebral palsy. A-chan needs total assistance with eating, elimination and dressing. For meals A-chan takes a chopped diet, and has a bowel movement once every 2 days by enema. A-chan has strong muscle tone throughout the body, and is often in a posture in which the elbow and wrist joints are flexed and both lower limbs are crossed and extended. A-chan smiles when spoken to or touched, but says no words.\nA-chan attends the outpatient clinic twice a month, and at a visit the mother says to the nurse, \"A has an appetite, but sometimes chokes. A is usually in a good mood during the day, but there are times when A stiffens the arms and legs and arches the back, and sometimes A does not sleep at night.\""
+    },
+    {
+      "id": "115A109s",
+      "en": "Ms. A (33 years old, in her first pregnancy, company employee) lives with her husband, the two of them. Height 160 cm, non-pregnant weight 60 kg. At the prenatal checkup at 17 weeks 1 day of pregnancy, there was no abnormality in the growth of the fetus. Her weight is 66 kg, an increase of 4 kg from 4 weeks ago. Blood pressure 120/78 mmHg. Urine protein (-), edema (-). Her bowels move once every 2 days, unchanged from before pregnancy. Ms. A says, \"A friend at the same number of weeks said she can feel the baby move, but I cannot feel it and I am worried.\""
+    },
+    {
+      "id": "115A112s",
+      "en": "Ms. A (24 years old, in her first pregnancy, office worker) is 8 weeks pregnant and lives with her parents, the three of them. Her partner (24 years old, second-year graduate student) has a job arranged and plans to marry Ms. A.\nMs. A says, \"The sick feeling in the morning is especially hard, and I cannot eat much. Just the smell of rice finishing cooking makes me feel nauseous.\" The pregnancy is progressing well."
+    },
+    {
+      "id": "115A115s",
+      "en": "Ms. A (24 years old, female) lives with her parents, the three of them. She works as a company employee, but recently work carrying heavy responsibility had been increasing. On her way home from work she began to buy a lot of sandwiches, rice balls and the like at a convenience store and to eat them all at once after her family had gone to bed. The amount kept increasing, and she came to repeatedly make herself vomit after eating. Troubled that she could not stop the binge eating and vomiting, she visited a clinic and was diagnosed with bulimia nervosa.\nPhysical findings at the visit: height 155 cm, weight 48 kg, temperature 36.4℃, blood pressure 104/60 mmHg, pulse 66/min (irregular).\nLaboratory findings: red blood cells 4.00 million/μL, Hb 12.5 g/dL, white blood cells 6,300/μL, Na 135 mEq/L, K 2.7 mEq/L, Cl 98 mEq/L, AST 30 IU/L 〈U/L〉, ALT 35 IU/L 〈U/L〉, γ-GTP 29 IU/L 〈U/L〉, blood glucose 92 mg/dL."
+    },
+    {
+      "id": "115A118s",
+      "en": "At 9 a.m., a major earthquake of seismic intensity 6 Upper occurred. Immediately after the disaster struck, Hospital A secured 8 beds in the emergency ward to deal with casualties (the injured and sick). To support this, 3 nurses, 2 physicians, 1 clinical engineer, 1 clinical laboratory technologist and 1 physical therapist gathered in the emergency ward from the various departments. The leader nurse of the emergency ward held a conference with the staff who had gathered from the other departments."
+    }
+  ]
+}

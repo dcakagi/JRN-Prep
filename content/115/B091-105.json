@@ -1,0 +1,442 @@
+{
+  "questions": [
+    {
+      "id": "115B091",
+      "subject": "zaitaku",
+      "en": {
+        "stem": "Which is appropriate as the content of the advice the visiting nurse gives at this time?",
+        "options": [
+          "\"Please restrict her fluids when she goes out.\"",
+          "\"If Ms. A becomes short of breath, please take a rest.\"",
+          "\"For food, please buy the things Ms. A likes.\"",
+          "\"Please put Ms. A in a wheelchair and go shopping.\""
+        ]
+      },
+      "why": "Ms. A has 心不全 (heart failure) and tires quickly, although she has no dyspnea in daily life. Walking to the shop and carrying things raise the load on her heart, so the helper needs one clear sign to watch for and one action to take: if 息切れ (shortness of breath) appears, stop and 休憩 (rest). The question comes from the home care agency, whose 訪問介護員 (home care workers) are not medical professionals, so the nurse's 助言 (advice) has to be concrete and observable. Symptoms on exertion are also something the helper should report back to the nurse.",
+      "each": [
+        "Incorrect: 水分制限 (fluid restriction) is ordered by the doctor, not added for outings; on a diuretic, cutting fluids while out walking risks dehydration.",
+        "Correct: Shortness of breath on exertion signals cardiac overload; stopping to rest is a safe, observable rule that a non-medical helper can follow.",
+        "Incorrect: Buying whatever she likes ignores the salt control needed in hypertension and heart failure; she chooses, but within her diet.",
+        "Incorrect: She can walk and has no dyspnea in daily life; a 車椅子 (wheelchair) would take away activity she can still do."
+      ],
+      "japan": "サービス担当者会議 (service providers' meeting, care conference): in 介護保険 (long-term care insurance) the 介護支援専門員 (care manager) brings together the user, the family and every service provider when the care plan is made or changed. 訪問介護員 (home care workers, often called ホームヘルパー) are care staff, not nurses. In the ministry's classification of home-help work, going to the shop with the user so that she chooses the goods herself is 身体介護 (personal care) of the kind called 自立生活支援・重度化防止のための見守り的援助 (watchful assistance for independent living and prevention of decline); shopping done for her is 生活援助 (housework assistance).",
+      "refs": [
+        {
+          "label": "厚生労働省 老振発0330第2号「訪問介護におけるサービス行為ごとの区分等について」の一部改正について (平成30年3月30日)",
+          "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-12300000-Roukenkyoku/0000201799.pdf"
+        }
+      ],
+      "check": {
+        "reviewed": false
+      }
+    },
+    {
+      "id": "115B092",
+      "subject": "zaitaku",
+      "en": {
+        "stem": "Ms. A's husband does the laundry, the preparation of simple meals, the cleaning and taking out the garbage. The eldest daughter's family lives about 15 minutes away on foot and visits twice a week. When the visiting nurse visited, the husband said, \"I have got used to doing the housework, but lately I sometimes feel pain in my lower back,\" and the eldest daughter said, \"My parents say they want to use services even if it costs money.\"\nOf the things the visiting nurse shares with the care manager (long-term care support specialist) about Ms. A, which is given priority?",
+        "options": [
+          "The financial situation",
+          "The state of cleaning of the rooms",
+          "The physical condition of Ms. A's husband",
+          "Ms. A's feelings toward her husband"
+        ]
+      },
+      "why": "Ms. A's life at home rests on her husband, who is 82, is himself at 要支援1 (support level 1), and does nearly all the 家事 (housework). His new 腰の痛み (low back pain) is a change that threatens this arrangement, so 夫の体調 (the husband's physical condition) is what the 介護支援専門員 (care manager) most needs to hear: it is the reason to review the care plan and add services. 優先される (is given priority) asks for the single most important item. Nothing in the case points to a problem with money, with cleaning or between the couple.",
+      "each": [
+        "Incorrect: The daughter says her parents will use services お金がかかっても (even if it costs money); no financial difficulty is shown.",
+        "Incorrect: The husband is doing the cleaning and no problem with the rooms is described; it is not the pressing change.",
+        "Correct: The husband's low back pain puts the housework, and so Ms. A's home life, at risk; the care plan may need changing.",
+        "Incorrect: Ms. A's feelings toward her husband are not mentioned in the case; nothing there needs to be shared first."
+      ],
+      "japan": "In 介護保険 (long-term care insurance), 訪問介護 (home help) is divided into 身体介護 (personal care) and 生活援助 (housework assistance: cleaning, laundry, cooking, shopping). The fee rules allow 生活援助 for a user who lives alone, or who lives with family when the family has difficulty doing the housework because of 障害、疾病等 (disability, illness and the like). So the health of a husband who lives with her is exactly what the 介護支援専門員 (care manager) needs to know in order to put such help into the 居宅サービス計画 (home care service plan). The husband, certified 要支援1, can also use 介護予防 (preventive care) services himself.",
+      "refs": [
+        {
+          "label": "厚生労働省 社保審介護給付費分科会 第142回 (平成29年7月5日) 参考資料1 訪問介護及び訪問入浴介護",
+          "url": "https://www.mhlw.go.jp/file/05-Shingikai-12601000-Seisakutoukatsukan-Sanjikanshitsu_Shakaihoshoutantou/0000170289.pdf"
+        }
+      ],
+      "check": {
+        "reviewed": false
+      }
+    },
+    {
+      "id": "115B093",
+      "subject": "zaitaku",
+      "en": {
+        "stem": "Ms. A said, \"Both of us are elderly, so I am worried about whether we will be able to evacuate when a disaster happens.\"\nWhich is appropriate as the visiting nurse's explanation to Ms. A?",
+        "options": [
+          "\"Please check the evacuation routes inside your home.\"",
+          "\"When a disaster occurs, the visiting nurse will guide you right away.\"",
+          "\"Let's check where the nearby evacuation shelter is after a disaster has occurred.\"",
+          "\"When a disaster occurs, please evacuate after your eldest daughter's family has come.\""
+        ]
+      },
+      "why": "Preparing for a 災害 (disaster) is done in ordinary times, and it starts with what the person can do herself. Checking the 避難経路 (evacuation route) inside the home, that is, that the corridor and entrance are clear and that furniture will not fall and block the way, is something an elderly couple can do now, and it answers her worry about whether they can 避難 (evacuate). The other options either promise help that cannot be guaranteed at the moment of a disaster or put off action until it has already happened.",
+      "each": [
+        "Correct: Checking and clearing the way out of the house beforehand is realistic preparation that an elderly couple can do themselves.",
+        "Incorrect: すぐに誘導します (will guide you at once) cannot be promised; the nurse may be elsewhere or affected herself, and roads may be cut.",
+        "Incorrect: The 避難所 (evacuation shelter) and the way to it must be checked before a disaster, not 発生してから (after it has occurred).",
+        "Incorrect: Waiting for the daughter's family, 15 minutes away on foot, delays evacuation; they may be unable to come at all."
+      ],
+      "japan": "Japanese disaster education speaks of 自助 (self-help), 共助 (mutual help among neighbours) and 公助 (public help); preparation begins with 自助. Under the 災害対策基本法 (Basic Act on Disaster Management), every municipality must keep a 避難行動要支援者名簿 (register of people who need help to evacuate; a duty since the 2013 amendment) and must make efforts to draw up a 個別避難計画 (individual evacuation plan) for each of them (since the 2021 amendment). An older couple with care needs can ask the municipality or the care manager about this. 避難所 (evacuation shelters) are designated by the municipality.",
+      "refs": [
+        {
+          "label": "防災情報のページ 避難行動要支援者の避難行動支援に関すること（避難行動要支援者名簿・個別避難計画）",
+          "url": "https://www.bousai.go.jp/taisaku/hisaisyagyousei/yoshiensha.html"
+        }
+      ],
+      "check": {
+        "reviewed": false
+      }
+    },
+    {
+      "id": "115B094",
+      "subject": "seijin",
+      "en": {
+        "stem": "Which test is the most useful for Mr. A's diagnosis?",
+        "options": [
+          "Abdominal MRI",
+          "Colonoscopy",
+          "Abdominal ultrasonography",
+          "Contrast-enhanced abdominal CT"
+        ]
+      },
+      "why": "便潜血 (fecal occult blood) 陽性 (positive) means there may be a bleeding lesion in the large bowel, such as colorectal cancer or a polyp. 大腸内視鏡検査 (colonoscopy) lets the doctor see the whole lining of the colon and rectum directly and take tissue for biopsy, so it both finds the lesion and confirms what it is. That is why it is the 精密検査 (detailed examination) after a positive screening test. 最も有用 (most useful) asks for this one test. CT, MRI and ultrasound come afterwards, mainly to see how far a cancer has spread.",
+      "each": [
+        "Incorrect: Abdominal MRI cannot show small mucosal lesions or provide tissue; it is used for staging, especially of rectal cancer.",
+        "Correct: Colonoscopy views the mucosa directly and allows biopsy, which gives a definite diagnosis.",
+        "Incorrect: Ultrasound examines the gas-filled bowel poorly; it is used to look for liver metastases and the like.",
+        "Incorrect: Contrast CT assesses spread to lymph nodes, liver and lungs once cancer is found; it cannot confirm a small mucosal lesion."
+      ],
+      "japan": "大腸がん検診 (colorectal cancer screening): the national guideline for cancer screening by municipalities sets it for people aged 40 and over, once a year, by 問診 (interview) and 便潜血検査 (fecal occult blood test, immunochemical method). Everyone judged 要精検 (detailed examination required) is to be told always to have the 精密検査; the guideline itself notes that fewer people go on to the detailed examination after colorectal screening than after other cancer screenings, which is exactly Mr. A's story. Many workplaces offer the same test with the annual 健康診断 (health checkup), as here.",
+      "refs": [
+        {
+          "label": "厚生労働省 がん予防重点健康教育及びがん検診実施のための指針",
+          "url": "https://www.mhlw.go.jp/content/10900000/001757420.pdf"
+        }
+      ],
+      "check": {
+        "reviewed": false
+      }
+    },
+    {
+      "id": "115B095",
+      "subject": "seijin",
+      "en": {
+        "stem": "It was decided that Mr. A would undergo a left hemicolectomy by the pneumoperitoneum method using a laparoscope. His wife, who had come with him for the admission, said, \"I was shocked to be told they will cut out as much as half of the bowel. I hear they will cut quite a lot; I wonder what kind of operation it will be.\"\nWhich is correct about Mr. A's operation?",
+        "options": [
+          "It is performed under local anesthesia.",
+          "The ascending colon side is resected.",
+          "An incision wound of about 20 cm is made.",
+          "Carbon dioxide is put into the abdominal cavity."
+        ]
+      },
+      "why": "気腹法 (pneumoperitoneum method) means inflating the 腹腔 (abdominal cavity) with gas to lift the abdominal wall and make room to see and work with the 腹腔鏡 (laparoscope). The gas is 二酸化炭素 (carbon dioxide): it does not support burning, so electrocautery can be used, and it dissolves easily in blood and is breathed out. 正しいのはどれか asks which statement is correct. The operation is done under general anesthesia through several small ports. 左半結腸切除術 (left hemicolectomy) removes the left half of the colon, not half of all the intestine as the wife fears.",
+      "each": [
+        "Incorrect: Pneumoperitoneum and bowel resection need 全身麻酔 (general anesthesia) with muscle relaxation and controlled ventilation, not 局所麻酔 (local anesthesia).",
+        "Incorrect: The 上行結腸 (ascending colon) is on the right and is removed in a right hemicolectomy; here the descending colon side is removed.",
+        "Incorrect: A long incision belongs to open surgery; laparoscopy leaves several small port wounds and one small cut for taking out the specimen.",
+        "Correct: In the pneumoperitoneum method carbon dioxide is blown into the abdominal cavity to create a working space."
+      ],
+      "check": {
+        "reviewed": false
+      }
+    },
+    {
+      "id": "115B096",
+      "subject": "seijin",
+      "en": {
+        "stem": "Mr. A had the operation as planned and his course was smooth. On postoperative day 4, Mr. A was eating a rice-gruel diet and said, \"Once I am discharged I want to get back to work soon. When I was admitted I was 176 cm tall and weighed 70 kg, but I have lost 2 kg since being admitted. What will happen after I am discharged?\" Blood tests showed red blood cells 5.10 million/μL, Hb 13.8 g/dL, Ht 40 %, white blood cells 8,200/μL, total protein 7.0 g/dL and albumin 5.1 g/dL.\nWhich is appropriate as an explanation to Mr. A?",
+        "options": [
+          "Anemia will progress.",
+          "Diarrhea will occur more easily.",
+          "It is necessary to lose weight.",
+          "Hypoglycemia will occur more easily after meals."
+        ]
+      },
+      "why": "The main work of the large bowel is to absorb water and form stool. After 左半結腸切除術 (left hemicolectomy) the colon is shorter, so stool arrives with more water in it: 下痢 (diarrhea) and frequent loose stools are common for a while, and he should know this before returning to work. The data rule out the rest. Hb 13.8 g/dL is not anemia. His BMI was about 22.6 on admission (70 divided by 1.76 squared) and is about 22 now, which is normal. 食後の低血糖 (hypoglycemia after meals) follows stomach surgery, not colon surgery.",
+      "each": [
+        "Incorrect: Hb and red cell count show no anemia, and colon resection does not impair iron or vitamin B12 absorption as gastrectomy does.",
+        "Correct: With less colon to absorb water, stools tend to be loose and frequent after discharge.",
+        "Incorrect: His BMI is about 22, within the normal range, and protein and albumin are good; losing weight is not needed.",
+        "Incorrect: Hypoglycemia after meals is late dumping syndrome, seen after gastrectomy; his stomach has not been operated on."
+      ],
+      "japan": "BMI in Japan: the 日本肥満学会 (Japan Society for the Study of Obesity) calls 18.5 to under 25 普通体重 (normal weight) and 25 or more 肥満 (obesity), a lower line than the WHO's 30. 粥食 (rice-gruel diet) is the usual step between liquids and ordinary rice in Japanese hospitals after bowel surgery: 流動食 (liquid diet), then gruels of increasing thickness such as 五分粥 and 全粥, then 常食 (regular diet).",
+      "check": {
+        "reviewed": false
+      }
+    },
+    {
+      "id": "115B097",
+      "subject": "seijin",
+      "en": {
+        "stem": "As a result of the examination, Basedow disease was suspected, and it was decided that she would have a thyroid radioisotope (¹²³I) uptake test.\nWhich is restricted in her meals before the test?",
+        "options": [
+          "Fruit",
+          "Meat",
+          "Seaweed",
+          "Green and yellow vegetables"
+        ]
+      },
+      "why": "The test gives a small amount of radioactive ヨウ素 (iodine), 123I, and measures how much of it the 甲状腺 (thyroid gland) takes up. The thyroid cannot tell iodine in food from the tracer: if the body is already full of iodine, less tracer is taken up and the result is falsely low. So iodine is restricted before the test, and the foods richest in iodine are 海藻類 (seaweeds). 制限する (to restrict) is the word to catch. In Basedow disease the uptake is high; in thyroiditis that merely leaks hormone it is low.",
+      "each": [
+        "Incorrect: 果物 (fruit) contains very little iodine and does not change the thyroid's uptake of the tracer.",
+        "Incorrect: 肉類 (meat) is not a significant source of iodine; it is not restricted for this test.",
+        "Correct: Seaweeds such as kelp are very rich in iodine, which blocks uptake of the radioactive iodine and falsifies the result.",
+        "Incorrect: 緑黄色野菜 (green and yellow vegetables) are low in iodine and are not restricted for this test."
+      ],
+      "japan": "Basedow病 (Basedow disease) is the usual Japanese name for what English-language textbooks call Graves disease. The Japanese diet is unusually rich in iodine because of seaweed: 昆布 (kelp), わかめ (wakame), ひじき (hijiki), のり (nori). Iodine also hides in 昆布だし (kelp stock), which is in miso soup, noodle broth and many seasonings, so patients are told to check stocks and processed foods as well. Other sources are povidone-iodine gargle (うがい薬), widely used in Japan, and iodinated contrast media. The hospital tells the patient how long before the test the restriction starts.",
+      "check": {
+        "reviewed": false
+      }
+    },
+    {
+      "id": "115B098",
+      "subject": "seijin",
+      "en": {
+        "stem": "Ms. A was diagnosed with Basedow disease and treatment with an antithyroid drug was started. Ms. A was given guidance so that she would understand the disease correctly and be able to manage her regular visits and her oral medication herself. Ms. A says, \"I understand that I need the medicine, but I am afraid of the side effects.\"\nWhich side effect (adverse event) requires seeing a doctor early?",
+        "options": [
+          "Thirst (dry mouth)",
+          "Hair loss",
+          "Fever",
+          "Itching of the skin"
+        ]
+      },
+      "why": "The dangerous adverse effect of 抗甲状腺薬 (antithyroid drugs) is 無顆粒球症 (agranulocytosis): neutrophils almost disappear and severe infection follows. Its first signs are 発熱 (fever) and sore throat, so a patient with fever must not assume it is a cold; she should be seen at once and have her white cells counted. 早めの受診が必要 (needs an early visit) points to the life-threatening effect, not the most common one. Itching and rash are frequent but usually mild and are managed with an antihistamine or a change of drug.",
+      "each": [
+        "Incorrect: 口渇 (thirst) is not a characteristic adverse effect of antithyroid drugs and does not signal danger.",
+        "Incorrect: 脱毛 (hair loss) can occur with thyroid disease or occasionally with the drug, but it is not an emergency.",
+        "Correct: Fever, often with sore throat, may be agranulocytosis; she should be seen promptly and have a blood test.",
+        "Incorrect: 皮膚の搔痒感 (itching of the skin) is a common, usually mild effect; she should report it, but it is not urgent."
+      ],
+      "japan": "The antithyroid drugs used in Japan are チアマゾール (thiamazole, MMI; brand name メルカゾール) and プロピルチオウラシル (propylthiouracil, PTU). For thiamazole the PMDA (Pharmaceuticals and Medical Devices Agency, Japan's drug regulator) asks that a blood test including the white cell differential be done, as a rule, every 2 weeks for at least the first 2 months, because about 65 percent of reported agranulocytosis appeared within 2 months of starting, and that patients be told to come at once if 咽頭痛 (sore throat), 発熱 (fever) or 倦怠感 (malaise) appears and to say that they are taking the drug.",
+      "refs": [
+        {
+          "label": "PMDAからの医薬品適正使用のお願い No.5 抗甲状腺剤チアマゾールによる無顆粒球症 (2011年12月、2025年7月更新)",
+          "url": "https://www.pmda.go.jp/files/000276310.pdf"
+        }
+      ],
+      "check": {
+        "reviewed": false
+      }
+    },
+    {
+      "id": "115B099",
+      "subject": "seijin",
+      "en": {
+        "stem": "At the outpatient visit 2 weeks later, Ms. A told of her feelings: \"The more I learn about Basedow disease, the more frightened I have become. They say the eyes can even bulge out. Lately my legs often cramp and I have not been able to play tennis either. I have got a job, but I wonder whether I will be able to work. I am also worried about whether I will be able to marry and become pregnant in the future.\"\nWhich is appropriate as the nurse's reply?",
+        "options": [
+          "\"You need to recuperate at home.\"",
+          "\"Your eyes will not bulge out.\"",
+          "\"Please avoid pregnancy and childbirth.\"",
+          "\"Once your symptoms settle down, you can exercise.\""
+        ]
+      },
+      "why": "Basedow disease is controlled with treatment, and once thyroid hormone is back in the normal range ordinary life returns too: study, work, sport, marriage and 妊娠 (pregnancy). While the hormone is high the heart is already overworked (her pulse was 132/min), so hard exercise is held back for now, not for good. 症状が落ちつけば運動できます (once the symptoms settle you can exercise) is accurate and gives her realistic hope. 眼が出る (the eyes bulge out) is her phrase for exophthalmos, which does occur in some patients and so cannot be flatly denied.",
+      "each": [
+        "Incorrect: 自宅療養 (recuperating at home) is not required; on medication she can study and work, avoiding overexertion until hormone levels normalise.",
+        "Incorrect: Exophthalmos does occur in some patients with Basedow disease; saying it will never happen is false reassurance.",
+        "Incorrect: Pregnancy and childbirth are possible once thyroid function is well controlled; the medication is reviewed when pregnancy is planned.",
+        "Correct: Exercise is limited only while thyroid hormone is high; it can be resumed once the condition is controlled."
+      ],
+      "japan": "Japanese textbooks teach the three classic signs of Basedow disease as メルゼブルグの三徴 (Merseburg triad): 甲状腺腫 (goiter), 眼球突出 (exophthalmos) and 頻脈 (tachycardia). 眼球突出 is the technical word for what Ms. A calls 眼が出る.",
+      "check": {
+        "reviewed": false
+      }
+    },
+    {
+      "id": "115B100",
+      "subject": "ronen",
+      "en": {
+        "stem": "On postoperative day 5, Ms. A has mild paralysis of the left upper limb but has become able to walk slowly within the ward with a walker. Once she starts walking, Ms. A gradually drifts over to the right. Also, she nearly bumps the walker into the wall on her left, and even when a nurse is on Ms. A's left she does not notice and is about to walk straight past.\nWhich can be considered as Ms. A's situation at this time?",
+        "options": [
+          "Worsening of osteoarthritis of the left knee",
+          "Unilateral spatial neglect (hemispatial neglect)",
+          "Hearing impairment",
+          "Visual field defect"
+        ]
+      },
+      "why": "半側空間無視 (unilateral spatial neglect) is a failure to attend to one side of space, usually the left after damage to the right cerebral hemisphere; the eyes themselves are not the problem. 無視 literally means ignoring. Ms. A hit the right side of her head and has left-sided weakness, so the lesion is on the right. Drifting to the right, nearly hitting things on the left, and 気が付かず (not noticing) a nurse on her left are its typical picture. A person with 視野障害 (visual field defect) alone usually knows one side is missing and turns the head to make up for it.",
+      "each": [
+        "Incorrect: A worse knee would cause pain and limping, not failure to notice a wall or a person on her left.",
+        "Correct: She ignores things on her left and drifts right, the typical picture of left-sided neglect from a right-hemisphere lesion.",
+        "Incorrect: 聴覚障害 (hearing impairment) would not make her veer to one side or nearly hit a wall in plain view.",
+        "Incorrect: With a visual field defect alone, patients usually notice the loss and compensate by turning the head; she shows no such awareness."
+      ],
+      "check": {
+        "reviewed": false
+      }
+    },
+    {
+      "id": "115B101",
+      "subject": "ronen",
+      "en": {
+        "stem": "Ms. A had been taking part actively in her daily rehabilitation, but she has come to lie on her bed more often after training. One day Ms. A said to the nurse, looking impatient and pressed, \"When my hand does not move the way I want it to, I get irritated. Little by little I am losing my motivation. But I think my husband is having a hard time with both work and housework, so I have to work hard at my rehabilitation, don't I.\"\nWhich is appropriate as the nurse's response to Ms. A at this time?",
+        "options": [
+          "\"Let's work harder at the training.\"",
+          "\"Let's try increasing the number of training sessions.\"",
+          "\"Let's go on with the training slowly.\"",
+          "\"Let's have your family help with the training.\""
+        ]
+      },
+      "why": "Ms. A is tired after training, she is 焦った (impatient, feeling pressed) because her hand is not recovering as fast as she wants, and her motivation is falling; yet she drives herself on out of concern for her husband. The fitting response takes the pressure off: ゆっくり (slowly, without hurrying) tells her that recovery takes time and that her own pace is acceptable. 頑張る (to try hard, to push oneself) is the key word in what she says. Urging someone who is already straining to push harder deepens the fatigue and the sense of failure.",
+      "each": [
+        "Incorrect: もっと頑張りましょう (let's try harder) adds pressure to someone already exhausted and irritated, and ignores what she has just said.",
+        "Incorrect: More sessions would add to her fatigue; she already needs to lie down after training.",
+        "Correct: Accepting her pace eases the impatience, protects her motivation and lets rehabilitation continue.",
+        "Incorrect: She is already worried about her husband's load; asking the family to help with training would add to her guilt."
+      ],
+      "japan": "頑張って and 頑張りましょう are the everyday Japanese words of encouragement, and a nurse new to Japan will hear and want to use them constantly. Japanese nursing education teaches caution with them: to a patient who is depressed, exhausted or already doing all she can, they can sound like a demand for more effort. In exam questions like this one, an option that simply urges such a patient to 頑張る is usually a wrong one.",
+      "check": {
+        "reviewed": false
+      }
+    },
+    {
+      "id": "115B102",
+      "subject": "ronen",
+      "en": {
+        "stem": "Ms. A's symptoms improved, so it was decided that she would be discharged home. Ms. A walks within the ward with a T-cane, and around her bed she walks holding on to the bed rails or putting a hand on the bedside cabinet. Ms. A says, \"I can finally go home, so I want to do my best at the housework.\" Ms. A's husband asked the nurse, \"So that she does not fall inside the house again, I would like you to tell me if there is anything I can do.\"\nWhich are appropriate as suggestions to Ms. A's husband? Choose two.",
+        "options": [
+          "Lay a thick mat in the kitchen.",
+          "Install footlights in the corridor.",
+          "Fix the furniture in the rooms in place.",
+          "Prepare slippers for indoor use.",
+          "Buy a wheelchair for indoor use."
+        ]
+      },
+      "why": "Ms. A fell in the 廊下 (corridor) at home, and indoors she moves by putting a hand on walls and furniture, which is called 伝い歩き (walking while holding on to things); she does the same now with the bed rails and bedside cabinet. Two measures follow directly. A 足元灯 (footlight, a low night light) lets her see the corridor floor in the dark. Furniture she leans on must not slide or tip, so 家具を固定する (fix the furniture in place). 2つ選べ means choose two. The other options add something to trip or slip on, or take away walking she can do.",
+      "each": [
+        "Incorrect: A thick mat makes an edge to catch her toes or cane on and may slide; floors should be flat and clear.",
+        "Correct: A footlight shows the corridor floor at night, for example on the way to the toilet, and helps prevent trips.",
+        "Correct: She steadies herself on furniture as she walks; once fixed, it cannot slide or tip under her hand.",
+        "Incorrect: スリッパ (slippers) have no heel and slip off or catch easily; footwear that covers the heel is safer.",
+        "Incorrect: She can walk with a cane; a wheelchair indoors is unnecessary and would reduce her activity and weaken her legs."
+      ],
+      "japan": "In Japanese homes shoes come off at the 玄関 (entrance) and many people wear スリッパ (backless slippers) indoors, which is why they appear as an option. At 68 Ms. A is a 第1号被保険者 (Category 1 insured person, aged 65 and over) of 介護保険 (long-term care insurance): if she is certified as needing support or care, the insurance covers 住宅改修 (home modification) such as 手すりの取付け (fitting handrails) and 段差の解消 (removing steps) up to a lifetime limit of 200,000 yen of costs, of which it pays 90 percent in principle. Applications are made to the municipality before the work, usually through the care manager.",
+      "refs": [
+        {
+          "label": "厚生労働省 介護保険における住宅改修",
+          "url": "https://www.mhlw.go.jp/content/12300000/001016043.pdf"
+        }
+      ],
+      "check": {
+        "reviewed": false
+      }
+    },
+    {
+      "id": "115B103",
+      "subject": "ronen",
+      "en": {
+        "stem": "Ms. A came to say to the nurse again and again, \"I want to die in my own way.\"\nWhich is the most appropriate thing for the nurse to say?",
+        "options": [
+          "\"Ms. A, you can still keep going.\"",
+          "\"I will be at your side as much as I can.\"",
+          "\"Please tell me what you would like to do, Ms. A.\"",
+          "\"If you say things like that, your family will be sad.\""
+        ]
+      },
+      "why": "私らしく (in my own way, like myself) means something different for each person, and Ms. A keeps repeating it: there is something she wants understood. The nurse cannot support her wishes without knowing them, so the first step is an open question that invites her to put them into words: どうしたいか教えてください (please tell me what you want to do). This is the heart of advance care planning: the person's own wishes are the basis, and they are asked about repeatedly because they can change. 最も適切 (most appropriate) warns that another option is kind but is not the best one.",
+      "each": [
+        "Incorrect: まだまだ頑張れます (you can still keep going) denies her acceptance of death and closes the conversation.",
+        "Incorrect: Staying near her is kind, but it assumes what she wants without asking what 私らしく means to her.",
+        "Correct: An open question lets her say what dying in her own way means, so that care can follow her wishes.",
+        "Incorrect: Telling her the family will be sad blames her for speaking and silences her feelings."
+      ],
+      "japan": "介護老人福祉施設 is the long-term care insurance name for a 特別養護老人ホーム (special nursing home, 特養 for short): a place to live for older people who need care; since 2015 new residents are in principle at 要介護3 (care level 3) or higher. Dying there under the facility's care is called 看取り (end-of-life care, literally watching over a person to the end) and is paid for in the fee schedule as 看取り介護加算. The ministry's guideline 人生の最終段階における医療・ケアの決定プロセスに関するガイドライン (guideline on the decision-making process for medical and other care in the final stage of life, revised 2018) makes the person's own decision the basis and asks for repeated talks with family and the care team. The ministry gave this process, ACP, the nickname 人生会議 (life conference).",
+      "refs": [
+        {
+          "label": "厚生労働省 人生の最終段階における医療・ケアの決定プロセスに関するガイドライン 解説編 (平成30年3月改訂)",
+          "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10800000-Iseikyoku/0000197722.pdf"
+        },
+        {
+          "label": "厚生労働省「人生会議」してみませんか",
+          "url": "https://www.mhlw.go.jp/stf/newpage_02783.html"
+        },
+        {
+          "label": "厚生労働省 社保審介護給付費分科会 第221回 (令和5年8月7日) 資料1 介護老人福祉施設",
+          "url": "https://www.mhlw.go.jp/content/12300000/001131787.pdf"
+        }
+      ],
+      "check": {
+        "reviewed": false
+      }
+    },
+    {
+      "id": "115B104",
+      "subject": "ronen",
+      "en": {
+        "stem": "Ms. A became almost unable to eat, and her urine output also decreased. Her spontaneous movements decreased as well, and she became somnolent. The family, surprised at the change in Ms. A's condition, said to the nurse, \"Is she suffering? We do not know whether it is all right for us to be at her side.\"\nWhich is appropriate as the nurse's explanation to Ms. A's family?",
+        "options": [
+          "\"She does not feel anything any more.\"",
+          "\"I will tell you about the course from now on.\"",
+          "\"Her condition is unstable, so the care will be done by the staff.\"",
+          "\"From now on, the family must not take their eyes off her.\""
+        ]
+      },
+      "why": "The family are frightened because they do not know what the changes mean or what comes next. Eating almost nothing, less urine, less movement and 傾眠 (somnolence, drowsiness) are the expected course of 老衰 (senility, dying of old age), not signs of suffering. Explaining これからの経過 (the course from now on), that is, what changes to expect and what they mean, answers both of their questions, lets them prepare, and makes it possible for them to stay with her and take part in her care. Supporting the family in this way is part of 看取り (end-of-life care).",
+      "each": [
+        "Incorrect: Saying she feels nothing is unfounded and dismissive; hearing is thought to remain late, and families are encouraged to speak to her.",
+        "Correct: Knowing what to expect eases the family's fear and helps them decide how to spend the remaining time with her.",
+        "Incorrect: This shuts the family out; they may stay, touch her and join in simple care if they wish.",
+        "Incorrect: Ordering them never to look away loads them with duty and guilt; observing her condition is the staff's work."
+      ],
+      "japan": "老衰 (senility, death from old age without another disease to name) is written on death certificates in Japan and is counted as a cause of death. In the 2024 人口動態統計 (vital statistics, final figures) it ranked third, after 悪性新生物 (malignant neoplasms) and 心疾患 (heart disease). The order of the leading causes of death is a regular exam topic.",
+      "refs": [
+        {
+          "label": "厚生労働省 令和6年(2024)人口動態統計(確定数)の概況",
+          "url": "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/kakutei24/dl/15_gaikyouR06.pdf"
+        }
+      ],
+      "check": {
+        "reviewed": false
+      }
+    },
+    {
+      "id": "115B105",
+      "subject": "ronen",
+      "en": {
+        "stem": "Ms. A fell into a deep coma, and coldness of the limbs, cyanosis, wheezing (noisy breathing) and mandibular breathing appeared. The doctor explained to the family that the time of Ms. A's death was near.\nWhich is the most appropriate response by the nurse?",
+        "options": [
+          "Give a foot bath.",
+          "Perform suctioning of the oral cavity.",
+          "Prepare for cardiopulmonary resuscitation.",
+          "Arrange her room so that she can spend the time with her family."
+        ]
+      },
+      "why": "下顎呼吸 (mandibular breathing, the jaw dropping with each breath), 四肢の冷感 (cold limbs), cyanosis and 喘鳴 (noisy, rattling breathing) in a deep coma mean that death is very close. Ms. A and her family chose 看取り (end-of-life care) in the facility without life-prolonging measures, so the nurse's task now is to protect the farewell: a quiet, private room where the family can sit close, touch her and talk to her. 最も適切 (most appropriate) asks for the priority. Procedures that cannot change the course and may disturb her are set aside.",
+      "each": [
+        "Incorrect: 足浴 (foot bath) will not restore her circulation now, and handling her for it disturbs the last hours with her family.",
+        "Incorrect: The rattle comes from secretions deep in the throat and airway; 口腔内吸引 (oral suction) rarely clears it and causes distress.",
+        "Incorrect: 心肺蘇生 (cardiopulmonary resuscitation) goes against her wish and the family's agreement to have no life-prolonging measures.",
+        "Correct: A calm, private space lets the family be with her at the moment of death, as she wished."
+      ],
+      "japan": "The rattling breath of the last hours is called 死前喘鳴 (death rattle) in Japanese palliative care. In Japan death is confirmed and the 死亡診断書 (death certificate) written by a physician. A 介護老人福祉施設 (special nursing home) is a place to live, not a hospital: its doctor, the 配置医師 (facility physician), is usually not on site at all hours and is called when death is near or has occurred. This is why the family's agreement and the plan for the last hours are settled in advance.",
+      "check": {
+        "reviewed": false
+      }
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "115B091s",
+      "en": "Ms. A (78 years old, female, care level 1) lives with her husband (82 years old, support level 1), just the two of them. She has been diagnosed with hypertension and heart failure and takes an antihypertensive drug and a diuretic by mouth; in daily life she has no symptoms of dyspnea. She uses home-visit nursing once a week to manage her condition. Ms. A said, \"Lately, when I go shopping I get tired right away, and I cannot buy heavy things,\" and wished for a home care worker (home helper) to accompany her when she goes shopping. In response to Ms. A's wish a service providers' meeting (care conference) was held, and the home care agency asked the visiting nurse, \"Is there anything we should be careful about when accompanying her shopping?\""
+    },
+    {
+      "id": "115B094s",
+      "en": "Mr. A (55 years old, male) had a positive fecal occult blood test at his company's health checkup. Because there were no abnormalities in the other test items, he did not have a detailed examination. Six months later, at his wife's strong urging, he visited a hospital and said, \"There was no change in my physical condition, so I was putting work first. I have to have a lot of tests, don't I.\" Mr. A has no past medical history worth special mention."
+    },
+    {
+      "id": "115B097s",
+      "en": "Ms. A (21 years old, female, university student) had been aware of tiring easily since about half a year ago. After that, shortness of breath and palpitations came to appear even at rest, and for the past month she has been staying away from the tennis club she belongs to. Since a few days ago her hands have begun to tremble, and this has started to interfere with her studies as well. She is aware that she sweats frequently, and after her mother pointed out, \"Your neck is swollen,\" she came to be examined. At the time of the visit she was 160 cm tall and weighed 44 kg, a decrease of 6 kg from half a year before. Her body temperature was 37.5°C, respiratory rate 22/min, pulse 132/min and blood pressure 152/70 mmHg."
+    },
+    {
+      "id": "115B100s",
+      "en": "Ms. A (68 years old, female, office clerk) lives as a household of three with her husband (74 years old, head of an office) and her son (39 years old, company employee).\nHistory of present illness: Two months ago she fell in the corridor at home and hit the right side of her forehead against the wall, but simply waited to see how things went. From 3 weeks ago she had a mild headache, and symptoms appeared such as a feeling of weakness in the left upper and lower limbs and difficulty getting words out. She visited her regular hospital, was diagnosed with chronic subdural hematoma, was admitted and underwent burr-hole drainage.\nPast history: Since the age of 48 she had been taking analgesics for osteoarthritis of the left knee and had been instructed by her doctor to control her weight.\nSince the age of 58 she had been on oral medication for hypertension and dyslipidemia.\nLife history: Before admission she was independent in activities of daily living (ADL); because of pain in the left knee joint she moved about indoors by putting a hand on walls and furniture, and used a T-cane when going out. She helped at her husband's office while doing the housework.\nPhysical findings: Height 154 cm, weight 72 kg."
+    },
+    {
+      "id": "115B103s",
+      "en": "Ms. A (102 years old, female), after losing her husband, has been living in a long-term care welfare facility for the elderly (special nursing home), and her son and his wife come to visit her often. A femoral fracture from a fall led to her becoming bedridden, and her food intake fell. Ms. A told the nurse her own feelings: \"I want to meet my end here.\" The nurse confirmed that Ms. A does not wish for life-prolonging measures such as intravenous drips or oxygen inhalation. The doctor told the family that, because Ms. A's condition is senility (the natural decline of old age), the prospect of recovery is low, and the family also agreed to end-of-life care in the facility without life-prolonging measures."
+    }
+  ]
+}

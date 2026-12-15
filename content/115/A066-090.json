@@ -1,0 +1,591 @@
+{
+  "questions": [
+    {
+      "id": "115A066",
+      "subject": "bosei",
+      "en": {
+        "stem": "Which is an appropriate explanation to a mother who wishes to breastfeed?",
+        "options": [
+          "\"It is all right for you, the mother, to drink alcohol.\"",
+          "\"It is better for the baby to get tanned by the sun.\"",
+          "\"You, the mother, should eat a lot of natto.\"",
+          "\"It is all right for you, the mother, to drink 6 or more cups of coffee a day.\""
+        ]
+      },
+      "why": "Breast milk contains little vitamin K, so a breastfed baby is at risk of bleeding from vitamin K deficiency. When the mother eats foods rich in vitamin K, such as 納豆 (natto, fermented soybeans) and green leafy vegetables, the vitamin K content of her milk rises, so she is encouraged to eat them. 母乳栄養 (breastfeeding) is the theme; 摂取 (intake) here means eating. Alcohol and caffeine pass into the milk, and 日焼け (sunburn, tanning) harms an infant's skin.",
+      "each": [
+        "Incorrect: Alcohol passes into breast milk and can affect the baby; a breastfeeding mother is advised not to drink (飲酒, drinking alcohol).",
+        "Incorrect: 日焼け (sunburn, tanning) damages an infant's thin skin; strong sun is to be avoided, not sought.",
+        "Correct: 納豆 is rich in vitamin K; eating it raises the vitamin K content of breast milk and helps prevent deficiency bleeding in the baby.",
+        "Incorrect: Caffeine passes into the milk. The guidance quoted by the ministry is about 2 mugs of coffee a day at most; 6 or more is far too much."
+      ],
+      "japan": "納豆 (natto) is fermented soybeans, an everyday Japanese food and one of the richest sources of vitamin K. The Japan Pediatric Society's guideline on vitamin K deficiency bleeding says that mothers who breastfeed should be encouraged to eat vitamin K-rich foods such as natto and green leafy vegetables; babies in Japan are also given ビタミンK2シロップ (vitamin K2 syrup) by mouth after birth. On caffeine, the ministry's page quotes Health Canada: at most 300 mg a day, about 2 mugs of coffee, for pregnant and breastfeeding women.",
+      "refs": [
+        { "label": "日本小児科学会 新生児・乳児ビタミンK欠乏性出血症に対するビタミンK製剤投与の改訂ガイドライン（修正版） (Minds)", "url": "https://minds.jcqhc.or.jp/common/summary/pdf/c00105.pdf" },
+        { "label": "厚生労働省 食品に含まれるカフェインの過剰摂取についてQ&A", "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000170477.html" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A067",
+      "subject": "seishin",
+      "en": {
+        "stem": "For stress at work, which is emotion-focused stress coping as proposed by Lazarus, R. S.?",
+        "options": [
+          "Reading a favorite manga.",
+          "Studying with a book that is useful for the work.",
+          "Going to work even on days off and finishing the work.",
+          "Practicing a presentation with a colleague."
+        ]
+      },
+      "why": "Lazarus divided coping into two types. 問題焦点型 (problem-focused) coping acts on the cause of the stress itself. 情動焦点型 (emotion-focused) coping leaves the cause as it is and eases the unpleasant feelings it produces, for example by distraction or relaxation. Reading a favorite manga does nothing about the work, but it changes the mood, so it is emotion-focused. The other three options all act directly on the job, which is the stressor. ストレスコーピング means stress coping.",
+      "each": [
+        "Correct: Reading manga for pleasure soothes the feelings and does not change the work problem: 情動焦点型 (emotion-focused) coping.",
+        "Incorrect: Studying to gain knowledge for the job tackles the cause of the stress: 問題焦点型 (problem-focused) coping.",
+        "Incorrect: Working on days off to finish the task removes the stressor itself: problem-focused coping.",
+        "Incorrect: Practicing the presentation with a colleague prepares for the stressful task: problem-focused coping."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A068",
+      "subject": "seishin",
+      "en": {
+        "stem": "A was affected by a major earthquake and witnessed many injured people and people who had died. One month later, A told a nurse who was making the rounds of the evacuation shelter of feeling sorry for being the only one to have survived.\nWhich is an appropriate thing to say to A?",
+        "options": [
+          "\"You are fortunate to have survived, A.\"",
+          "\"Feeling that way is a normal reaction.\"",
+          "\"It is better to forget unpleasant things quickly.\"",
+          "\"You have to try hard and get over this.\""
+        ]
+      },
+      "why": "Feeling 申し訳ない (sorry, guilty) for being the only one who 生き残って (survived) is survivor's guilt, a common stress reaction after a disaster in which others died. It is a normal reaction to an abnormal event, so the nurse accepts the feeling and tells A that it is 正常な反応 (a normal reaction); this eases self-blame. 声かけ means what one says to a person. Denying the feeling, telling A to forget, or urging A to try harder only adds to the burden.",
+      "each": [
+        "Incorrect: Telling A that surviving is good fortune denies the guilt A feels and may deepen it.",
+        "Correct: Survivor's guilt is a normal reaction after a disaster; saying so accepts A's feeling and reduces self-blame.",
+        "Incorrect: Urging A to forget dismisses the experience; such memories cannot be forgotten at will, and A may stop talking.",
+        "Incorrect: 頑張って (try hard) presses a person who is already struggling; such encouragement is avoided in psychological support after a disaster."
+      ],
+      "japan": "避難所 (evacuation shelter): after a disaster, municipalities open shelters in schools and public halls, and nurses and public health nurses visit them in rounds (巡回) to check physical and mental health. 被災 means being struck by a disaster.",
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A069",
+      "subject": "seishin",
+      "en": {
+        "stem": "Among the therapeutic factors of group psychotherapy of Yalom, I. D., which is the explanation of universality?",
+        "options": [
+          "One can obtain information and advice that one did not know until now.",
+          "One can think about human life and death, and the meaning of living.",
+          "Other people's recovery and growth become hope for one's own recovery and growth.",
+          "One realizes that the problem one has is not a problem that only oneself has."
+        ]
+      },
+      "why": "Yalom listed the therapeutic factors that work in 集団精神療法 (group psychotherapy). 普遍性 (universality) is the relief of finding that other members have the same kind of trouble: the problem is not 自分だけ (only mine). The other options describe different factors on Yalom's list: imparting information, existential factors, and instillation of hope. 治療的因子 means therapeutic factors. Learn each factor's Japanese name with a one-line meaning, because the exam asks them in this form.",
+      "each": [
+        "Incorrect: This is 情報の伝達 (imparting information): members and the therapist give information and advice.",
+        "Incorrect: This is 実存的因子 (existential factors): facing life, death and the meaning of one's own existence.",
+        "Incorrect: This is 希望をもたらすこと (instillation of hope): seeing others recover gives hope for oneself.",
+        "Correct: 普遍性 (universality): learning that others share one's problem, which relieves the sense of being alone."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A070",
+      "subject": "togo",
+      "en": {
+        "stem": "A day-shift nurse who is in charge of four pediatric inpatients received nurse calls one after another from the mothers who are staying with the patients.\nWhich has high priority for a visit to the room?",
+        "options": [
+          "A 3-year-old with gastroenteritis; vomited while being held by the mother.",
+          "A 7-year-old undergoing chemotherapy; the insertion site of the intravenous drip infusion has swollen.",
+          "A 2-year-old with acute pneumonia; the intravenous drip infusion of an antibacterial drug has finished.",
+          "A 1-year-old after surgery for inguinal hernia; the indwelling intravenous needle, which was heparin-locked, has come out, but there is no bleeding."
+        ]
+      },
+      "why": "Swelling at the 刺入部 (insertion site) of a drip during 化学療法 (chemotherapy) suggests 血管外漏出 (extravasation) of an anticancer drug. Some of these drugs destroy tissue, and the damage grows with every minute the drip runs, so the nurse goes there first, stops the infusion and reports. 優先順位が高い means has high priority. The other three are not dangerous for the moment: an expected symptom with the mother holding the child, a finished infusion, and a needle that came out without bleeding.",
+      "each": [
+        "Incorrect: Vomiting is an expected symptom of gastroenteritis and the mother is holding the child; see soon, but after the chemotherapy patient.",
+        "Correct: Possible leakage of an anticancer drug outside the vein can cause tissue necrosis; the infusion must be stopped at once.",
+        "Incorrect: A finished antibiotic drip needs to be changed or locked, but a short wait does little harm.",
+        "Incorrect: The line was locked, not infusing, and there is no bleeding; check the site and reinsertion later."
+      ],
+      "japan": "In Japanese pediatric wards a parent, most often the mother, commonly stays at the child's bedside (付き添い); that is why the calls come from mothers. ナースコール is the nurse call button and 日勤 is the day shift.",
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A071",
+      "subject": "togo",
+      "en": {
+        "stem": "Which is correct about shift work of nursing staff?",
+        "options": [
+          "The circadian rhythm is maintained.",
+          "The effect on mental health is small.",
+          "More facilities adopt the three-shift system than the two-shift system.",
+          "A nap during the night shift in the two-shift system is recommended."
+        ]
+      },
+      "why": "Night work goes against the body clock, so 交代勤務 (shift work) disturbs the サーカディアンリズム (circadian rhythm) and raises the risk of sleep problems, fatigue, errors and depression. To reduce this, the Japanese Nursing Association's guideline on night and shift work sets as a standard that a continuous 仮眠 (nap) time be scheduled in the middle of the night shift; this matters most in the long night shift of the 2交代制 (two-shift system). 推奨 means recommended. Today the two-shift system is the more common one.",
+      "each": [
+        "Incorrect: Working at night and sleeping by day disturbs the circadian rhythm; it is not maintained.",
+        "Incorrect: Shift work affects mental health considerably; sleep disorder, chronic fatigue and depressive symptoms are known risks.",
+        "Incorrect: The reverse is true: the two-shift system is now used by more hospitals than the three-shift system.",
+        "Correct: A nap during the night shift reduces sleepiness and fatigue; the Japanese Nursing Association's guideline calls for scheduled nap time."
+      ],
+      "japan": "2交代制 (two-shift system): a day shift and one long night shift, often 16 hours or more. 3交代制 (three-shift system): 日勤 (day), 準夜勤 (evening) and 深夜勤 (late night) shifts of about 8 hours each. The 日本看護協会 (Japanese Nursing Association) published 看護職の夜勤・交代制勤務に関するガイドライン in 2013 with 11 standards for making rosters; standard 7 is to set a continuous nap time in the middle of the night shift. In the association's 2024 hospital survey, as quoted in a ministry committee paper, 76.9% of hospitals used a two-shift system with night shifts of 16 hours or more.",
+      "refs": [
+        { "label": "日本看護協会 看護職の夜勤・交代制勤務に関するガイドライン (2013)", "url": "https://www.nurse.or.jp/nursing/home/publication/pdf/guideline/yakin_guideline.pdf" },
+        { "label": "厚生労働省 第5回 2040年に向けた看護職員の養成・確保の在り方に関する検討会 資料3 (日本看護協会 2024年 病院看護実態調査を引用)", "url": "https://www.mhlw.go.jp/content/10800000/001749053.pdf" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A072",
+      "subject": "togo",
+      "en": {
+        "stem": "Which is correct about the Disaster Relief Act?",
+        "options": [
+          "There is payment of a disaster disability condolence grant.",
+          "Midwifery is not included in the types of relief.",
+          "The national government bears the full cost required for relief.",
+          "Its purpose is the protection of persons who have suffered or are likely to suffer a disaster, and the preservation of social order."
+        ]
+      },
+      "why": "Article 1 of the 災害救助法 (Disaster Relief Act) states its purpose in almost the words of option 4: to give necessary emergency relief and so secure the 保護 (protection) of persons harmed or likely to be harmed by a disaster and the 社会の秩序の保全 (preservation of social order). The Act's list of relief includes 医療及び助産 (medical care and midwifery). The prefecture pays the cost and the national treasury bears a share. The disability grant of option 1 comes from a different law.",
+      "each": [
+        "Incorrect: 災害障害見舞金 (disaster disability condolence grant) is paid under 災害弔慰金の支給等に関する法律, a separate act, not the Disaster Relief Act.",
+        "Incorrect: The types of relief listed in the Act include 医療及び助産 (medical care and midwifery).",
+        "Incorrect: The prefecture pays the cost of relief; the national treasury bears a share that depends on the size of the cost, not all of it.",
+        "Correct: This is the purpose written in Article 1: protection of affected persons and preservation of social order."
+      ],
+      "japan": "災害救助法 (Disaster Relief Act, 1947): when a disaster of a set scale occurs, the 都道府県知事 (prefectural governor) carries out relief: shelters and temporary housing, food and drinking water, clothing and bedding, medical care and midwifery, rescue, welfare services, emergency house repair, school supplies, burial and others. Cost: the prefecture pays; when the cost reaches a set amount the 国庫 (national treasury) bears 50 percent, rising to 80 and 90 percent for the parts of the cost above set proportions of the prefecture's tax revenue. 災害弔慰金の支給等に関する法律 (the act on payment of disaster condolence grants) is about money paid by municipalities: 災害弔慰金 to bereaved families and 災害障害見舞金 to persons left with a severe disability.",
+      "refs": [
+        { "label": "e-Gov 法令検索 災害救助法", "url": "https://laws.e-gov.go.jp/law/322AC0000000118" },
+        { "label": "e-Gov 法令検索 災害弔慰金の支給等に関する法律", "url": "https://laws.e-gov.go.jp/law/348AC0100000082" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A073",
+      "subject": "togo",
+      "en": {
+        "stem": "A (a foreign national), who is hospitalized in a four-bed room, is scheduled for surgery in 3 days. A prays in the hospital room every day, 3 times a day at fixed times. When the nurse visited the room, B, who is in the same room, consulted the nurse, saying, \"The voice of the prayers bothers me and I cannot rest well.\"\nWhich is an appropriate response by the nurse?",
+        "options": [
+          "Recommend that B move to a private room with a charge.",
+          "Explain to A that the prayers should be done on the day of surgery.",
+          "Conduct a questionnaire survey on the environment of the hospital room with all the roommates.",
+          "Prepare a place for prayer for A, separate from the hospital room."
+        ]
+      },
+      "why": "Prayer at fixed times is part of A's religion and culture, and the nurse respects it; B also has a right to rest in a shared room. The response that protects both is to offer A another place to pray, 病室とは別に (apart from the hospital room). 外国籍 means of foreign nationality and お祈り means prayer. Moving B at B's own cost or limiting A's prayer puts the burden on one patient, and a questionnaire does not solve the problem in front of the nurse.",
+      "each": [
+        "Incorrect: B has done nothing wrong; a 有料個室 (private room with an extra charge) would put a cost on B.",
+        "Incorrect: Limiting prayer to the day of surgery ignores A's religious practice, which is a daily need.",
+        "Incorrect: A questionnaire to all roommates delays the answer to B's complaint and may single A out.",
+        "Correct: A separate place lets A keep praying and lets B rest; both patients' needs are respected."
+      ],
+      "japan": "有料個室: in Japanese hospitals a patient who chooses a private room pays an extra daily charge (差額ベッド代) that health insurance does not cover, so it is not something to press on a patient to settle a problem between roommates. 4人部屋 is a shared room with four beds.",
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A074",
+      "subject": "jintai",
+      "en": {
+        "stem": "Which hormone has its receptor inside the cell?",
+        "options": [
+          "Insulin",
+          "Adrenaline",
+          "Oxytocin",
+          "Prolactin",
+          "Testosterone"
+        ]
+      },
+      "why": "Where the 受容体 (receptor) sits depends on whether the hormone can cross the cell membrane. Fat-soluble hormones, that is steroid hormones and thyroid hormone, pass through the membrane and bind receptors 細胞内 (inside the cell), in the cytoplasm or the nucleus, and change gene expression. テストステロン (testosterone) is a steroid hormone. Water-soluble hormones, the peptides and catecholamines, cannot cross the membrane and bind receptors on its surface. ホルモン means hormone.",
+      "each": [
+        "Incorrect: Insulin is a peptide hormone; its receptor is on the cell membrane.",
+        "Incorrect: Adrenaline is a catecholamine; it binds adrenergic receptors on the cell membrane.",
+        "Incorrect: Oxytocin is a peptide hormone of the posterior pituitary; its receptor is on the cell membrane.",
+        "Incorrect: Prolactin is a protein hormone of the anterior pituitary; its receptor is on the cell membrane.",
+        "Correct: Testosterone is a steroid hormone; it crosses the membrane and binds a receptor inside the cell."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A075",
+      "subject": "jintai",
+      "en": {
+        "stem": "Which is correct about body fluids?",
+        "options": [
+          "Plasma is intracellular fluid.",
+          "Interstitial fluid is extracellular fluid.",
+          "Lymph is intracellular fluid.",
+          "Body fluid is 30% of body weight.",
+          "There is more extracellular fluid than intracellular fluid."
+        ]
+      },
+      "why": "体液 (body fluid) is about 60% of an adult's body weight: about 40% is 細胞内液 (intracellular fluid) and about 20% is 細胞外液 (extracellular fluid). Extracellular fluid is everything outside the cells: 間質液 (interstitial fluid) between the cells, 血漿 (plasma) in the blood vessels, and lymph. So interstitial fluid is extracellular fluid, and intracellular fluid is the larger part, about twice the extracellular fluid.",
+      "each": [
+        "Incorrect: Plasma is the liquid part of blood, outside the cells: extracellular fluid.",
+        "Correct: Interstitial fluid fills the spaces between cells and is the largest part of the extracellular fluid.",
+        "Incorrect: Lymph is interstitial fluid that has entered the lymph vessels: extracellular fluid.",
+        "Incorrect: Body fluid is about 60% of body weight in an adult, not 30%.",
+        "Incorrect: Intracellular fluid, about 40% of body weight, is about twice the extracellular fluid, about 20%."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A076",
+      "subject": "jintai",
+      "en": {
+        "stem": "Which part of the kidney does vasopressin act on?",
+        "options": [
+          "Glomerulus",
+          "Collecting duct",
+          "Distal tubule",
+          "Proximal tubule",
+          "Loop of Henle"
+        ]
+      },
+      "why": "バソプレシン (vasopressin, the antidiuretic hormone) is released from the posterior pituitary when plasma osmolality rises or blood volume falls. It acts on the 集合管 (collecting duct): it binds its receptors there, water channels move to the cell surface, and more water is reabsorbed, so the urine becomes concentrated and smaller in volume. 腎臓 means kidney, 作用する means acts on, and 部位 means site.",
+      "each": [
+        "Incorrect: The 糸球体 (glomerulus) filters the blood; vasopressin's water-saving action is not here.",
+        "Correct: Vasopressin makes the collecting duct permeable to water, so water is reabsorbed and urine is concentrated.",
+        "Incorrect: The 遠位尿細管 (distal tubule) is better known for aldosterone and sodium reabsorption; vasopressin's main site is the collecting duct.",
+        "Incorrect: The 近位尿細管 (proximal tubule) reabsorbs most of the filtered water, glucose and amino acids without control by vasopressin.",
+        "Incorrect: The loop of Henle builds the concentration gradient of the medulla; loop diuretics act here, not vasopressin."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A077",
+      "subject": "shippei",
+      "en": {
+        "stem": "Which movement of the lumbar region improves intermittent claudication due to lumbar spinal canal stenosis?",
+        "options": [
+          "Backward bending",
+          "Forward bending",
+          "Left rotation",
+          "Left lateral bending",
+          "Right lateral bending"
+        ]
+      },
+      "why": "In 腰部脊柱管狭窄症 (lumbar spinal canal stenosis) the canal is narrow and presses on the nerves. Standing or walking upright extends the lumbar spine, which narrows the canal further, and leg pain or numbness stops the walk: this is 間欠性跛行 (intermittent claudication). 前屈 (forward bending) widens the canal and takes the pressure off, so the symptoms ease when the patient bends forward or sits down to rest. 後屈 (backward bending) makes them worse.",
+      "each": [
+        "Incorrect: 後屈 (bending backward, extension) narrows the spinal canal further and brings on or worsens the symptoms.",
+        "Correct: 前屈 (bending forward, flexion) widens the canal and relieves the pressure on the nerves.",
+        "Incorrect: 左回旋 (rotation to the left) does not widen the canal and is not the relieving posture.",
+        "Incorrect: 左側屈 (bending to the left side) does not open the canal as a whole and is not the relieving movement.",
+        "Incorrect: 右側屈 (bending to the right side) likewise does not relieve the narrowing of the canal."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A078",
+      "subject": "shippei",
+      "en": {
+        "stem": "Which proliferates abnormally in cancer of the uterine cervix?",
+        "options": [
+          "Uterine muscle cells",
+          "Neuroblasts",
+          "Fibroblasts",
+          "Smooth muscle cells",
+          "Squamous epithelial cells"
+        ]
+      },
+      "why": "子宮頸癌 (cancer of the uterine cervix) is a cancer of the epithelium that covers the cervix. Most cases are squamous cell carcinoma: after persistent infection with human papillomavirus, 扁平上皮細胞 (squamous epithelial cells) near the border between squamous and columnar epithelium become atypical and grow without control. 異常に増殖する means proliferates abnormally. The other options are muscle, nerve or connective tissue cells, which give rise to other tumours, not to cancer of the cervix.",
+      "each": [
+        "Incorrect: 子宮筋細胞 (uterine muscle cells) grow in a uterine myoma, a benign tumour of the muscle layer.",
+        "Incorrect: 神経芽細胞 (neuroblasts) are the origin of neuroblastoma, a childhood tumour of the adrenal medulla and sympathetic ganglia.",
+        "Incorrect: 線維芽細胞 (fibroblasts) are connective tissue cells; they multiply in wound healing and fibrosis.",
+        "Incorrect: 平滑筋細胞 (smooth muscle cells) form leiomyoma or leiomyosarcoma, not carcinoma of the cervix.",
+        "Correct: Cervical cancer is mostly squamous cell carcinoma, an abnormal growth of the squamous epithelial cells of the cervix."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A079",
+      "subject": "shakai",
+      "en": {
+        "stem": "Which is correct about municipal health centers?",
+        "options": [
+          "Municipalities have an obligation to establish them.",
+          "The director of the center is, in principle, a physician.",
+          "The placement of a dietitian and a dental hygienist is mandatory.",
+          "The number established nationwide in Reiwa 6 (2024) is 468.",
+          "They provide services to residents such as health consultation, health guidance and health checkups."
+        ]
+      },
+      "why": "The 地域保健法 (Community Health Act) says that a municipality may set up a 市町村保健センター (municipal health center): it is allowed, so there is no 設置義務 (obligation to establish). The same article defines the center as a facility that gives residents health consultation, health guidance and 健康診査 (health checkups). The rule that the head is in principle a physician, and a number in the 400s, belong to the 保健所 (public health center), a different facility.",
+      "each": [
+        "Incorrect: The law says a municipality may establish one (設置することができる); it is not an obligation.",
+        "Incorrect: There is no such rule for this center; it is the head of a 保健所 (public health center) who is in principle a physician.",
+        "Incorrect: The law sets no mandatory staff for the center; public health nurses, dietitians and others are placed as each municipality decides.",
+        "Incorrect: A figure in the 400s fits 保健所 (public health centers); municipal health centers number over two thousand.",
+        "Correct: This is the purpose written in the Community Health Act: 健康相談 (health consultation), 保健指導 (health guidance), health checkups and other community health services for residents."
+      ],
+      "japan": "Two facilities with similar names. 保健所 (public health center): set up by prefectures, designated cities, core cities, a few other cities named by cabinet order, and Tokyo's special wards; wide-area and specialised work such as infectious disease control, food hygiene and mental health; the head is in principle a physician. 市町村保健センター (municipal health center): set up by a city, town or village if it chooses; services close to residents such as health consultation, health guidance and health checkups. The ministry's lists as of 1 April 2026 give 462 保健所 and 2,346 市町村保健センター.",
+      "refs": [
+        { "label": "e-Gov 法令検索 地域保健法 (第18条)", "url": "https://laws.e-gov.go.jp/law/322AC0000000101" },
+        { "label": "厚生労働省 地域保健 (保健所数一覧・市町村保健センター数一覧へのリンク)", "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/tiiki/index.html" },
+        { "label": "厚生労働省 都道府県別市町村保健センター設置数 (令和8年4月1日現在)", "url": "https://www.mhlw.go.jp/content/10900000/001232816.pdf" },
+        { "label": "厚生労働省 設置主体別保健所数 (令和8年4月1日現在)", "url": "https://www.mhlw.go.jp/content/10900000/001232824.pdf" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A080",
+      "subject": "ronen",
+      "en": {
+        "stem": "Mr. A (91 years old, male) lives alone on the 2nd floor of a municipal housing complex. He is on oral drug treatment for hypertension, but has no other medical history. He is independent in activities of daily living (ADL). He sometimes stumbles on the steps of the toilet and the bathroom, and handrails were installed. Recently he has come to spend much of his time at home watching television.\nIn Mr. A's living situation, which corresponds to \"activity\" in the International Classification of Functioning, Disability and Health (ICF)?",
+        "options": [
+          "Living alone",
+          "Installation of handrails",
+          "Stumbling on steps",
+          "Spending time watching television",
+          "Independent in activities of daily living (ADL)"
+        ]
+      },
+      "why": "The ministry accepted both option 4 and option 5, because there is more than one correct answer. In the 国際生活機能分類 (ICF), 活動 (activity) is the execution of a task or action by an individual, while 参加 (participation) is involvement in a life situation. Being independent in 日常生活動作 (activities of daily living) is activity in the plainest sense, and watching television is also an action the person carries out. Living alone and handrails belong to the 環境因子 (environmental factors), the setting of his life.",
+      "each": [
+        "Incorrect: 1人暮らし (living alone) is part of the setting of his life, a contextual factor, not something he performs.",
+        "Incorrect: A handrail is a product in the physical environment: 環境因子 (environmental factor).",
+        "Incorrect: Not accepted by the ministry. Stumbling is read as declining body functions such as balance meeting a barrier, the step, rather than as performing a task.",
+        "Correct: Watching television is an action the person carries out in daily life; the ministry accepted it as activity.",
+        "Correct: Self-care such as eating, washing, dressing and toileting, done independently, is activity: tasks carried out by the individual."
+      ],
+      "japan": "The ministry's notice for this question reads 複数の選択肢を正解として採点する (several options are marked as correct), with the reason 複数の正解があるため (because there are several correct answers). ICF terms in Japanese: 心身機能・身体構造 (body functions and structures), 活動 (activity), 参加 (participation), 環境因子 (environmental factors), 個人因子 (personal factors). The ICF gives activity and participation as one combined list of items, so the border between the two is not sharp. 市営団地 is a housing complex run by the city.",
+      "refs": [
+        { "label": "厚生労働省 第115回看護師国家試験における採点除外等の扱いをした問題について (午前第80問)", "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken03_04_05/dl/kangoshi_am80.pdf" },
+        { "label": "厚生労働省 生活機能分類の活用に向けて(案) ICF: 活動と参加の評価点基準(暫定案)", "url": "https://www.mhlw.go.jp/shingi/2007/03/dl/s0327-5l.pdf" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A081",
+      "subject": "shoni",
+      "en": {
+        "stem": "A (6 years old, girl) ate by mistake a food to which she has a food allergy, and 5 minutes later generalized urticaria and nausea appeared. After that she vomited twice, and a cough accompanied by wheezing appeared.\nWhich is the appropriate treatment to carry out first?",
+        "options": [
+          "Gastric lavage",
+          "Securing a venous line",
+          "Oral administration of an antihistamine",
+          "Intramuscular injection of adrenaline",
+          "Inhalation of an adrenocortical steroid"
+        ]
+      },
+      "why": "Minutes after eating the allergen the child has symptoms in several organs: skin (蕁麻疹, urticaria), gut (vomiting) and airway (喘鳴, wheezing). This is アナフィラキシー (anaphylaxis), and the first treatment is アドレナリンの筋肉内注射 (intramuscular injection of adrenaline) into the outer thigh, without delay. 最初に行う means to do first. A venous line, antihistamines and steroids come after it as supporting treatment; none of them quickly reverses airway narrowing or shock.",
+      "each": [
+        "Incorrect: 胃洗浄 (gastric lavage) is not a treatment for anaphylaxis and risks aspiration in a vomiting, wheezing child.",
+        "Incorrect: A venous line is needed for fluids, but it comes after adrenaline and must not delay the injection.",
+        "Incorrect: An oral antihistamine eases itching and hives only and acts slowly; besides, she is vomiting.",
+        "Correct: Intramuscular adrenaline is the first-line drug for anaphylaxis; it relieves airway narrowing and supports blood pressure.",
+        "Incorrect: An inhaled corticosteroid is a long-term controller for asthma; it has no immediate effect in anaphylaxis."
+      ],
+      "japan": "誤食 (eating by mistake) is the usual word for accidental intake of an allergen. In Japan children at risk are prescribed the エピペン (adrenaline auto-injector), and in an emergency school and nursery staff may use it for the child.",
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A082",
+      "subject": "seijin",
+      "en": {
+        "stem": "In the psychological process of a dying person according to Kübler-Ross, E., which is the stage in which a person diagnosed with lung cancer thinks that, by quitting smoking, the illness might be made as if it had never happened?",
+        "options": [
+          "Anger",
+          "Acceptance",
+          "Bargaining",
+          "Denial",
+          "Depression"
+        ]
+      },
+      "why": "Kübler-Ross described five stages: 否認 (denial), 怒り (anger), 取引 (bargaining), 抑うつ (depression) and 受容 (acceptance). In 取引 the person tries to make a deal with God, fate or the doctors: if I do something good, let the illness go away or let me live longer. Giving up smoking in the hope that the cancer can be undone, made as if it had never happened, is such a deal. Denial would be refusing to believe the diagnosis itself.",
+      "each": [
+        "Incorrect: 怒り (anger): Why me? Resentment is turned on family, staff or healthy people.",
+        "Incorrect: 受容 (acceptance): the person calmly accepts that death is coming.",
+        "Correct: 取引 (bargaining): offering good behaviour, here stopping smoking, in exchange for escaping the illness.",
+        "Incorrect: 否認 (denial): the person cannot believe the diagnosis. Here the diagnosis is taken as real and a deal is sought.",
+        "Incorrect: 抑うつ (depression): the person sees that the loss cannot be avoided and becomes deeply sad and withdrawn."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A083",
+      "subject": "jintai",
+      "en": {
+        "stem": "Which are the reactions that show energy metabolism? Choose two.",
+        "options": [
+          "Catabolism",
+          "Keratinization",
+          "Calcification",
+          "Anabolism",
+          "Scar formation"
+        ]
+      },
+      "why": "代謝 (metabolism) is the sum of the chemical reactions in the body, and it has two directions. 異化 (catabolism) breaks large molecules such as glucose into small ones and releases energy, which is stored as ATP. 同化 (anabolism) uses that energy to build the body's own substances such as protein and glycogen. These two together are energy metabolism. The other options also end in 化 (becoming), but they are changes of tissue: keratinization, calcification and scarring. 2つ選べ means choose two.",
+      "each": [
+        "Correct: 異化 (catabolism): breaking down nutrients to release energy.",
+        "Incorrect: 角化 (keratinization): skin cells fill with keratin and form the horny layer; a tissue change, not energy metabolism.",
+        "Incorrect: 石灰化 (calcification): calcium salts are deposited in tissue, as in bone or in diseased vessels.",
+        "Correct: 同化 (anabolism): using energy to synthesize the body's substances from small molecules.",
+        "Incorrect: 瘢痕化 (scar formation): a wound is replaced by fibrous tissue as it heals."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A084",
+      "subject": "shippei",
+      "en": {
+        "stem": "In the onset of which are mites involved? Choose two.",
+        "options": [
+          "Scabies",
+          "Psittacosis",
+          "Typhoid fever",
+          "Tsutsugamushi disease",
+          "Pulmonary aspergillosis"
+        ]
+      },
+      "why": "ダニ means mites and ticks. 疥癬 (scabies) is caused by the itch mite, ヒゼンダニ, which burrows in the horny layer of the skin and spreads by skin contact. ツツガムシ病 (tsutsugamushi disease, scrub typhus) is a rickettsial infection passed on by the bite of the larva of a mite that lives in fields and woods. Psittacosis comes from birds, typhoid fever from contaminated food or water, and aspergillosis from a fungus in the air. 関与する means is involved.",
+      "each": [
+        "Correct: Scabies is infestation of the skin by the itch mite itself; outbreaks occur in hospitals and care facilities.",
+        "Incorrect: オウム病 (psittacosis) is caused by Chlamydia psittaci, inhaled from the droppings of infected birds such as parrots.",
+        "Incorrect: 腸チフス (typhoid fever) is caused by Salmonella Typhi, taken in by mouth with contaminated food or water.",
+        "Correct: The larva of the tsutsugamushi mite carries Orientia tsutsugamushi and passes it to humans when it bites.",
+        "Incorrect: 肺アスペルギルス症 (pulmonary aspergillosis) is caused by inhaling spores of the fungus Aspergillus."
+      ],
+      "japan": "ツツガムシ病 is reported every year in Japan, mostly after work or leisure in fields and mountains; it is a 四類感染症 (Category IV infectious disease) under the 感染症法 (Infectious Diseases Control Act), which a doctor must report at once. 疥癬 is a well-known problem in Japanese hospitals and elderly care facilities; the severe, highly contagious form is 角化型疥癬 (crusted scabies).",
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A085",
+      "subject": "shippei",
+      "en": {
+        "stem": "Which drugs have a patch as a dosage form? Choose two.",
+        "options": [
+          "Insulin",
+          "Adrenaline",
+          "Fentanyl",
+          "Nitroglycerin",
+          "Acetaminophen"
+        ]
+      },
+      "why": "A 貼付剤 (patch) is stuck on the skin and the drug is absorbed through the skin into the blood, which gives a steady level and avoids first-pass metabolism in the liver. Only small, fat-soluble, potent drugs suit this. フェンタニル (fentanyl), an opioid for cancer pain, and ニトログリセリン (nitroglycerin), for preventing angina attacks, both have patches. 形状 here means dosage form. Insulin and adrenaline are given by injection; acetaminophen is given by mouth, as a suppository or by intravenous infusion.",
+      "each": [
+        "Incorrect: Insulin is a peptide that does not pass through the skin; it is given by subcutaneous injection.",
+        "Incorrect: Adrenaline is given by injection, for example intramuscularly in anaphylaxis; it has no patch.",
+        "Correct: Fentanyl patches give continuous relief of cancer pain and are changed every 1 or 3 days, depending on the product.",
+        "Correct: Nitroglycerin tape or patch is used to prevent angina attacks; the sublingual tablet or spray treats an attack.",
+        "Incorrect: Acetaminophen comes as tablets, powder, syrup, suppository and intravenous infusion; it has no patch."
+      ],
+      "japan": "In Japan a skin patch is often called テープ (tape), as in the names of fentanyl and nitroglycerin products; 貼付 is read ちょうふ. A fentanyl patch is a 医療用麻薬 (medical narcotic) and is handled under the narcotics rules of the ward.",
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A086",
+      "subject": "shakai",
+      "en": {
+        "stem": "Which are correct about specific health checkups and specific health guidance? Choose two.",
+        "options": [
+          "Medical insurers are the implementing bodies.",
+          "Their purpose is screening for cancer.",
+          "Specific health guidance is given to everyone who has had a specific health checkup.",
+          "The target is insured persons and dependents of medical insurance aged 75 and over.",
+          "The legal basis is the Act on Assurance of Medical Care for Elderly People."
+        ]
+      },
+      "why": "特定健康診査 (specific health checkup) and 特定保健指導 (specific health guidance) are based on the 高齢者の医療の確保に関する法律 (Act on Assurance of Medical Care for Elderly People). The law makes each 医療保険者 (medical insurer) carry them out for its members aged 40 to 74. The checkup looks for lifestyle-related disease with a focus on metabolic syndrome, not cancer, and guidance is given only to those whose results show risk. People aged 75 and over are outside it. 2つ選べ means choose two.",
+      "each": [
+        "Correct: 実施主体 (the body that carries it out) is the insurer, such as a health insurance society or municipal National Health Insurance.",
+        "Incorrect: The aim is to prevent lifestyle-related diseases, focusing on metabolic syndrome; cancer screening is a separate municipal programme.",
+        "Incorrect: Only people selected by their results, abdominal girth or BMI plus other risk factors, receive specific health guidance.",
+        "Incorrect: The target is insured persons and dependents aged 40 to 74; at 75 people move to the medical care system for the latter-stage elderly.",
+        "Correct: 根拠法令 (the legal basis) is the Act on Assurance of Medical Care for Elderly People, shortened to 高齢者医療確保法."
+      ],
+      "japan": "特定健診 began in fiscal 2008 and is popularly called メタボ健診. The insurers (保険者) are 健康保険組合 (company health insurance societies), 協会けんぽ, 共済組合 (mutual aid associations) and municipal 国民健康保険 (National Health Insurance). The guidance has two levels: 動機付け支援 (motivational support) and 積極的支援 (active support). がん検診 (cancer screening) is run by municipalities under the 健康増進法 (Health Promotion Act). People aged 75 and over belong to the 後期高齢者医療制度 (medical care system for the latter-stage elderly).",
+      "refs": [
+        { "label": "e-Gov 法令検索 高齢者の医療の確保に関する法律 (第18条・第20条・第24条)", "url": "https://laws.e-gov.go.jp/law/357AC0000000080" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A087",
+      "subject": "kiso",
+      "en": {
+        "stem": "Which are correct explanations of the time-out in team medical care? Choose two.",
+        "options": [
+          "It is carried out at the end of the procedure.",
+          "It is carried out at the time of a highly invasive procedure.",
+          "All members of the team stop their work and gather.",
+          "It is carried out with the work divided among the team members.",
+          "It is carried out while communicating with the patient."
+        ]
+      },
+      "why": "A タイムアウト (time-out) is a short pause just before a 侵襲性の高い (highly invasive) procedure such as surgery begins, for example before the skin incision. Everyone on the team stops working, 作業の手を止めて (stopping their hands), and together they confirm aloud the patient, the procedure, the site and other key points. The aim is to prevent wrong-patient and wrong-site errors. It is not done at the end and not split among members, and in surgery the patient is usually already under anaesthesia.",
+      "each": [
+        "Incorrect: It is done just before the procedure starts, not at the end; the check at the end is a separate step.",
+        "Correct: A time-out is used for invasive procedures such as surgery, where a mistake of patient or site cannot be undone.",
+        "Correct: Surgeon, anaesthetist, nurses and the others all stop at the same moment and confirm together.",
+        "Incorrect: Dividing the work defeats the purpose; everyone checks the same items at the same time.",
+        "Incorrect: It is a check among the staff; in surgery the patient is usually anaesthetised by then. Confirming with the patient is done before anaesthesia."
+      ],
+      "japan": "Japanese hospitals use the WHO surgical safety checklist in three steps, with katakana names: サインイン (sign in, before anaesthesia), タイムアウト (time out, before skin incision) and サインアウト (sign out, before the patient leaves the operating room). チーム医療 means care given by a team of several professions.",
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A088",
+      "subject": "ronen",
+      "en": {
+        "stem": "Which are causes of presbyopia? Choose two.",
+        "options": [
+          "Circulation disorder of the aqueous humor",
+          "Atrophy of the ciliary muscle",
+          "Decreased elasticity of the iris",
+          "Decrease in retinal nerve cells",
+          "Decreased elasticity of the lens"
+        ]
+      },
+      "why": "老視 (presbyopia) is the loss of accommodation with age, so that near objects are hard to focus on. To see near, the 毛様体筋 (ciliary muscle) contracts, the zonule slackens and the 水晶体 (lens) becomes thicker by its own elasticity. With ageing the lens hardens and loses 弾力性 (elasticity), and the ciliary muscle weakens, so the lens can no longer thicken. The aqueous humor, the iris and the retina are not part of this mechanism for focusing on near objects.",
+      "each": [
+        "Incorrect: Poor outflow of 房水 (aqueous humor) raises the pressure in the eye; this is the mechanism of glaucoma.",
+        "Correct: A weakened, atrophied ciliary muscle cannot contract enough to let the lens thicken for near vision.",
+        "Incorrect: The 虹彩 (iris) controls the size of the pupil and the amount of light; it does not change the focus of the lens.",
+        "Incorrect: Loss of retinal nerve cells narrows the visual field or lowers acuity, but does not cause loss of accommodation.",
+        "Correct: The aged lens is hard and cannot become thicker; this is the main cause of presbyopia."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A089",
+      "subject": "bosei",
+      "en": {
+        "stem": "Which are risk factors for placental abruption? Choose two.",
+        "options": [
+          "Multipara",
+          "Gestational diabetes mellitus",
+          "History of cesarean section",
+          "Hypertensive disorders of pregnancy",
+          "History of placental abruption"
+        ]
+      },
+      "why": "常位胎盤早期剝離 (placental abruption) is separation of a normally sited placenta before the baby is born. The two best-established risk factors are 妊娠高血圧症候群 (hypertensive disorders of pregnancy), in which the vessels of the placental bed are damaged, and a 既往 (past history) of abruption, which tends to recur. Japan's obstetric guideline also names intrauterine infection and trauma such as a traffic accident, and smoking is another known risk. リスク因子 means risk factor.",
+      "each": [
+        "Incorrect: 経産婦 (a woman who has given birth before) is not one of the main risk factors for abruption asked for here.",
+        "Incorrect: 妊娠糖尿病 is linked with a large baby, shoulder dystocia and neonatal hypoglycaemia, not typically with abruption.",
+        "Incorrect: A previous cesarean section is the classic risk factor for placenta previa, placenta accreta and uterine rupture.",
+        "Correct: Hypertensive disorders of pregnancy are a leading risk factor for placental abruption.",
+        "Correct: A woman who has had an abruption has a much higher risk of another in a later pregnancy."
+      ],
+      "japan": "妊娠高血圧症候群 is the Japanese term for hypertensive disorders of pregnancy; the older name 妊娠中毒症 is no longer used. 経産婦 is a woman who has given birth before, and 初産婦 is a woman giving birth for the first time. In Japanese clinical speech placental abruption is shortened to 早剝 (そうはく).",
+      "check": { "reviewed": false, "note": "Key not in doubt. For the reviewer: some international textbooks list multiparity and a previous cesarean as weak risk factors for abruption; the list in the Japanese obstetric guideline (hypertensive disorders of pregnancy, previous abruption, intrauterine infection, trauma) supports the key." }
+    },
+    {
+      "id": "115A090",
+      "subject": "kiso",
+      "en": {
+        "stem": "1,500 mL of infusion fluid is to be given by intravenous drip infusion from 6 in the morning to 18:00. Find the number of drops per minute when an infusion set of 20 drops per 1 mL is used.\nHowever, if a value with decimal places is obtained, round off the first decimal place.",
+        "options": []
+      },
+      "why": "Time: from 6時 (6:00) to 18時 (18:00) is 12 hours, and 12 x 60 = 720 minutes. Total drops: 1,500 mL x 20 drops per mL = 30,000 drops. 滴下数 (number of drops) per minute: 30,000 / 720 = 41.66... The instruction 小数点以下第1位を四捨五入 means round off at the first decimal place, so the answer is 42 drops per minute (① is 4, ② is 2). 輸液セット is the infusion set.",
+      "each": [],
+      "japan": "Japanese infusion sets come in two standard types: 20 drops per mL (成人用, for adults) and 60 drops per mL (小児用, for children, also called micro-drip). The exam writes clock times in the 24-hour system, so 18時 is 6 in the evening.",
+      "check": { "reviewed": false }
+    }
+  ]
+}

@@ -1,0 +1,461 @@
+{
+  "questions": [
+    {
+      "id": "115A026",
+      "subject": "jintai",
+      "en": {
+        "stem": "Which is correct about the contraction of skeletal muscle?",
+        "options": [
+          "Actin consumes ATP.",
+          "Extracellular calcium ions are necessary.",
+          "As a result of muscle contraction, glycogen is accumulated.",
+          "The length of the myosin filament does not change."
+        ]
+      },
+      "why": "Muscle shortens because its filaments slide, not because they shrink. The thin アクチン (actin) filaments are pulled in between the thick ミオシン (myosin) filaments, so each sarcomere gets shorter while both kinds of filament keep their length: the sliding filament theory. The energy is ATP split by the myosin head, and the trigger is calcium released from the 筋小胞体 (sarcoplasmic reticulum) inside the fiber. 骨格筋 (skeletal muscle); 収縮 (contraction); 変化しない (does not change).",
+      "each": [
+        "Incorrect: ATP is split by the myosin head, which has the ATPase activity; actin only offers the site the head binds to. 消費する means to consume.",
+        "Incorrect: Skeletal muscle uses calcium released from the sarcoplasmic reticulum inside the cell; it is cardiac and smooth muscle that need 細胞外 (extracellular) calcium to enter.",
+        "Incorrect: Contraction uses up グリコゲン (glycogen) as fuel for ATP; what builds up with hard exercise is 乳酸 (lactate). 蓄積 means accumulation.",
+        "Correct: Neither the myosin nor the actin filament changes length; they slide past each other and the sarcomere shortens."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A027",
+      "subject": "jintai",
+      "en": {
+        "stem": "Which is correct about the conduction of pain?",
+        "options": [
+          "The primary neuron has a faster conduction velocity than a motor neuron.",
+          "It ascends the spinal cord on the same side as the side that received the stimulus.",
+          "It forms a synapse with the next nerve cell in the medulla oblongata.",
+          "It forms a synapse with the next nerve cell in the thalamus."
+        ]
+      },
+      "why": "Pain is carried by the 脊髄視床路 (spinothalamic tract), a chain of three neurons. The primary neuron, a thin Aδ or C fiber, ends in the dorsal horn of the spinal cord. The second neuron crosses at once to the opposite side, ascends the cord and ends in the 視床 (thalamus), where it synapses with the third neuron, which runs to the sensory cortex. 伝導 (conduction); 同側 (the same side); 延髄 (medulla oblongata); シナプスを作る (forms a synapse).",
+      "each": [
+        "Incorrect: Pain fibers (Aδ and C) are thin and slow; motor neurons to skeletal muscle are thick, heavily myelinated Aα fibers, the fastest of all.",
+        "Incorrect: The pathway crosses in the spinal cord and ascends on the 対側 (opposite side), so a lesion of one half of the cord dulls pain on the other side.",
+        "Incorrect: A relay in the medulla belongs to the 後索 (dorsal column) pathway for fine touch, vibration and position sense, not to pain.",
+        "Correct: The second neuron of the spinothalamic tract ends in the thalamus and synapses there with the neuron that projects to the cerebral cortex."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A028",
+      "subject": "jintai",
+      "en": {
+        "stem": "Which stimulus triggers the urine storage reflex of the bladder wall?",
+        "options": [
+          "Pressure (compression)",
+          "Pain",
+          "Temperature",
+          "Stretch (distension)"
+        ]
+      },
+      "why": "As urine collects, the bladder wall is stretched, and 伸展受容器 (stretch receptors) in the wall report this to the spinal cord through the 骨盤神経 (pelvic nerve). While the stretch is moderate, the reflex answer is storage: sympathetic fibers of the 下腹神経 (hypogastric nerve) relax the detrusor and tighten the internal sphincter, and the 陰部神経 (pudendal nerve) tightens the external sphincter. 蓄尿反射 (urine storage reflex); 引き起こす刺激 (the stimulus that triggers); 伸展 (stretch).",
+      "each": [
+        "Incorrect: 圧迫 (compression, pressure from outside) is not the adequate stimulus; the receptors answer to the wall being stretched from within by filling.",
+        "Incorrect: 痛み (pain) arises with inflammation or over-distension and is a warning signal, not the trigger of the normal storage reflex.",
+        "Incorrect: 温度 (temperature) is not the stimulus of the storage reflex.",
+        "Correct: 伸展 (stretch) of the bladder wall by the collecting urine excites the stretch receptors and sets off the storage reflex."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A029",
+      "subject": "shippei",
+      "en": {
+        "stem": "Which is used for the definitive diagnosis of pulmonary thromboembolism?",
+        "options": [
+          "D-dimer",
+          "Hemoglobin",
+          "Prothrombin time (PT)",
+          "Activated partial thromboplastin time (APTT)"
+        ]
+      },
+      "why": "Of the four blood tests, only Dダイマー (D-dimer) points to a thrombus: it is a breakdown product of fibrin, so it rises when a clot has formed and is being dissolved, as in 肺血栓塞栓症 (pulmonary thromboembolism). That is why the key is option 1. In practice D-dimer is used mostly the other way round, a normal value making the disease unlikely, and the diagnosis is confirmed by imaging such as contrast-enhanced CT. 確定診断 (definitive diagnosis); 用いる (to use).",
+      "each": [
+        "Correct: D-dimer is the only option that reflects a thrombus being formed and broken down; it rises in pulmonary thromboembolism and deep vein thrombosis.",
+        "Incorrect: ヘモグロビン (hemoglobin) shows anemia or blood loss, not a clot in the pulmonary artery.",
+        "Incorrect: プロトロンビン時間 (PT) measures the extrinsic clotting pathway and is used to adjust warfarin; it does not show whether a thrombus exists.",
+        "Incorrect: APTT measures the intrinsic clotting pathway and is used to monitor heparin; it does not show whether a thrombus exists."
+      ],
+      "refs": [
+        { "label": "MSDマニュアル プロフェッショナル版: 肺塞栓症 (PE), sections on D-dimer and imaging", "url": "https://www.msdmanuals.com/ja-jp/professional/05-肺疾患/肺塞栓症/肺塞栓症-pe" }
+      ],
+      "check": {
+        "reviewed": false,
+        "note": "Doubt about the wording of the stem, not about which option to choose. D-dimer is sensitive but not specific: it is an exclusion test, and a raised value does not confirm pulmonary thromboembolism. The definitive diagnosis is by imaging (contrast-enhanced CT, lung scintigraphy, pulmonary angiography). Option 1 is the only one of the four that is used in the diagnosis at all, so the key stands, but 確定診断 is not an accurate description of its role."
+      }
+    },
+    {
+      "id": "115A030",
+      "subject": "shakai",
+      "en": {
+        "stem": "Which is correct about Japan's medical insurance system in Reiwa 3 (2021)?",
+        "options": [
+          "Advanced medical care is covered as insured medical treatment.",
+          "The co-payment rate is a uniform 30%.",
+          "Those enrolled in National Health Insurance are aged 75 or over.",
+          "Those enrolled in employees' insurance are about 60% of the population."
+        ]
+      },
+      "why": "At the end of fiscal 2021, 被用者保険 (employees' health insurance, for employed people and their dependants) covered about 77 million people, 62% of the population, so 約6割 (about 60%) is right. 国民健康保険 (National Health Insurance) covered about 22% and the 後期高齢者医療制度 (medical care system for people aged 75 and over) about 15%. 加入者 (enrolled persons); 一律 (uniform, the same for everyone); 自己負担 (co-payment); 先進医療 (advanced medical care).",
+      "each": [
+        "Incorrect: The 先進医療 technique itself is paid in full by the patient; only the ordinary care given with it (consultation, tests, drugs, hospital stay) is covered.",
+        "Incorrect: Not uniform. In 2021: 20% before compulsory school age, 30% up to 69, 20% at 70 to 74, 10% from 75; 30% for older people with working-level income.",
+        "Incorrect: People aged 75 and over belong to the 後期高齢者医療制度. 国民健康保険 is for people under 75 who are not in employees' insurance, such as the self-employed.",
+        "Correct: Employees' insurance (協会けんぽ, 健康保険組合, 共済組合 and others) covered about 62% of the population at the end of fiscal 2021."
+      ],
+      "japan": "国民皆保険 (universal health insurance): in principle everyone living in Japan belongs to one public scheme. 被用者保険 is for employees and their dependants: 協会けんぽ (Japan Health Insurance Association, mainly smaller companies), 健康保険組合 (health insurance societies of larger companies), 共済組合 (mutual aid associations of public servants and private school staff), 船員保険 (seamen). 国民健康保険 is for the self-employed, the retired and others under 75. At 75 everyone moves to the 後期高齢者医療制度. Figures at the end of fiscal 2021, from 医療保険に関する基礎資料 of the 厚生労働省 (Ministry of Health, Labour and Welfare): employees' insurance 61.94% of the population, National Health Insurance 22.43%, the system for 75 and over 14.74%. A 20% co-payment for part of those aged 75 and over was added in October 2022, after the year asked about. 先進医療 is handled under 保険外併用療養費 (payment for insured care combined with uninsured care).",
+      "refs": [
+        { "label": "厚生労働省 医療保険に関する基礎資料 令和3年度, p.4 令和3年度末の医療保険適用人口", "url": "https://www.mhlw.go.jp/content/kiso_r03.pdf" },
+        { "label": "厚生労働省 先進医療の概要について", "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/sensiniryo/index.html" },
+        { "label": "厚生労働省 医療費の一部負担(自己負担)割合について", "url": "https://www.mhlw.go.jp/bunya/shakaihosho/iryouseido01/dl/info02d-37.pdf" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A031",
+      "subject": "shakai",
+      "en": {
+        "stem": "Which is a correct combination of a law and its content?",
+        "options": [
+          "Child Welfare Act ── placement of nurses in schools where children requiring medical care are enrolled",
+          "Maternal and Child Health Act ── admission of economically distressed pregnant and postpartum women to a midwifery facility",
+          "Basic Act on Measures against Alcohol-related Harm ── prohibition of drinking by persons under 20",
+          "Act on the Prevention of Abuse of Persons with Disabilities and Support for Caregivers of Persons with Disabilities (Persons with Disabilities Abuse Prevention Act) ── duty to report to the municipality"
+        ]
+      },
+      "why": "The 障害者虐待防止法 (Persons with Disabilities Abuse Prevention Act) obliges anyone who finds a person with a disability who appears to have been abused to report promptly to the 市町村 (municipality): this is the 通報義務 (duty to report). The other three contents are real, but each belongs to a different law from the one it is paired with. 組合せ (combination); 医療的ケア児 (children who need medical care in daily life); 助産施設 (midwifery facility); 20歳未満 (under 20).",
+      "each": [
+        "Incorrect: Nurses in schools attended by 医療的ケア児 come under the 医療的ケア児支援法 (Act on Support for Children Requiring Medical Care and Their Families), not the Child Welfare Act.",
+        "Incorrect: Admission to a 助産施設 for women who cannot afford a hospital delivery is under the 児童福祉法 (Child Welfare Act), not the Maternal and Child Health Act.",
+        "Incorrect: Drinking under 20 is forbidden by a separate law of 1922, 二十歳未満ノ者ノ飲酒ノ禁止ニ関スル法律; the basic act sets out policy against alcohol-related harm.",
+        "Correct: Suspected abuse by a caregiver or by facility staff must be reported promptly to the municipality; abuse by an employer, to the municipality or the prefecture."
+      ],
+      "japan": "障害者虐待防止法 (enacted 2011) covers abuse by 養護者 (family and other caregivers), by staff of welfare facilities and services for persons with disabilities, and by 使用者 (employers). Confidentiality duties do not prevent a report. 児童福祉法 Article 22: prefectures, cities and other municipalities that have a welfare office must provide delivery in a 助産施設 when a pregnant woman who, for economic reasons, cannot have a hospital delivery although it is needed for her health applies for it. 母子保健法 covers the 母子健康手帳 (maternal and child health handbook) and health checks of pregnant women, infants and young children. 医療的ケア児支援法 (2021), Article 10: those who establish schools are to place nurses so that a child can receive medical care without a parent attending. The legal age for drinking stayed at 20 when the age of majority was lowered to 18 in 2022.",
+      "refs": [
+        { "label": "e-Gov 法令検索 law data (XML): 障害者虐待防止法, Articles 7, 16, 22", "url": "https://laws.e-gov.go.jp/api/1/lawdata/423AC1000000079" },
+        { "label": "e-Gov 法令検索 law data (XML): 医療的ケア児及びその家族に対する支援に関する法律, Article 10", "url": "https://laws.e-gov.go.jp/api/1/lawdata/503AC0000000081" },
+        { "label": "e-Gov 法令検索 law data (XML): 児童福祉法, Articles 22 and 36", "url": "https://laws.e-gov.go.jp/api/1/lawdata/322AC0000000164" },
+        { "label": "e-Gov 法令検索 law data (XML): 二十歳未満ノ者ノ飲酒ノ禁止ニ関スル法律, Article 1", "url": "https://laws.e-gov.go.jp/api/1/lawdata/211AC1000000020" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A032",
+      "subject": "shakai",
+      "en": {
+        "stem": "Which statement about waste and its disposal is correct?",
+        "options": [
+          "Industrial waste is disposed of under the responsibility of the prefecture.",
+          "Waste arising from home medical care is handled as medical waste.",
+          "All waste arising from business activities is handled as industrial waste.",
+          "Used injection needles can be treated as general waste if a dedicated disposal container is used."
+        ]
+      },
+      "why": "The ministry left this question out of the marking: 採点対象から除外する, with the reason 設問文が不明瞭であるため (because the wording of the question is unclear). No option is keyed, and the ministry gave no further detail. What the question tests is the 廃棄物処理法 (Waste Management Act): 産業廃棄物 (industrial waste) is the responsibility of the business that produced it, 一般廃棄物 (general waste) of the municipality. Note that how a used needle is classed depends on where it arises, a medical institution or a home, which the options do not say.",
+      "each": [
+        "Not scored: By law the 事業者 (business) that produced industrial waste must dispose of it on its own responsibility; the prefecture is not the party responsible.",
+        "Not scored: In law, waste from home medical care is 一般廃棄物, handled by the municipality; 医療廃棄物 (medical waste) is an everyday word, not a category of the Act.",
+        "Not scored: Only the kinds named in the Act and its cabinet order (ash, sludge, waste oil, waste plastics and others) are industrial waste; other business waste is general waste.",
+        "Not scored: Needles from a medical institution are handled as 感染性廃棄物 (infectious waste) whatever the container; from home care they are legally general waste. The option leaves this open."
+      ],
+      "japan": "廃棄物の処理及び清掃に関する法律 (廃棄物処理法, Waste Management and Public Cleansing Act) divides waste in two. 産業廃棄物: the kinds named in the Act that arise from business activity; the business itself is responsible (Articles 3 and 11). 一般廃棄物: everything else, household waste and the rest of business waste; the 市町村 (municipality) collects and disposes of it (Article 6-2). 感染性廃棄物 from hospitals and clinics is specially controlled waste; sharps go in a rigid puncture-proof container, and the biohazard mark is yellow for sharps, red for liquids and orange for solids. A 2005 notice of the 環境省 (Ministry of the Environment) states that 在宅医療廃棄物 (waste from home medical care) is general waste, and gives as the most desirable method for now that needles and other sharps be brought to a medical institution and treated as infectious waste, the rest being handled by the municipality.",
+      "refs": [
+        { "label": "e-Gov 法令検索 law data (XML): 廃棄物の処理及び清掃に関する法律, Articles 2, 3, 6-2, 11", "url": "https://laws.e-gov.go.jp/api/1/lawdata/345AC0000000137" },
+        { "label": "環境省 通知 在宅医療に伴い家庭から排出される廃棄物の適正処理について (平成17年9月8日)", "url": "https://www.env.go.jp/hourei/11/000151.html" },
+        { "label": "環境省 廃棄物処理法に基づく感染性廃棄物処理マニュアル (令和8年4月), 1.4 感染性廃棄物の判断基準", "url": "https://www.env.go.jp/content/900534354.pdf" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A033",
+      "subject": "kiso",
+      "en": {
+        "stem": "A patient who has been instructed to abstain from alcohol says, \"If I can stop drinking, my life will become healthier. I have a persevering side, so I think I can do it,\" and has continued abstaining for 3 weeks.\nWhich promoted the patient's behavior change?",
+        "options": [
+          "Self-insight",
+          "Self-efficacy",
+          "Egocentrism",
+          "Self-identity (ego identity)"
+        ]
+      },
+      "why": "自己効力感 (self-efficacy), Bandura's concept, is a person's confidence that they can carry out the behavior needed to reach a result. The patient's words やれると思う (I think I can do it), resting on a view of themselves as 我慢強い (persevering), state this confidence directly, and it is what has carried three weeks of abstinence. The first half of the remark, that life will be healthier, is the result the patient expects. 禁酒 (abstaining from alcohol); 行動変容を促した (promoted the behavior change).",
+      "each": [
+        "Incorrect: 自己洞察 (self-insight) is understanding one's own feelings and motives; the patient is not analyzing themselves but voicing confidence in succeeding.",
+        "Correct: Believing that one can do it is self-efficacy; the higher it is, the more likely a behavior is started and kept up.",
+        "Incorrect: 自己中心性 (egocentrism) is Piaget's term for the young child's inability to take another person's point of view; it has nothing to do with this change.",
+        "Incorrect: 自己同一性 (ego identity, Erikson) is the sense of who one is, the developmental task of adolescence; it is not what moved this patient."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A034",
+      "subject": "kiso",
+      "en": {
+        "stem": "Figure A shows a person lying in bed with the right hip joint and the right knee joint in 90 degrees of flexion.\nFrom the state in A, the right lower limb was moved in the direction of the arrow and came to the state in B.\nWhich is the movement of the hip joint at this time?",
+        "options": [
+          "External rotation",
+          "Abduction",
+          "Internal rotation",
+          "Adduction"
+        ]
+      },
+      "why": "In B the knee is where it was in A; only the lower leg has swung outward, away from the other leg. With hip and knee both bent to 90 degrees, the lower leg works like a pointer fixed to the thigh bone: when the foot goes outward, the femur is turning inward on its long axis, which is 内旋 (internal rotation) of the hip. The foot going inward would be 外旋 (external rotation). 股関節 (hip joint); 屈曲位 (flexed position); 矢印の方向 (direction of the arrow).",
+      "each": [
+        "Incorrect: 外旋 (external rotation) turns the front of the thigh outward; in this position the foot would swing inward, across the other leg.",
+        "Incorrect: 外転 (abduction) carries the whole thigh away from the midline; here the knee stays where it was.",
+        "Correct: The foot swings outward while the knee stays in place, so the femur is rotating inward: internal rotation.",
+        "Incorrect: 内転 (adduction) carries the whole thigh toward the midline; the thigh has not moved sideways."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A035",
+      "subject": "kiso",
+      "en": {
+        "stem": "Which is the correct reason for inserting a pillow in the popliteal fossa (behind the knees) in the Fowler position?",
+        "options": [
+          "To prevent forward flexion of the neck.",
+          "To prevent the upper body from slipping.",
+          "To maintain the physiological curvature of the spine.",
+          "To prevent foot drop (equinus foot)."
+        ]
+      },
+      "why": "In the Fowler position the head of the bed is raised, and the trunk tends to slide toward the foot of the bed. A pillow under the 膝窩 (popliteal fossa, the hollow behind the knee) bends the knees a little, so that the thighs hold the pelvis in place: the upper body does not slip down, shear on the skin over the sacrum is reduced and the abdominal muscles relax. ずれ (slipping out of position); 挿入する (to insert); 理由 (reason).",
+      "each": [
+        "Incorrect: 頸部の前屈 (forward bending of the neck) is adjusted by the pillow under the head, not by one under the knees.",
+        "Correct: Bending the knees over a pillow keeps the buttocks from sliding forward, so the upper body stays in position.",
+        "Incorrect: 脊柱の生理的弯曲 (the natural curves of the spine) are supported by small pillows at the neck and the lower back, not behind the knees.",
+        "Incorrect: 尖足 (foot drop, the ankle fixed in plantar flexion) is prevented by supporting the soles with a footboard or pillow to keep the ankle at a right angle."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A036",
+      "subject": "kiso",
+      "en": {
+        "stem": "Which is observed by percussion of the abdomen?",
+        "options": [
+          "Tympanic sound (tympany)",
+          "Rebound tenderness",
+          "Muscular defense (guarding)",
+          "Hardness of a mass"
+        ]
+      },
+      "why": "打診 (percussion) is tapping the body surface and judging from the sound what lies beneath. Over the abdomen, bowel that contains gas gives a hollow, drum-like 鼓音 (tympany), while a solid organ, a mass or fluid gives 濁音 (dullness). The other three options are all found with the hands, by 触診 (palpation). 腹部 (abdomen); 観察する (to observe, here in the sense of to assess).",
+      "each": [
+        "Correct: Tympany over the gas-filled stomach and intestine is the usual percussion note of the abdomen; a wider area suggests distension with gas.",
+        "Incorrect: 反跳痛 (rebound tenderness, Blumberg sign) is pain when the pressing hand is suddenly released: a palpation finding of peritoneal irritation.",
+        "Incorrect: 筋性防御 (muscular guarding), the abdominal wall tightening under the examiner's hand, is felt on palpation.",
+        "Incorrect: 腫瘤の硬さ (the hardness of a mass) is judged by touch, on palpation."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A037",
+      "subject": "kiso",
+      "en": {
+        "stem": "In which does urine specific gravity become low?",
+        "options": [
+          "Diabetes mellitus",
+          "Diabetes insipidus",
+          "Water-deficit dehydration",
+          "Nephrotic syndrome"
+        ]
+      },
+      "why": "尿比重 (urine specific gravity) shows how concentrated the urine is: the more solute in a given volume, the higher it is. In 尿崩症 (diabetes insipidus) antidiuretic hormone is lacking or the kidney does not respond to it, water is not reabsorbed in the collecting ducts, and large volumes of very dilute urine are passed, so the specific gravity is low. In the other three conditions the urine carries more solute or less water. 低くなる (becomes low).",
+      "each": [
+        "Incorrect: In 糖尿病 (diabetes mellitus) glucose in the urine raises the specific gravity, even though the volume of urine is large.",
+        "Correct: Without the action of antidiuretic hormone (vasopressin) the urine cannot be concentrated: polyuria with a low specific gravity.",
+        "Incorrect: In 水欠乏性脱水 (water-deficit, hypertonic dehydration) antidiuretic hormone secretion rises and a small amount of concentrated urine is passed: high specific gravity.",
+        "Incorrect: In ネフローゼ症候群 (nephrotic syndrome) a large amount of protein passes into a reduced volume of urine, which raises the specific gravity."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A038",
+      "subject": "kiso",
+      "en": {
+        "stem": "Which is correct as a characteristic of sleep?",
+        "options": [
+          "A newborn's sleep is monophasic.",
+          "An infant's total amount of sleep in a day is around 7 hours.",
+          "In adulthood, the sleep cycle is repeated about 10 times in one night.",
+          "In old age, early-morning awakening tends to occur."
+        ]
+      },
+      "why": "With age, sleep becomes shallower and shorter: deep non-REM sleep decreases, waking during the night increases, and the body clock shifts earlier, so older people fall asleep early and wake early. 早朝覚醒 (early-morning awakening) is therefore typical of 老年期 (old age). The other options give the wrong pattern or the wrong number for the age group. 単相性 (monophasic: one block of sleep a day); 総睡眠量 (total amount of sleep); 睡眠周期 (sleep cycle).",
+      "each": [
+        "Incorrect: A newborn's sleep is 多相性 (polyphasic): short spells of sleep and waking round the clock. One block at night, 単相性, comes later in childhood.",
+        "Incorrect: About 7 hours is an adult figure. An infant sleeps far longer, well over 10 hours a day in total, daytime naps included.",
+        "Incorrect: One cycle of non-REM and REM sleep takes about 90 minutes, so an adult goes through 4 or 5 cycles a night, not 10.",
+        "Correct: In old age sleep is shallow and shifted earlier; waking in the night and waking early in the morning are common."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A039",
+      "subject": "kiso",
+      "en": {
+        "stem": "In brushing with a toothbrush, which is suited to cleaning the periodontal pockets?",
+        "options": [
+          "Bass method",
+          "Fones method",
+          "Rolling method",
+          "Scrubbing method"
+        ]
+      },
+      "why": "The バス法 (Bass method) is the one aimed at the gum margin: the tips of the bristles are set at 45 degrees to the long axis of the tooth, pointed into the 歯周ポケット (periodontal pocket, the groove between tooth and gum), and the brush is vibrated in very small back-and-forth strokes. It removes plaque from the pocket and suits people with periodontal disease. The other methods clean mainly the surfaces of the teeth. 清掃 (cleaning); 適している (is suited).",
+      "each": [
+        "Correct: Bristle tips at 45 degrees, pointed into the groove between tooth and gum and moved with small vibrations: this cleans the pocket.",
+        "Incorrect: フォーンズ法 (Fones method): bristles at a right angle to the teeth, large circles with the teeth closed. Easy, used for children; it does not reach the pocket.",
+        "Incorrect: ローリング法 (rolling method): the side of the bristles is laid on the gum and rolled toward the biting edge. It massages the gum but misses the gum margin.",
+        "Incorrect: スクラビング法 (scrubbing method): bristle tips at a right angle to the tooth surface, short horizontal strokes. Good for tooth surfaces, not aimed into the pocket."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A040",
+      "subject": "kiso",
+      "en": {
+        "stem": "Which is correct about changing the nightwear (pajamas) of an adult patient who has an intravenous drip infusion in the right arm?",
+        "options": [
+          "Take the nightwear (pajamas) off starting from the right sleeve.",
+          "When taking off the right sleeve, place the drip bottle on the bed.",
+          "Put the clean nightwear (pajamas) on starting from the left sleeve.",
+          "For the right sleeve of the clean nightwear (pajamas), pass the drip bottle through first and then pass the arm through."
+        ]
+      },
+      "why": "The rule for changing clothes is 脱健着患: take off from the healthy side, put on from the affected side. The arm with the drip is treated as the affected side, so the left sleeve comes off first and the right sleeve goes on first. For the clean right sleeve, the bottle and line are passed through the sleeve first, from the inside out through the cuff, and the arm follows. 点滴静脈内注射 (intravenous drip infusion); 寝衣 (nightwear); 袖 (sleeve); 脱がせる (to undress someone); 着せる (to dress someone).",
+      "each": [
+        "Incorrect: Undress the free left arm first; the right sleeve, on the arm with the line, comes off last so that this arm is moved as little as possible.",
+        "Incorrect: The bottle must stay higher than the puncture site; laid on the bed, the drip stops and blood can flow back into the line.",
+        "Incorrect: Dress the arm with the drip first, so the right sleeve goes on before the left.",
+        "Correct: Bottle first, then the arm, through the right sleeve; the line then runs through the sleeve without being disconnected."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A041",
+      "subject": "kiso",
+      "en": {
+        "stem": "Which hemostasis method is chosen for bleeding from an incised wound of the head?",
+        "options": [
+          "Tourniquet method",
+          "Tampon (packing) method",
+          "Indirect pressure hemostasis",
+          "Direct pressure hemostasis"
+        ]
+      },
+      "why": "For external bleeding the first choice is 直接圧迫止血法 (direct pressure): clean gauze or cloth is laid on the wound and pressed firmly with the hand. The scalp bleeds freely but lies directly on the skull, so pressure on the wound itself controls the bleeding well. A tourniquet cannot be applied to the head, and the other two methods are for other situations. 切創 (incised wound, a cut); 出血 (bleeding); 止血法 (method of stopping bleeding); 選択する (to choose).",
+      "each": [
+        "Incorrect: 止血帯法 (tourniquet) is for heavy bleeding from an arm or leg that direct pressure cannot control; it cannot be used on the head.",
+        "Incorrect: タンポン法 (packing) fills a cavity such as the nose or a deep wound with gauze; a cut on the scalp is not packed.",
+        "Incorrect: 間接圧迫止血法 (indirect pressure) presses the artery on the heart side of the wound against bone; it supplements direct pressure and is not the first choice.",
+        "Correct: Pressing directly on the wound through gauze is the basic and most reliable method, and it works well on the scalp."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A042",
+      "subject": "zaitaku",
+      "en": {
+        "stem": "Which is correct about care management for an older person receiving care at home?",
+        "options": [
+          "In providing services, the judgment of professionals is given priority.",
+          "The older person himself or herself is a member of the service providers' meeting.",
+          "Informal services are not included in the service plan.",
+          "The community comprehensive support center draws up the facility service plan."
+        ]
+      },
+      "why": "The サービス担当者会議 (service providers' meeting, the care conference) is called by the care manager to settle the care plan, and the ministry's standards for home care support say it is held with the participation of the user and the family as its basis. The older person is therefore a member, not only the subject of the meeting. Care management starts from the user's own choice. 在宅療養中 (receiving care at home); 高齢者本人 (the older person himself or herself); 構成員 (member); 優先する (to give priority).",
+      "each": [
+        "Incorrect: The wishes and the choice of the user come first (利用者本位, 自己決定); professionals advise and propose, they do not decide in the user's place.",
+        "Correct: The user and the family take part in the meeting with the care manager and the staff in charge of each service in the plan.",
+        "Incorrect: インフォーマルサービス (informal support from family, neighbors, volunteers) is to be written into the plan together with the insurance services.",
+        "Incorrect: A 施設サービス計画 (facility service plan) is written by the care manager of the care facility; the 地域包括支援センター handles care-prevention plans for people at support levels."
+      ],
+      "japan": "介護保険法 (Long-Term Care Insurance Act). ケアマネジメント is the work of the 介護支援専門員 (care manager): assessment, draft plan, サービス担当者会議, delivery of services, monitoring. For a person at home certified as 要介護 (care levels 1 to 5), a care manager of a 居宅介護支援事業所 (home care support office) writes the 居宅サービス計画. For 要支援 (support levels 1 and 2), the 介護予防サービス計画 (care-prevention plan) is the business of the 地域包括支援センター (community comprehensive support center), which municipalities set up. For a resident of a care facility, the facility's own care manager writes the 施設サービス計画. The standards for home care support (Article 13) say the meeting is based on the participation of the user and family, and ask the care manager to try to place in the plan services outside the insurance as well, including voluntary activities of local residents.",
+      "refs": [
+        { "label": "e-Gov 法令検索 law data (XML): 指定居宅介護支援等の事業の人員及び運営に関する基準, Article 13 items 4 and 9", "url": "https://laws.e-gov.go.jp/api/1/lawdata/411M50000100038" },
+        { "label": "e-Gov 法令検索 law data (XML): 介護保険法, Articles 8, 8-2, 115-46", "url": "https://laws.e-gov.go.jp/api/1/lawdata/409AC0000000123" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A043",
+      "subject": "zaitaku",
+      "en": {
+        "stem": "Which is correct about the visiting nursing instruction form?",
+        "options": [
+          "It is issued after visiting nursing has started.",
+          "The medical devices in use are recorded on it.",
+          "The visiting nursing instruction period is a maximum of 5 months.",
+          "The manager of the visiting nursing station can issue it."
+        ]
+      },
+      "why": "A 訪問看護指示書 (visiting nursing instruction form) is the written instruction that the 主治医 (attending physician) gives to a visiting nursing station, and visits are made on the basis of it. The standard form has a section 装着・使用医療機器等 (medical devices fitted or in use), listing for example oxygen therapy, suction device, ventilator, indwelling catheter, tube feeding and stoma. The period of one instruction is at most 6 months. 発行 and 交付 (issuing a document); 記載される (is written down); 管理者 (manager).",
+      "each": [
+        "Incorrect: The instruction comes first. Visiting nursing is given on the basis of the physician's written instruction, so the form is issued before the visits start.",
+        "Correct: The form has a section for the devices in use, for example oxygen therapy, suction device, ventilator, infusion pump, tube feeding, indwelling catheter, tracheal cannula, stoma.",
+        "Incorrect: The physician writes the period on the form, and the longest allowed is 6 months, not 5.",
+        "Incorrect: Only the attending physician issues it. The station receives it and sends the physician its 訪問看護計画書 (care plan) and 訪問看護報告書 (report)."
+      ],
+      "japan": "訪問看護 (visiting nursing, home-visit nursing) is given from a 訪問看護ステーション (visiting nursing station) under medical insurance or under long-term care insurance; in both cases the 主治医 must first issue a 訪問看護指示書. The ministry's form (別紙様式16) has: the instruction period, main diagnoses, present condition and drugs, level of independence in daily life, depth of pressure ulcers, devices fitted or in use, points of caution and instructions, emergency contact. It is valid for up to 6 months. When the condition suddenly worsens, the physician can add a 特別訪問看護指示書 (special instruction), which allows frequent visits under medical insurance for up to 14 days.",
+      "refs": [
+        { "label": "厚生労働省 別紙様式16 訪問看護指示書・在宅患者訪問点滴注射指示書 (form)", "url": "https://www.mhlw.go.jp/content/12400000/000778219.docx" },
+        { "label": "厚生労働省 保発0305第12号 (令和6年3月5日) 訪問看護療養費に係る指定訪問看護の費用の額の算定方法の一部改正に伴う実施上の留意事項について", "url": "https://www.mhlw.go.jp/content/12404000/001241054.pdf" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A044",
+      "subject": "zaitaku",
+      "en": {
+        "stem": "Which is a correct question for a visiting nurse to check a user's instrumental activities of daily living (IADL)?",
+        "options": [
+          "\"Can you do your laundry yourself?\"",
+          "\"Can you change your clothes by yourself?\"",
+          "\"Can you eat your meals yourself?\"",
+          "\"Can you take a bath by yourself?\""
+        ]
+      },
+      "why": "手段的日常生活動作 (IADL, instrumental activities of daily living) are the more complex activities needed to live independently at home and in the community: using the telephone, shopping, preparing meals, housework, laundry, going out by transport, managing medicines and managing money. 洗濯 (laundry) is one of them. Dressing, eating and bathing are basic ADL, the activities of looking after one's own body. 利用者 (user, the person receiving the service); 確認する (to check); 自分で and 1人で (by oneself).",
+      "each": [
+        "Correct: Doing the laundry is a household task, one of the IADL items in Lawton's scale.",
+        "Incorrect: 着替え (changing clothes, dressing) is a basic ADL, assessed for example with the Barthel Index.",
+        "Incorrect: Eating by oneself is a basic ADL. The IADL item about food is preparing the meal, not eating it.",
+        "Incorrect: Bathing (お風呂に入る is to take a bath) is a basic ADL."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A045",
+      "subject": "zaitaku",
+      "en": {
+        "stem": "Mr. A (80 years old, male) underwent colostomy surgery (creation of an artificial anus) and was discharged home. For stoma management, he uses visiting nursing once a week. Mr. A wishes to go by train to see his grandchild, who lives in a neighboring prefecture.\nWhich is the most appropriate goal toward Mr. A's outing?",
+        "options": [
+          "He can take meals that avoid dietary fiber.",
+          "He can deal with it if the appliance comes off.",
+          "He can understand the skin problems that are likely to occur.",
+          "He knows where to buy the supplies needed for changing the appliance."
+        ]
+      },
+      "why": "The goal has to fit the wish. A train journey to another prefecture means hours away from home, with no nurse at hand. The trouble most likely to spoil the outing is the 装具 (stoma appliance, the pouch and skin barrier) leaking or coming off, so being able to deal with that himself, carrying a spare set and changing it in a toilet, is what makes the trip possible. 外出に向けた目標 (a goal toward going out); 最も適切 (most appropriate); 剝がれる (to come unstuck, peel off); 対処できる (can deal with).",
+      "each": [
+        "Incorrect: Avoiding fiber is not a general rule for a person with a stoma, and it does not prepare him for trouble on the journey.",
+        "Correct: If he can change or fix the appliance away from home, with spare supplies in his bag, he can travel with confidence.",
+        "Incorrect: Understanding 皮膚障害 (skin problems around the stoma) belongs to everyday stoma care; it is not specific to going out.",
+        "Incorrect: Knowing where to buy supplies matters for daily management at home; on the trip he needs to carry them and be able to use them."
+      ],
+      "japan": "A person with a stoma is called an オストメイト (ostomate) in Japan. Many stations, public buildings and shopping centers have multipurpose toilets equipped for ostomates, shown by the オストメイトマーク sign, where a pouch can be emptied or an appliance changed. A person with a permanent stoma can apply for a 身体障害者手帳 (physical disability certificate), and municipalities then provide stoma appliances as 日常生活用具 (daily living equipment); the details differ by municipality.",
+      "check": { "reviewed": false }
+    }
+  ],
+  "scenarios": []
+}

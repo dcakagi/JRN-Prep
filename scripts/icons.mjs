@@ -10,10 +10,10 @@ const out = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'publi
 
 const page = (size) => `<!doctype html><meta charset="utf-8"><style>
   html, body { margin: 0; }
-  div { width: ${size}px; height: ${size}px; background: #b5442c; color: #faf8f4; display: grid; place-items: center;
+  div { width: ${size}px; height: ${size}px; background: #1f6f66; color: #f7f9f8; display: grid; place-items: center;
         font: 700 ${size * 0.56}px/1 "Noto Serif CJK JP", "Noto Sans CJK JP", "Hiragino Mincho ProN", serif; }
   span { transform: translateY(-3%); }
-</style><div><span>験</span></div>`
+</style><div><span>看</span></div>`
 
 const browser = await chromium.launch()
 for (const [name, size] of [['icon-192.png', 192], ['icon-512.png', 512], ['apple-touch-icon.png', 180]]) {

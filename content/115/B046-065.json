@@ -1,0 +1,459 @@
+{
+  "questions": [
+    {
+      "id": "115B046",
+      "subject": "seijin",
+      "en": {
+        "stem": "Mr. A (58 years old, male) was spraying an organophosphate insecticide during farm work when sudden nausea, headache and difficulty breathing appeared, so he was brought in by ambulance. On arrival, his breathing was rapid and labored, he was drooling, and miosis was observed.\nWhich drug is given to Mr. A immediately?",
+        "options": [
+          "Vitamin K preparation",
+          "Oxycodone hydrochloride",
+          "Vancomycin hydrochloride",
+          "Atropine sulfate hydrate"
+        ]
+      },
+      "why": "有機リン (organophosphate) insecticides block cholinesterase, so acetylcholine builds up and the parasympathetic nerves are overstimulated: 縮瞳 (miosis, small pupils), 流涎 (drooling), heavy airway secretions and breathing difficulty. アトロピン硫酸塩水和物 (atropine sulfate hydrate) blocks the muscarinic receptors and is given at once, repeated until the secretions dry. Pralidoxime, called PAM in Japan, is added to reactivate the enzyme. 直ちに投与される means 'is given immediately'.",
+      "each": [
+        "Incorrect: ビタミンK製剤 (vitamin K) reverses warfarin and treats bleeding from vitamin K deficiency; it does nothing for cholinesterase.",
+        "Incorrect: オキシコドン (oxycodone) is an opioid painkiller; it would itself cause miosis and depress breathing.",
+        "Incorrect: バンコマイシン (vancomycin) is an antibiotic for infections such as MRSA, not an antidote.",
+        "Correct: アトロピン (atropine) is the anticholinergic antidote; it reverses the muscarinic signs of organophosphate poisoning."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B047",
+      "subject": "seijin",
+      "en": {
+        "stem": "Which is correct as the purpose of respite care for family caregivers of patients with chronic disease?",
+        "options": [
+          "Rest for the family caregiver",
+          "Interaction among family caregivers",
+          "Subsidy for home service fees",
+          "Teaching care methods to the family caregiver"
+        ]
+      },
+      "why": "レスパイト (respite) means a break. レスパイトケア hands the care to someone else for a short time so that the 家族介護者 (family caregiver) can rest and recover, and so that care at home can go on for a long time. The word that decides the question is 休養 (rest). Meeting other caregivers, money and teaching are other kinds of family support, not the purpose of respite care.",
+      "each": [
+        "Correct: 休養 (rest) for the caregiver is what respite means; care is taken over by others for a short time.",
+        "Incorrect: 交流 (interaction) among caregivers is the aim of family associations and self-help groups, not of respite care.",
+        "Incorrect: Respite care is a service, not a 補助 (subsidy); it does not pay the fees of 居宅サービス (home services).",
+        "Incorrect: 介護方法の指導 (teaching care methods) is caregiver education; respite gives time away from caring."
+      ],
+      "japan": "In Japan respite is given mainly through 介護保険 (long-term care insurance) services: 短期入所 (short stay, ショートステイ) and 通所介護 (day service, デイサービス). Some hospitals also accept レスパイト入院 (respite admission) for people who need medical care at home.",
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B048",
+      "subject": "seijin",
+      "en": {
+        "stem": "In discharge teaching for an adult patient with unstable angina, which explanation of the nitrate drug used at the time of a chest pain attack is correct?",
+        "options": [
+          "\"Please store it in the refrigerator.\"",
+          "\"The effect appears about 15 minutes after use.\"",
+          "\"When the pain is strong, please chew it up.\"",
+          "\"After using it, please do not stand up suddenly.\""
+        ]
+      },
+      "why": "硝酸薬 (nitrates) for an attack, such as nitroglycerin, are taken 舌下 (under the tongue) or as a mouth spray and widen the blood vessels within one to two minutes. The same widening lowers blood pressure, so dizziness or fainting can follow, above all on standing: 起立性低血圧 (orthostatic hypotension). The patient is taught to sit down to take it and afterwards 急に立ち上がらない (not to stand up suddenly).",
+      "each": [
+        "Incorrect: The tablets are kept at room temperature, away from light and moisture, and carried at all times; 冷蔵庫 (refrigerator) storage is not taught.",
+        "Incorrect: A sublingual nitrate works within about 1 to 2 minutes. Pain that is still there after 15 minutes is a reason to call an ambulance.",
+        "Incorrect: The tablet is left under the tongue to dissolve, not かみ砕く (chewed); swallowed nitroglycerin is inactivated in the liver.",
+        "Correct: Vasodilation can drop the blood pressure, so the patient sits to take it and avoids standing up suddenly."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B049",
+      "subject": "seijin",
+      "en": {
+        "stem": "Which disease is an indication for hepatic arterial embolization (TAE)?",
+        "options": [
+          "Hepatic cyst",
+          "Fatty liver",
+          "Hepatocellular carcinoma",
+          "Acute hepatitis A"
+        ]
+      },
+      "why": "肝細胞癌 (hepatocellular carcinoma) is a tumor rich in blood vessels and is fed almost only by the hepatic artery, while normal liver receives most of its blood from the portal vein. 肝動脈塞栓術 (hepatic arterial embolization, TAE) passes a catheter, usually from the femoral artery, to the artery feeding the tumor and blocks it, so the tumor dies and the rest of the liver survives. 適応 means 'indication'.",
+      "each": [
+        "Incorrect: 肝囊胞 (hepatic cyst) is a benign sac of fluid; most are only observed, and large ones are drained.",
+        "Incorrect: 脂肪肝 (fatty liver) is treated with diet, exercise and stopping alcohol, not by blocking an artery.",
+        "Correct: 肝細胞癌 (hepatocellular carcinoma) lives on hepatic arterial blood, so embolizing that artery causes the tumor to necrose.",
+        "Incorrect: 急性A型肝炎 (acute hepatitis A) is a viral infection managed with rest and supportive care."
+      ],
+      "japan": "Japanese texts also write TACE, 肝動脈化学塞栓療法 (transcatheter arterial chemoembolization): the same embolization with an anticancer drug added.",
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B050",
+      "subject": "seijin",
+      "en": {
+        "stem": "Which is correct about the symptoms of an adult diagnosed with polymyositis?",
+        "options": [
+          "There is erythema on both cheeks.",
+          "The ankle joints cannot be moved.",
+          "Objects cannot be lifted.",
+          "The fingers turn white with heat stimulation."
+        ]
+      },
+      "why": "多発性筋炎 (polymyositis) is an autoimmune inflammation of skeletal muscle. It weakens the 近位筋 (proximal muscles, those near the trunk) on both sides: shoulders, upper arms, hips, thighs and neck. So the person cannot raise the arms or 物を持ち上げる (lift objects), and has trouble standing up from a chair or climbing stairs. Distal movements such as the ankle are kept until late, and polymyositis has no skin rash.",
+      "each": [
+        "Incorrect: 両頰の紅斑 (erythema on both cheeks) is the butterfly rash of systemic lupus erythematosus.",
+        "Incorrect: Moving the 足関節 (ankle) uses distal muscles; polymyositis mainly weakens proximal muscles of the shoulders and hips.",
+        "Correct: Weak shoulder and upper-arm muscles make it hard to lift objects or raise the arms.",
+        "Incorrect: Fingers turning white is the Raynaud phenomenon, and it is set off by cold, not by 温熱刺激 (heat stimulation)."
+      ],
+      "japan": "多発性筋炎 and 皮膚筋炎 (dermatomyositis, the form with skin signs) are listed together as one 指定難病 (designated intractable disease); patients who meet the criteria get public help with medical costs.",
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B051",
+      "subject": "seijin",
+      "en": {
+        "stem": "Which is correct regarding fundus photocoagulation therapy in adults?",
+        "options": [
+          "The pupil is constricted.",
+          "Intravenous anesthesia is given.",
+          "The surface of the eyeball is disinfected.",
+          "A contact lens for laser use is put on."
+        ]
+      },
+      "why": "眼底光凝固療法 (fundus photocoagulation) burns small spots of the retina with a laser, for example in diabetic retinopathy or a retinal tear. The pupil is opened wide with 散瞳 (mydriasis) eye drops, the cornea is numbed with anesthetic eye drops, and a レーザー用のコンタクトレンズ (contact lens for laser) is placed on the eye to keep it open and focus the beam on the retina. It is done sitting, as an outpatient, with no incision.",
+      "each": [
+        "Incorrect: The pupil must be dilated (散瞳) so that the retina can be seen and treated; 縮瞳 (miosis) would hide it.",
+        "Incorrect: 点眼麻酔 (eye-drop anesthesia) is enough; 静脈麻酔 (intravenous anesthesia) is not needed for a seated, awake adult.",
+        "Incorrect: Nothing is cut or inserted, so the eye surface is not disinfected as it is before eye surgery.",
+        "Correct: A special contact lens is put on the anesthetized cornea to focus the laser on the fundus."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B052",
+      "subject": "seijin",
+      "en": {
+        "stem": "Which is correct about Ménière disease?",
+        "options": [
+          "It is accompanied by tinnitus.",
+          "It occurs most often at age 70 and over.",
+          "Floating-type dizziness appears.",
+          "The function of the cochlea is preserved."
+        ]
+      },
+      "why": "メニエール病 comes from 内リンパ水腫 (endolymphatic hydrops) in the inner ear. Its attacks are 回転性めまい (rotatory vertigo, the room spins) lasting ten minutes or more and returning again and again, together with cochlear symptoms, usually in one ear: 耳鳴 (tinnitus), 難聴 (hearing loss) and a feeling that the ear is blocked. Because the cochlea is affected too, hearing is not preserved.",
+      "each": [
+        "Correct: 耳鳴 (tinnitus) comes with the vertigo attacks, along with hearing loss and a blocked feeling in the ear.",
+        "Incorrect: It typically begins in the 30s to 50s, not 70歳以上 (age 70 and over).",
+        "Incorrect: The vertigo is rotatory (回転性); 浮動性めまい is a floating, swaying dizziness seen in other conditions.",
+        "Incorrect: The 蝸牛 (cochlea) is involved, giving sensorineural hearing loss that goes up and down with the attacks."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B053",
+      "subject": "seijin",
+      "en": {
+        "stem": "In an adult with bladder cancer who is scheduled for surgical treatment, which symptom requires an urgent response?",
+        "options": [
+          "Sensation of residual urine",
+          "Urinary retention",
+          "Pain on urination",
+          "Urinary frequency"
+        ]
+      },
+      "why": "尿閉 (urinary retention) means the bladder is full but urine cannot be passed. In 膀胱癌 (bladder cancer) the tumor bleeds, and blood clots or the tumor itself can block the outlet; clot retention is called 膀胱タンポナーデ (bladder tamponade). The bladder is overstretched with severe pain, and back pressure can lead to hydronephrosis and kidney failure, so drainage by catheter and bladder washout are needed at once. 緊急の対応 means 'urgent response'.",
+      "each": [
+        "Incorrect: 残尿感 (feeling of incomplete emptying) is a bladder irritation symptom; unpleasant, but urine is still passing.",
+        "Correct: 尿閉 (urinary retention) needs immediate drainage to relieve the pain and protect the kidneys.",
+        "Incorrect: 排尿痛 (pain on urination) suggests irritation or infection and is assessed, but it is not an emergency.",
+        "Incorrect: 頻尿 (frequent urination) is common with bladder tumors and is not dangerous by itself."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B054",
+      "subject": "seijin",
+      "en": {
+        "stem": "Which is correct about breast ultrasonography?",
+        "options": [
+          "It is performed in the prone position.",
+          "It can also be received during pregnancy.",
+          "The breast is pressed between plate-like objects.",
+          "It easily finds calcified lesions."
+        ]
+      },
+      "why": "乳房超音波検査 (breast ultrasonography) uses sound waves, not X-rays, so there is no radiation exposure and it can be done 妊娠中 (during pregnancy) and in young women with dense breasts. The woman lies 仰臥位 (supine) with the arm raised, and a probe with gel is moved over the breast. Pressing the breast between plates and finding 石灰化 (calcification) both describe マンモグラフィ (mammography).",
+      "each": [
+        "Incorrect: It is done supine (仰臥位) with the arm raised, not 腹臥位 (prone).",
+        "Correct: No radiation is used, so a pregnant woman can have the examination.",
+        "Incorrect: Pressing the breast flat between plates is mammography, which is an X-ray examination.",
+        "Incorrect: Fine 石灰化 (calcifications) are found best by mammography; ultrasound is better at showing masses."
+      ],
+      "japan": "The breast cancer screening that the ministry recommends municipalities to offer is an interview plus mammography, once every 2 years, for women aged 40 and over. Ultrasound is not the screening test in that program; it is used for further examination and in optional checkups.",
+      "refs": [
+        { "label": "厚生労働省 がん検診 (table of screenings recommended by the national guideline)", "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000059490.html" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B055",
+      "subject": "ronen",
+      "en": {
+        "stem": "Among assessments of cognitive function, which one includes an item that prompts the older person to act by a three-stage command?",
+        "options": [
+          "Clinical Dementia Rating (CDR)",
+          "Functional Assessment Staging (FAST)",
+          "Hasegawa Dementia Scale-Revised (HDS-R)",
+          "Mini-Mental State Examination (MMSE)"
+        ]
+      },
+      "why": "The MMSE has 11 items, and some ask the person to act, not only to answer; the stem's 行動を促す means 'prompt to act'. One is the 3段階の命令 (three-stage command), for example: take this paper in your right hand, fold it in half, put it on the desk. Others are reading and obeying a sentence, writing a sentence and copying a figure. HDS-R is made only of spoken questions. CDR and FAST are not tests given to the person; staff judge the stage from observation and from what the family reports.",
+      "each": [
+        "Incorrect: CDR grades the severity of dementia from interviews with the person and the family; no commands are given.",
+        "Incorrect: FAST places Alzheimer-type dementia in seven stages by observing how the person functions in daily life.",
+        "Incorrect: HDS-R has nine spoken questions on orientation, memory and calculation; it has no action tasks.",
+        "Correct: MMSE includes the three-stage command, as well as reading, writing and copying a figure."
+      ],
+      "japan": "HDS-R, the 長谷川式 scale, was developed in Japan and is used beside the MMSE in Japanese hospitals and care facilities. Both are scored out of 30; dementia is suspected at 20 or below on HDS-R and at 23 or below on MMSE.",
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B056",
+      "subject": "ronen",
+      "en": {
+        "stem": "Which is a characteristic of senile pruritus?",
+        "options": [
+          "It is related to a history of varicella infection.",
+          "The extent of the symptoms is generalized (the whole body).",
+          "The treatment is removal of the causative substance.",
+          "It is an erythematous papule accompanied by strong itching."
+        ]
+      },
+      "why": "老人性皮膚搔痒症 (senile pruritus) is 搔痒 (itching) with no visible rash that explains it. With age, sebum, sweat and the water held in the horny layer decrease, the skin dries (ドライスキン), and itch is felt more easily. The itch covers wide areas of the body, that is, it is 全身性 (generalized), and it is worse in dry winter air. Care is moisturizing and avoiding hot baths and hard scrubbing.",
+      "each": [
+        "Incorrect: Past 水痘 (varicella) infection is the background of 帯状疱疹 (herpes zoster), a painful rash along one dermatome.",
+        "Correct: The itch is generalized (全身性), over the trunk and limbs wherever the skin is dry.",
+        "Incorrect: Removing a 原因物質 (causative substance) is the treatment of contact dermatitis; here the cause is dry, aged skin.",
+        "Incorrect: There is no primary rash; 紅斑性丘疹 (erythematous papules) with strong itching suggest another disease, such as scabies."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B057",
+      "subject": "ronen",
+      "en": {
+        "stem": "Which is \"forgetfulness\" due to aging?",
+        "options": [
+          "Does not remember having eaten dinner last night.",
+          "Forgot that a telephone call had come from the family.",
+          "On seeing a friend's face, it took time to recall the name.",
+          "Went out shopping, but does not know where he or she is now."
+        ]
+      },
+      "why": "加齢によるもの忘れ (forgetfulness from aging) loses only a part of an experience, typically a name; the person knows that something is forgotten, and it comes back with time or a hint. In 認知症 (dementia) the whole experience is lost, 体験全体を忘れる: that a meal was eaten, that a call came. Orientation to place also fails. Slow recall of a friend's name is therefore the normal kind.",
+      "each": [
+        "Incorrect: Forgetting the whole event of eating dinner, not just what was eaten, is the memory loss of dementia.",
+        "Incorrect: Forgetting that the call happened at all is loss of a whole experience, typical of dementia.",
+        "Correct: The name does come back, only slowly; slower recall with the memory itself intact is normal aging.",
+        "Incorrect: Not knowing where one is now is 見当識障害 (disorientation), a core symptom of dementia."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B058",
+      "subject": "ronen",
+      "en": {
+        "stem": "Mr. A (70 years old, male) lives alone and is independent in activities of daily living (ADL). He is on oral medication for hypertension. At a clinic visit, Mr. A consulted the nurse: \"Lately I get sleepy in the daytime and cannot sleep well at night. What should I do?\"\nThe figure shows how Mr. A spends one day.\nWhich explanation by the nurse to Mr. A is appropriate?",
+        "options": [
+          "Add a walk in the morning.",
+          "Take a bath after lunch.",
+          "Lengthen the time of the afternoon nap.",
+          "Do not take fluids after dinner."
+        ]
+      },
+      "why": "The 24-hour chart shows a day with almost no activity: テレビを観る (watching television) from morning to evening, bed at about 19:00 and rising at about 4:00 (some 9 hours in bed), with 中途覚醒 (waking in the night) three times for the toilet. Little daytime activity and a long time in bed make sleep shallow and broken. A morning walk adds exercise and daylight, which strengthen the body clock and the contrast between day and night. 午睡 is an afternoon nap.",
+      "each": [
+        "Correct: 午前中の散歩 (a morning walk) raises daytime activity and light exposure, so daytime sleepiness falls and night sleep deepens.",
+        "Incorrect: A bath one to two hours before bed helps falling asleep; moving it to after lunch loses that effect.",
+        "Incorrect: A longer 午睡 (afternoon nap) takes away sleep at night; his 30 minutes should not be extended.",
+        "Incorrect: Taking no fluids after dinner risks dehydration in an older person; only excess in the evening is avoided."
+      ],
+      "japan": "The ministry's 健康づくりのための睡眠ガイド2023 (Sleep Guide for Health Promotion 2023) advises older people to keep time in bed below about 8 hours, to avoid long daytime naps, to be active in the day and to get daylight. It also says a bath about 1 to 2 hours before bedtime makes it easier to fall asleep.",
+      "refs": [
+        { "label": "厚生労働省 健康づくりのための睡眠ガイド2023 (高齢者版 and 睡眠環境 sections)", "url": "https://www.mhlw.go.jp/content/001305530.pdf" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B059",
+      "subject": "ronen",
+      "en": {
+        "stem": "Mr. A (77 years old, male) lives with his wife (80 years old), just the two of them. He was diagnosed with dementia 5 years ago. Recently Mr. A has often refused his wife's assistance and shouted, so he began to use outpatient day care. When the nurse at the day care facility suggested a bath, he answered, \"I'll leave it for today,\" and \"I'm busy now and have no time.\"\nWhich response by the nurse to Mr. A is appropriate?",
+        "options": [
+          "From now on, give a full-body bed bath.",
+          "Explain how to use the bathtub.",
+          "Recommend that he bathe at home.",
+          "After leaving some time, suggest a bath again."
+        ]
+      },
+      "why": "A person with 認知症 (dementia) who refuses care usually has a reason he cannot explain: he does not understand the situation, feels anxious or ashamed, or just does not feel like it now. Forcing or arguing only strengthens 拒否 (refusal) and anger. The nurse accepts his words, waits, and invites him again later, 時間をおいて (after leaving some time), perhaps with different words or a different person, because his mood changes with time.",
+      "each": [
+        "Incorrect: Deciding on 全身清拭 (full-body bed bath) from now on after one refusal takes away his chance to bathe.",
+        "Incorrect: He did not say he cannot use the tub; explaining it does not answer his feeling of not wanting to bathe now.",
+        "Incorrect: At home he refuses his wife's help, and she is 80; sending bathing back home adds to her burden.",
+        "Correct: Respect the refusal for now and suggest the bath again later, when his mood has changed."
+      ],
+      "japan": "通所介護 (outpatient day care, デイサービス) is a 介護保険 (long-term care insurance) service: the person is taken to a facility for the day and receives meals, bathing and functional training, then returns home. It also gives the family caregiver time to rest.",
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B060",
+      "subject": "shoni",
+      "en": {
+        "stem": "Which is correct as an anatomical characteristic of the respiratory organs of infants?",
+        "options": [
+          "The ribs are almost horizontal.",
+          "The number of alveoli is greater than in adults.",
+          "The transverse diameter of the thorax is twice the anteroposterior diameter.",
+          "The inner diameter of the airway is relatively wide compared with adults."
+        ]
+      },
+      "why": "In an 乳児 (infant) the 肋骨 (ribs) run almost horizontally, 水平位, and the chest is round like a barrel, so lifting the ribs hardly enlarges it. Breathing therefore depends on the diaphragm: 腹式呼吸 (abdominal breathing). The alveoli are few and the airways narrow, so infants breathe fast, tire easily and obstruct easily. With growth the ribs slope downward and the chest becomes wider than it is deep.",
+      "each": [
+        "Correct: Horizontal ribs are the infant pattern; they limit chest expansion, so breathing is abdominal.",
+        "Incorrect: Alveoli are far fewer in infancy and increase in number through childhood.",
+        "Incorrect: The infant thorax is nearly round: 前後径 (anteroposterior) and 左右径 (transverse) diameters are about equal.",
+        "Incorrect: Infant airways are narrow, so a little swelling or secretion raises resistance and blocks them easily."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B061",
+      "subject": "shoni",
+      "en": {
+        "stem": "Which is correct as a standard for suspension of attendance for school infectious diseases?",
+        "options": [
+          "Measles: until the fever resolves.",
+          "Erythema infectiosum: until the erythema disappears.",
+          "Varicella: until all of the rash has crusted over.",
+          "Mumps: until 7 days have passed after the swelling disappears."
+        ]
+      },
+      "why": "The periods of 出席停止 (suspension of attendance) are fixed by regulation. For 水痘 (varicella) it is until all the rash has formed crusts, 痂皮化, because crusted lesions no longer spread the virus. Measles is until 3 days have passed after the fever resolves. Mumps is until 5 days have passed after the gland swelling began and the child's general condition is good. 伝染性紅斑 (erythema infectiosum) has no fixed period.",
+      "each": [
+        "Incorrect: 麻しん (measles) is until 3 days have passed after the fever resolves, not the day it resolves.",
+        "Incorrect: 伝染性紅斑 is not a class 2 disease; once the rash appears the child is hardly infectious and may attend if well.",
+        "Correct: 水痘 (varicella) is until every lesion has crusted over (痂皮化).",
+        "Incorrect: 流行性耳下腺炎 (mumps) is until 5 days after the swelling appeared and the general condition is good."
+      ],
+      "japan": "学校保健安全法 (School Health and Safety Act) lets the principal suspend the attendance of a pupil who has an infectious disease. 学校保健安全法施行規則 (its Enforcement Regulations), Articles 18 and 19, sort the diseases into 第一種, 第二種 and 第三種 (class 1 to 3) and give the period for each. Others to know: influenza, until 5 days after onset and 2 days after the fever resolves (3 days for 幼児, preschool children); rubella, until the rash disappears; pertussis, until the typical cough stops or 5 days of proper antibiotics are completed.",
+      "refs": [
+        { "label": "学校保健安全法施行規則 第18条・第19条 (e-Gov法令検索)", "url": "https://laws.e-gov.go.jp/law/333M50000080018" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B062",
+      "subject": "shoni",
+      "en": {
+        "stem": "A-chan (4 years old, girl) has had a continuing fever since 1 month ago, and was referred to a university hospital and admitted. It was decided to perform bone marrow aspiration under sedation with intravenous anesthesia.\nWhich is appropriate at the time of the examination?",
+        "options": [
+          "When the puncture site is the posterior superior iliac spine, the position is prone.",
+          "Bone marrow fluid is collected from the periosteum.",
+          "Immediately after the puncture, the puncture site is disinfected with an iodine-based disinfectant.",
+          "After the examination ends, the horizontal supine position is kept for 12 hours."
+        ]
+      },
+      "why": "骨髄穿刺 (bone marrow aspiration) in a child is usually done at the 上後腸骨棘 (posterior superior iliac spine), the bony point at the back of the pelvis. To expose it and to hold a sedated child steady, she is placed 腹臥位 (prone). The marrow is sucked from the marrow cavity inside the bone. When the needle comes out, the site is pressed firmly with sterile gauze, 圧迫止血 (pressure hemostasis), and she rests for a short time only.",
+      "each": [
+        "Correct: The posterior superior iliac spine is on the back of the pelvis, so the child lies prone (腹臥位).",
+        "Incorrect: Marrow is aspirated from the 骨髄腔 (marrow cavity); the 骨膜 (periosteum) is the pain-sensitive covering the needle passes through.",
+        "Incorrect: Right after the needle is withdrawn, the first step is firm pressure with sterile gauze to stop bleeding.",
+        "Incorrect: Rest after the test is short, roughly 30 minutes to an hour with pressure on the site; 12 hours is not needed."
+      ],
+      "check": {
+        "reviewed": false,
+        "note": "Option 3: procedure descriptions in Japan do apply povidone-iodine to the site after the needle is withdrawn (around the pressure haemostasis), so the reason the key rejects it is my inference that pressure comes first; I found no statement of the ministry's reasoning. The rest time in option 4 (about 30 minutes to 1 hour) is textbook knowledge that I could not confirm on a page opened in this session."
+      }
+    },
+    {
+      "id": "115B063",
+      "subject": "bosei",
+      "en": {
+        "stem": "Which can a worker request under the Act on Childcare Leave, Caregiver Leave, and Other Measures for the Welfare of Workers Caring for Children or Other Family Members (Child Care and Family Care Leave Act)?",
+        "options": [
+          "Childcare time",
+          "Postnatal leave",
+          "Childcare leave benefits",
+          "Shortening of working hours"
+        ]
+      },
+      "why": "Each option belongs to a different law. Under the 育児・介護休業法 (Child Care and Family Care Leave Act) the employer must provide 所定労働時間の短縮 (shortened scheduled working hours, 短時間勤務) to a worker raising a child under 3 who applies for it. 育児時間 (childcare time) and 産後休業 (postnatal leave) come from the 労働基準法 (Labor Standards Act), and 育児休業給付 (childcare leave benefits) from the 雇用保険法 (Employment Insurance Act).",
+      "each": [
+        "Incorrect: 育児時間 is in the Labor Standards Act: a woman raising a baby under 1 year may request two 30-minute periods a day.",
+        "Incorrect: 産後休業 is in the Labor Standards Act: for 8 weeks after birth the employer must not have the woman work, requested or not.",
+        "Incorrect: 育児休業給付 is money paid under the Employment Insurance Act to an insured worker on childcare leave.",
+        "Correct: Shortened working hours for a worker raising a child under 3 are a measure of the Child Care and Family Care Leave Act."
+      ],
+      "japan": "Sorting rights by law: 労働基準法 (Labor Standards Act) gives 産前休業 (leave from 6 weeks before the due date on request, 14 weeks for a multiple pregnancy), 産後休業 (8 weeks), 育児時間, a change to lighter work for a pregnant woman on request, and no overtime or night work for 妊産婦 (pregnant and postpartum women) on request. 育児・介護休業法 gives 育児休業 (childcare leave), 介護休業 (caregiver leave), 子の看護等休暇 (leave to nurse a sick child and for similar needs), 介護休暇 (short caregiver leave), and shortened hours, in principle 6 hours a day, for a child under 3. 雇用保険法 (Employment Insurance Act) pays 育児休業給付 and 介護休業給付.",
+      "refs": [
+        { "label": "育児休業、介護休業等育児又は家族介護を行う労働者の福祉に関する法律 第23条 (e-Gov法令検索)", "url": "https://laws.e-gov.go.jp/law/403AC0000000076" },
+        { "label": "労働基準法 第65条から第67条 (e-Gov法令検索)", "url": "https://laws.e-gov.go.jp/law/322AC0000000049" },
+        { "label": "厚生労働省 育児休業制度特設サイト 短時間勤務等の措置", "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/koyou_roudou/koyoukintou/ryouritsu/ikuji/shortworking/" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B064",
+      "subject": "bosei",
+      "en": {
+        "stem": "Which is a general infertility treatment?",
+        "options": [
+          "Embryo transfer",
+          "Intracytoplasmic sperm injection",
+          "Artificial insemination",
+          "In vitro fertilization"
+        ]
+      },
+      "why": "Japan divides infertility treatment in two. 一般不妊治療 (general infertility treatment) helps fertilization happen inside the woman's body: the timing method and 人工授精 (artificial insemination, prepared semen placed in the uterus). 生殖補助医療 (assisted reproductive technology, ART) handles eggs and embryos outside the body: 体外受精 (in vitro fertilization), 顕微授精 (intracytoplasmic sperm injection) and 胚移植 (embryo transfer).",
+      "each": [
+        "Incorrect: 胚移植 (embryo transfer) returns an embryo grown outside the body to the uterus; it is part of ART.",
+        "Incorrect: 顕微授精 (intracytoplasmic sperm injection) injects one sperm into an egg under a microscope; it is ART.",
+        "Correct: 人工授精 (artificial insemination) puts prepared semen into the uterus; fertilization happens in the body, so it is general treatment.",
+        "Incorrect: 体外受精 (in vitro fertilization) fertilizes collected eggs outside the body; it is ART."
+      ],
+      "japan": "Since April 2022 public health insurance covers both groups: 一般不妊治療 such as artificial insemination, and 生殖補助医療 such as in vitro fertilization and intracytoplasmic sperm injection, with the basic steps from egg retrieval to embryo transfer.",
+      "refs": [
+        { "label": "厚生労働省 不妊治療に関する取組", "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kodomo/kodomo_kosodate/boshi-hoken/funin-01_00004.html" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B065",
+      "subject": "bosei",
+      "en": {
+        "stem": "Which is transmitted by infection through the birth canal?",
+        "options": [
+          "Toxoplasma",
+          "Parvovirus",
+          "Group B hemolytic streptococcus",
+          "Adult T-cell leukemia virus"
+        ]
+      },
+      "why": "母子感染 (mother-to-child infection) has three routes: 経胎盤 (across the placenta), 経産道 (in the birth canal during delivery) and 経母乳 (through breast milk). B群溶血性レンサ球菌 (group B streptococcus, GBS) lives in the vagina and rectum of some healthy women and reaches the baby as it passes through the birth canal, causing neonatal sepsis, pneumonia or meningitis. Carriers found in late pregnancy are given an antibiotic drip during labor.",
+      "each": [
+        "Incorrect: トキソプラズマ (Toxoplasma) crosses the placenta when the mother is first infected during pregnancy; transplacental.",
+        "Incorrect: パルボウイルス (parvovirus B19) crosses the placenta and can cause fetal anemia and hydrops; transplacental.",
+        "Correct: GBS colonizes the vagina and infects the newborn during passage through the birth canal.",
+        "Incorrect: 成人T細胞白血病ウイルス (HTLV-1) passes from mother to child mainly through breast milk."
+      ],
+      "japan": "The virus in option 4 is HTLV-1, ヒトT細胞白血病ウイルス1型, the cause of adult T-cell leukemia. In Japan an HTLV-1 antibody test is part of the standard 妊婦健診 (prenatal checkups), because the main mother-to-child route is breast milk and feeding can be planned before birth.",
+      "refs": [
+        { "label": "厚生労働省 HTLV-1(ヒトT細胞白血病ウイルス1型)", "url": "https://www.mhlw.go.jp/bunya/kenkou/kekkaku-kansenshou29/" }
+      ],
+      "check": { "reviewed": false }
+    }
+  ],
+  "scenarios": []
+}

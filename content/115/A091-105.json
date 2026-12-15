@@ -1,0 +1,374 @@
+{
+  "questions": [
+    {
+      "id": "115A091",
+      "subject": "zaitaku",
+      "en": {
+        "stem": "Which explanation of the regional liaison clinical pathway, given to Mr. A by a nurse of the recovery-phase rehabilitation hospital, is appropriate?",
+        "options": [
+          "\"We will provide your treatment plan to the care manager.\"",
+          "\"The content of your treatment has been handed over to us from the acute-care hospital.\"",
+          "\"The medical social worker will decide your care services after discharge.\"",
+          "\"We will report the content of your rehabilitation to the municipality where you live.\""
+        ]
+      },
+      "why": "A 地域連携クリニカルパス (regional liaison clinical pathway) is one 診療計画 (treatment plan), made at the acute-care hospital and shared by every medical institution that treats the patient, from 急性期 (acute phase) through 回復期 (recovery phase) to the family clinic. The recovery-phase hospital therefore already knows the treatment given and the patient's state, and continues it without starting over: 引き継いでいます (we have taken it over). The pathway does not hand the plan to the care manager, let a social worker decide services, or report to the municipality.",
+      "each": [
+        "Incorrect: The pathway's 診療計画 (treatment plan) is shared among the medical institutions treating him; the 介護支援専門員 (care manager) writes a separate ケアプラン (care plan).",
+        "Correct: The recovery-phase hospital continues treatment along the plan received from the 急性期病院 (acute-care hospital), which is exactly what the pathway is for.",
+        "Incorrect: Mr. A chooses his own care services and the care manager plans them; a 医療ソーシャルワーカー (medical social worker) advises but does not decide.",
+        "Incorrect: The pathway links medical institutions; it has no step of reporting rehabilitation to the 市町村 (municipality)."
+      ],
+      "japan": "地域連携クリニカルパス, also written 地域連携クリティカルパス, is used in Japan for conditions such as stroke and hip fracture. The acute-care hospital, the 回復期リハビリテーション病院 (recovery-phase rehabilitation hospital) and the かかりつけ医 (family doctor) each have a stated part, and the patient is shown the whole course in advance. The aim is 地域完結型医療: care completed within the region, not within one hospital. The ministry's definition speaks of sharing among 医療機関 (medical institutions).",
+      "refs": [
+        { "label": "Ministry of Health, Labour and Welfare: 地域連携クリティカルパスとは (Central Social Insurance Medical Council material, 31 October 2007)", "url": "https://www.mhlw.go.jp/shingi/2007/10/dl/s1031-5e.pdf" }
+      ],
+      "check": { "reviewed": false, "note": "Key not doubted. Option 1 is the closest distractor: in practice hospitals do pass information to the care manager at discharge. It is explained as wrong on the ministry's definition, by which the pathway is the plan shared among the treating medical institutions." }
+    },
+    {
+      "id": "115A092",
+      "subject": "zaitaku",
+      "en": {
+        "stem": "One month after discharge, when his eldest son, who lives in the neighboring town, visited Mr. A's home, Mr. A was vomiting and had diarrhea. When Mr. A went to his regular clinic accompanied by his eldest son, he was diagnosed with infectious gastroenteritis. At the request of Mr. A's eldest son, the home-visit nurse made an extra visit to check Mr. A's physical condition.\nWhich response by the home-visit nurse at this time is correct?",
+        "options": [
+          "Submit a case notification of infectious gastroenteritis to the public health center.",
+          "Check whether Mr. A is managing to wash his hands with soap and running water.",
+          "Contact the care manager to have the home-visit care stopped.",
+          "Tell the eldest son to launder the clothing contaminated with vomit and hang it to dry indoors."
+        ]
+      },
+      "why": "Infectious gastroenteritis spreads by hand from stool and vomit, and for the viruses that usually cause it, such as norovirus, alcohol hand rub is no substitute for 手洗い (handwashing) with 石鹸と流水 (soap and running water). Mr. A lives alone and has right hemiparesis, so the nurse confirms that he can really do it: できているか確認する. The question asks 正しいのはどれか (which is correct). A 発生届 (case notification) is a physician's matter, home-visit care must go on, and soiled clothing needs disinfection, not ordinary washing.",
+      "each": [
+        "Incorrect: A 発生届 (case notification) is made by a physician, and 感染性胃腸炎 (infectious gastroenteritis) is reported only by designated sentinel clinics, never by a visiting nurse.",
+        "Correct: Washing with soap and running water removes the virus from the hands; with right hemiparesis he may not manage it, so the nurse checks.",
+        "Incorrect: He lives alone and needs 訪問介護 (home-visit care); the nurse shares infection precautions with the care manager and helpers instead of stopping it.",
+        "Incorrect: Ordinary washing does not inactivate the virus; clothing soiled with 吐物 (vomit) is disinfected with hot water or sodium hypochlorite and washed separately."
+      ],
+      "japan": "感染症法 (Infectious Diseases Control Law): 感染性胃腸炎 is a 五類感染症 (category V infectious disease) under 定点把握 (sentinel surveillance). Designated pediatric sentinel clinics report weekly totals to the 保健所 (public health center); other physicians do not notify single cases. The ministry's norovirus guidance: wash hands with soap and running water, for which alcohol hand rub is not a substitute; soiled linen is first washed gently in water with detergent, then disinfected by hot-water washing at 85 ℃ for 1 minute or more, or with sodium hypochlorite.",
+      "refs": [
+        { "label": "Ministry of Health, Labour and Welfare: 感染症法に基づく医師の届出のお願い (list of notifiable diseases; 感染性胃腸炎 under sentinel surveillance)", "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/kekkaku-kansenshou11/01.html" },
+        { "label": "Ministry of Health, Labour and Welfare: ノロウイルスに関するQ&A (handwashing; handling of soiled linen)", "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuchu/kanren/yobou/040204-1.html" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A093",
+      "subject": "zaitaku",
+      "en": {
+        "stem": "Two months after discharge, when the home-visit nurse visited, Mr. A's eldest son consulted her: \"Recently my father has come to talk to me a lot, but sometimes he gets irritated because what he wants to say does not get across. I don't know how to respond.\"\nRegarding communication with Mr. A, which advice to the family is appropriate?",
+        "options": [
+          "\"Let's ask Mr. A to say it again, many times over.\"",
+          "\"When Mr. A says something wrong, let's correct him.\"",
+          "\"Let's speak to Mr. A in short, easy-to-understand words.\"",
+          "\"Let's value what Mr. A expresses in words more than his facial expressions.\""
+        ]
+      },
+      "why": "Right hemiparesis with 失語 (aphasia) points to damage of the language area; intelligence and feelings are kept, so failing to get words out makes him イライラ (irritated). The listener adapts: speak slowly in 短くわかりやすい言葉 (short, easy-to-understand words), ask questions answerable by yes or no, wait without hurrying, and use gesture, pictures and facial expression. Asking back again and again (何度も聞き返す) or correcting slips (訂正する) adds pressure and makes him stop trying. The question asks for 家族への助言 (advice to the family).",
+      "each": [
+        "Incorrect: Asking back many times shows him he is not understood and raises his frustration; guess from the situation and confirm with yes or no questions.",
+        "Incorrect: Correcting 言い間違い (slips of speech) hurts his confidence and his wish to talk; if the meaning is clear, accept it.",
+        "Correct: Short, simple sentences spoken slowly are easier to follow in aphasia and keep the exchange calm for both sides.",
+        "Incorrect: The reverse is true. 表情 (facial expression), gesture and pointing carry what his words cannot, so they are watched closely."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A094",
+      "subject": "seijin",
+      "en": {
+        "stem": "From Mr. A's preoperative condition, which complication is most likely to occur after surgery?",
+        "options": [
+          "Bleeding",
+          "Atelectasis",
+          "Anastomotic leakage (suture failure)",
+          "Deep vein thrombosis (DVT)"
+        ]
+      },
+      "why": "The respiratory data decide it. %VC 78 % (below 80 %) and FEV1% 67 % (below 70 %) show 混合性換気障害 (mixed ventilatory impairment), and he smoked 20 cigarettes a day from age 20 until surgery was decided, so sputum is abundant. Thoracotomy plus laparotomy brings wound pain, shallow breathing and a weak cough; retained sputum then blocks bronchi and causes 無気肺 (atelectasis). 最も起こる可能性の高い asks for the most likely complication. His coagulation values, glucose and BMI give no special risk of bleeding, 縫合不全 (anastomotic leakage) or DVT.",
+      "each": [
+        "Incorrect: Hb, platelet count and prothrombin time are within normal limits, so there is no tendency to 出血 (bleeding).",
+        "Correct: Long heavy smoking, impaired lung function and an operation opening chest and abdomen make sputum retention and 無気肺 (atelectasis) the most likely.",
+        "Incorrect: 縫合不全 (anastomotic leakage) is favored by malnutrition and diabetes; his protein values are only slightly low and glucose and HbA1c are normal.",
+        "Incorrect: 深部静脈血栓症 (deep vein thrombosis) is guarded against in every surgical patient, but he is not obese and the data show no special risk."
+      ],
+      "japan": "Japanese practice and this exam use the ブリンクマン指数 (Brinkman index): cigarettes per day multiplied by years of smoking. Here 20 a day for 36 years gives 720, a heavy smoking history. In Japanese lung function reports %VC is ％肺活量 and FEV1% is 1秒率; %VC under 80 % is 拘束性 (restrictive), FEV1% under 70 % is 閉塞性 (obstructive), and both together are 混合性 (mixed).",
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A095",
+      "subject": "seijin",
+      "en": {
+        "stem": "Mr. A underwent subtotal thoracic esophagectomy through a right thoracotomy and laparotomy, esophageal reconstruction using the stomach, and cervical lymph node dissection, and a chest drain, an intra-abdominal drain, a cervical subcutaneous drain, a decompression tube in the gastric conduit, an enteral feeding tube and an indwelling bladder catheter were inserted.\nOn postoperative day 1, with a nurse assisting, he stood up at the bedside and marched on the spot. On postoperative day 2 he walked out of his room into the corridor, and the nurse assisted, for example by carrying the drain bags. Mr. A said, \"I didn't think this many tubes would be put in. I could never walk by myself.\"\nWhich is correct handling of the drains when assisting Mr. A to get out of bed?",
+        "options": [
+          "Hold the drains in a pulled-tight state.",
+          "Tell Mr. A that he may walk without minding the drains.",
+          "Hang the drain bags at a position higher than the drain insertion sites.",
+          "Confirm that the fixation positions of the drains have not changed before and after getting out of bed."
+        ]
+      },
+      "why": "Getting up and walking pulls on tubes, so a drain can slip out, kink or shift without anyone noticing. The nurse therefore checks before and after 離床 (getting out of bed, early mobilization) that each drain's 固定位置 (fixation position) is unchanged, looking at the mark at the insertion site and the tape. Tubes are held with slack, each ドレーンバッグ (drain bag) stays lower than the 挿入部 (insertion site) so that drainage cannot flow back, and the patient is taught to mind his tubes. The question asks 正しいのはどれか (which is correct).",
+      "each": [
+        "Incorrect: Tension on a drain causes pain, displacement or accidental removal; the tubing is held with some slack.",
+        "Incorrect: He must stay aware of the tubes so as not to catch, tread on or pull them; the nurse arranges them and explains.",
+        "Incorrect: A bag above the 挿入部 (insertion site) lets drainage flow back and risks infection; bags are kept lower than the site.",
+        "Correct: Comparing the 固定位置 (fixation position) and markings before and after mobilization finds slipping, pulling out or kinking early."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A096",
+      "subject": "seijin",
+      "en": {
+        "stem": "Mr. A started oral intake on postoperative day 5 and, after a liquid diet and a rice-porridge diet, by 2 weeks after surgery had come to eat a regular diet divided into 6 meals a day. About his meals he said, \"I get full right away, and it feels as if the food won't go in. I've got into the habit of putting food into my mouth a little at a time,\" while eating 50 to 70 % of each meal.\nWhich dietary guidance for Mr. A at discharge is appropriate?",
+        "options": [
+          "\"Please chew well before you swallow.\"",
+          "\"After meals, please lie down soon and rest.\"",
+          "\"After discharge, please do not eat between meals, and secure the amount at your 3 meals.\"",
+          "\"When it is hard to swallow, it is good to wash the food down with tea or soup.\""
+        ]
+      },
+      "why": "After esophagectomy the stomach is pulled up as a narrow tube, so it holds little and has no valve against 逆流 (reflux); the join in the neck can narrow, and swallowing may be weakened. Food must therefore be taken slowly, in small amounts and well chewed: よくかんでから飲み込む (chew well, then swallow). He already feels full quickly and eats 50 to 70 %, so divided meals with 間食 (snacks) continue. Lying down soon after eating invites reflux, and 流し込む (washing food down) invites choking and aspiration.",
+      "each": [
+        "Correct: Small, well-chewed mouthfuls pass the anastomosis and the narrow gastric conduit more easily, with less sticking and aspiration.",
+        "Incorrect: Lying flat soon after a meal lets food and digestive juice flow back; he should stay sitting up for a while after eating.",
+        "Incorrect: He manages only 50 to 70 % of small meals; frequent small meals and 間食 (snacks) are needed to secure his intake.",
+        "Incorrect: Washing food down sends food and fluid through quickly and risks choking, aspiration and regurgitation; he should pause and chew more."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A097",
+      "subject": "seijin",
+      "en": {
+        "stem": "Which assessment of Ms. A on admission is appropriate?",
+        "options": [
+          "Her nutritional state is good.",
+          "She has hyperkalemia.",
+          "There is a risk of pulmonary edema.",
+          "Her blood glucose control is good."
+        ]
+      },
+      "why": "Fluid overload decides it. Her weight rose 5 kg in 1 month, she has 下肢の浮腫 (edema of the lower limbs), blood pressure 160/82 mmHg, respiratory rate 28/min with breathlessness on exertion, and 水泡音 (coarse crackles) in the lung fields, with eGFR 15 from diabetic nephropathy. Water and sodium that the kidneys cannot excrete are collecting in the lungs: 肺水腫の危険性 (risk of pulmonary edema). The data contradict the other options: albumin 3.1 g/dL and Hb 8.5 g/dL are low, K 4.0 mEq/L is normal, and HbA1c 8.5 % is high.",
+      "each": [
+        "Incorrect: Albumin 3.1 g/dL is low and Hb 8.5 g/dL shows anemia; her weight gain is retained fluid, not good nutrition.",
+        "Incorrect: K 4.0 mEq/L is within the normal range, so there is no 高カリウム血症 (hyperkalemia) at this point.",
+        "Correct: Rapid weight gain, edema, hypertension, fast breathing and crackles in advanced renal failure mean fluid overload and a risk of 肺水腫 (pulmonary edema).",
+        "Incorrect: HbA1c 8.5 % is above the usual goal of under 7.0 %, so 血糖コントロール (blood glucose control) is poor."
+      ],
+      "japan": "The 日本糖尿病学会 (Japan Diabetes Society) sets the HbA1c goal for preventing complications at under 7.0 %. 糖尿病性腎症 (diabetic nephropathy) has for many years been the most common primary disease among patients newly starting dialysis in Japan, so this course, from 微量アルブミン尿 (microalbuminuria) to renal failure, is a standard exam case.",
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A098",
+      "subject": "seijin",
+      "en": {
+        "stem": "The physician explained to Ms. A the possibility of starting dialysis. Ms. A asked the nurse, \"Coming to the hospital as often as 3 times a week is impossible. I heard from another patient that there is also peritoneal dialysis, which can be done at home. What kind of thing is it?\"\nWhich content of the explanation about peritoneal dialysis to Ms. A is appropriate?",
+        "options": [
+          "Bathing is not possible.",
+          "There is a risk of enteritis.",
+          "A catheter is inserted into the peritoneal cavity.",
+          "The burden on the cardiovascular system is greater than with hemodialysis."
+        ]
+      },
+      "why": "In 腹膜透析 (peritoneal dialysis) dialysis fluid is run into the 腹腔 (peritoneal cavity) through a catheter placed there by a small operation. The patient's own peritoneum is the filter, and the patient exchanges the fluid at home. So 腹腔にカテーテルを挿入する (a catheter is inserted into the peritoneal cavity) is the correct statement. Because water and solutes are removed slowly and continuously, the circulation is strained less than in hemodialysis. The typical infection is 腹膜炎 (peritonitis), not 腸炎 (enteritis), and bathing is possible with care of the catheter exit site.",
+      "each": [
+        "Incorrect: 入浴 (bathing) is possible; the catheter exit site is protected or cleaned afterwards in the way the hospital teaches.",
+        "Incorrect: The risks are 腹膜炎 (peritonitis) from contamination at bag exchange and infection of the exit site, not 腸炎 (enteritis).",
+        "Correct: A catheter is placed surgically in the 腹腔 (peritoneal cavity), and dialysis fluid is run in and drained out through it.",
+        "Incorrect: Slow, continuous removal of water and solutes makes the burden on the 心血管系 (cardiovascular system) smaller than in hemodialysis."
+      ],
+      "japan": "In Japan nearly all dialysis patients receive 血液透析 (hemodialysis) at a hospital or clinic, usually 3 times a week, which is what Ms. A says she cannot manage; 腹膜透析 is chosen by a small minority. The usual form is 連続携行式腹膜透析 (CAPD), in which the patient changes the bag of fluid several times a day at home or at work and attends the hospital only once or twice a month.",
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A099",
+      "subject": "seijin",
+      "en": {
+        "stem": "After that, continuous ambulatory peritoneal dialysis (CAPD) was started for Ms. A. At the same time, instruction on the method of peritoneal dialysis and the necessary self-management was started. Her current blood test data were Hb 9.0 g/dL, albumin 2.9 g/dL, creatinine 2.5 mg/dL and K 3.8 mEq/L. Also, since the start of peritoneal dialysis the volume of water removed had averaged 450 mL/day and the urine volume had averaged 900 mL/day.\nWhich content of dietary guidance for Ms. A at present is appropriate?",
+        "options": [
+          "Protein is to be 0.2 g/kg/day.",
+          "There is no restriction on foods containing potassium.",
+          "Water intake is to be the same amount as the volume of water removed.",
+          "Total energy is to be 50 kcal/kg/day."
+        ]
+      },
+      "why": "Peritoneal dialysis removes potassium continuously, and Ms. A still passes 900 mL of urine a day with K 3.8 mEq/L, so foods containing カリウム (potassium) need no restriction: 制限はない. The Japanese dietary standard for peritoneal dialysis gives protein 0.9 to 1.2 g/kg/day, energy 30 to 35 kcal/kg/day less the glucose absorbed from the dialysis fluid, and water equal to 除水量 (volume of water removed) plus 尿量 (urine volume), here about 1,350 mL a day. Potassium is restricted only if 高カリウム血症 (hyperkalemia) appears.",
+      "each": [
+        "Incorrect: Far too little. Protein is lost into the dialysis fluid and her albumin is 2.9 g/dL; the standard is 0.9 to 1.2 g/kg/day.",
+        "Correct: With K 3.8 mEq/L, continuous removal by dialysis and 900 mL of urine a day, potassium need not be restricted.",
+        "Incorrect: 水分 (water) is 除水量 (water removed) plus 尿量 (urine volume), 450 + 900 mL here, not the removed volume alone.",
+        "Incorrect: Too much. The standard is 30 to 35 kcal/kg/day including glucose absorbed from the dialysis fluid, and she has diabetes."
+      ],
+      "japan": "日本腎臓学会 (Japanese Society of Nephrology), 慢性腎臓病に対する食事療法基準 2014年版 (dietary standard for chronic kidney disease, 2014), for 腹膜透析: energy 30 to 35 kcal per kg of standard body weight a day, minus the energy of glucose absorbed through the peritoneum; protein 0.9 to 1.2 g/kg/day; salt in g/day = water removed (L) × 7.5 + urine volume (L) × 5; water = water removed + urine volume; potassium 制限なし (no restriction), restricted as in hemodialysis if hyperkalemia is found. For 血液透析 (hemodialysis) the same table limits potassium to 2,000 mg/day or less, a contrast the exam likes.",
+      "refs": [
+        { "label": "Japanese Society of Nephrology: 慢性腎臓病に対する食事療法基準 2014年版 (table for stage 5D, peritoneal dialysis)", "url": "https://jsn.or.jp/journal/document/56_5/553-599.pdf" },
+        { "label": "Japanese Society for Dialysis Therapy: 腹膜透析ガイドライン 2019, Part 1 第三章 栄養管理 (energy, protein, salt, potassium)", "url": "https://www.jsdt.or.jp/tools/file/download.cgi/2655/PDGL2019_06Part1第三章_栄養管理.pdf" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A100",
+      "subject": "ronen",
+      "en": {
+        "stem": "Which symptoms have appeared in Mr. A? Choose two.",
+        "options": [
+          "Visual hallucination",
+          "Wandering",
+          "Ideational apraxia",
+          "Executive dysfunction",
+          "REM sleep behavior disorder"
+        ]
+      },
+      "why": "Two statements in the case match two core features of Lewy小体型認知症 (dementia with Lewy bodies). Saying 寝室に女の子がいる (there is a girl in the bedroom) is a concrete, vivid 幻視 (visual hallucination). Shouting and waving his hands at night after going to bed is acting out a dream: レム睡眠行動障害 (REM sleep behavior disorder). Losing his balance on standing up suggests parkinsonism, which is not among the options. Nothing in the case describes 徘徊 (wandering), 観念失行 (ideational apraxia) or 実行機能障害 (executive dysfunction). 2つ選べ means choose two.",
+      "each": [
+        "Correct: Seeing a girl who is not there is 幻視 (visual hallucination), typical of dementia with Lewy bodies.",
+        "Incorrect: 徘徊 (wandering) means walking about without settling or getting lost; the case describes no such behavior.",
+        "Incorrect: 観念失行 (ideational apraxia) is being unable to use familiar objects in the right order; nothing like it is described.",
+        "Incorrect: 実行機能障害 (executive dysfunction) is being unable to plan and carry out tasks in sequence; the case describes no such difficulty.",
+        "Correct: Shouting and moving the arms during sleep at night is レム睡眠行動障害 (REM sleep behavior disorder)."
+      ],
+      "japan": "要介護認定 (certification of long-term care need) under the 介護保険法 (Long-Term Care Insurance Act): the person applies to the municipality and is graded 要支援1 or 2 (support levels, the lightest) or 要介護1 to 5 (care levels). 要支援 opens the way to 予防給付 (preventive benefits), on which the next two questions turn.",
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A101",
+      "subject": "ronen",
+      "en": {
+        "stem": "At an outpatient visit 1 month after the diagnosis, Mr. A's wife consulted the nurse: \"My husband takes a bath at about 8 in the evening, but he says that recently he is sometimes unsteady when bathing. I heard that when he becomes unsteady he puts a hand on the wall or the edge of the bathtub to keep his balance. I would like you to tell me what we should do so that my husband can bathe safely.\"\nWhich advice from the nurse to Mr. A's wife is appropriate?",
+        "options": [
+          "\"Let's fit handrails in the bathroom.\"",
+          "\"Please, as his wife, help him with his bathing.\"",
+          "\"Let's make the bath mat a different color from the floor.\"",
+          "\"Let's have him sleep for 1 hour or more before bathing.\""
+        ]
+      },
+      "why": "Mr. A already steadies himself by putting a hand on the wall or the tub edge, so something firm to hold, a 手すり (handrail), fits what he does and lets him go on bathing by himself safely. At 要支援1 (support level 1) his own abilities are to be kept in use, so the wife taking over (手伝う, to help) is not the first choice. His ふらつき (unsteadiness) is a problem of balance, not of failing to see a mat, and sleeping before the bath has no basis.",
+      "each": [
+        "Correct: A 手すり (handrail) gives firm support where he now leans on the wall and tub edge, preventing falls while keeping him independent.",
+        "Incorrect: He can still bathe by himself; doing it for him wears down his remaining ability and burdens his 70-year-old wife.",
+        "Incorrect: Color contrast does not treat unsteadiness, and with this dementia's visual misperception a mat of another color may look like a step or hole.",
+        "Incorrect: An evening sleep of an hour or more does not prevent unsteadiness and can disturb his sleep at night."
+      ],
+      "japan": "介護保険 (long-term care insurance) pays for 住宅改修 (home modification) at 要支援 as well as 要介護 levels, and 手すりの取付け (fitting handrails) is the first type on the ministry's list. The limit is 200,000 yen per person, the same at every level. The user first consults the care manager or, at 要支援, the 地域包括支援センター (community comprehensive support center), and applies to the municipality with a written statement of reasons before the work.",
+      "refs": [
+        { "label": "Ministry of Health, Labour and Welfare: 介護保険における住宅改修 (types of modification, limit, procedure)", "url": "https://www.mhlw.go.jp/general/seido/toukatsu/suishin/dl/07.pdf" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A102",
+      "subject": "ronen",
+      "en": {
+        "stem": "Four months after the diagnosis, at a hospital visit, Mr. A said to the outpatient nurse, \"Recently, when I try to walk, sometimes my foot will not come forward, but I want to take part in community events, mix with all kinds of people, and go on living with my wife. I heard that exercise is effective for keeping up what I can do now. Is there some way?\"\nWhich advice from the outpatient nurse is most appropriate?",
+        "options": [
+          "\"Let's go for a walk every day.\"",
+          "\"There is a service that lets you exercise inside your home.\"",
+          "\"Let's ask the doctor about it at your next visit.\"",
+          "\"You can use outpatient rehabilitation for preventive long-term care (day care).\""
+        ]
+      },
+      "why": "Mr. A is certified 要支援1 (support level 1), so he can use the 予防給付 (preventive benefits) of long-term care insurance. 介護予防通所リハビリテーション (outpatient rehabilitation for preventive long-term care) offers exercise planned by therapists for his すくみ足 (freezing of gait: the foot will not come forward) and, because he goes out to a facility, contact with other people, which is what he asks for. 最も適切 asks for the best fit: unsupervised daily walks risk falls, exercise at home gives no contact, and waiting for the next visit leaves his question unanswered.",
+      "each": [
+        "Incorrect: With freezing of gait, daily walks without assessment or supervision carry a risk of falls and are not a program fitted to him.",
+        "Incorrect: Exercise inside the home, such as visiting rehabilitation, does not meet his wish to mix with many kinds of people.",
+        "Incorrect: Putting it off to the next visit does not answer him now; the nurse herself can tell him which services exist.",
+        "Correct: 介護予防通所リハビリテーション is open to people at 要支援 (support level) and joins professional exercise with going out and meeting people."
+      ],
+      "japan": "介護保険法 (Long-Term Care Insurance Act): people at 要支援1 or 2 receive 予防給付 (preventive benefits). 介護予防通所リハビリテーション, commonly called デイケア (day care), is given at a 介護老人保健施設 (geriatric health services facility), hospital or clinic, where the user goes for the day and receives physical therapy, occupational therapy and other rehabilitation. The preventive care plan for a person at 要支援 is, as a rule, arranged through the 地域包括支援センター (community comprehensive support center).",
+      "refs": [
+        { "label": "WAM NET (Welfare and Medical Service Agency): 介護予防通所リハビリテーション（デイケア）", "url": "https://www.wam.go.jp/content/wamnet/sppub/kaigo/handbook/service/c078-p02-02-Kaigo-32.html" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A103",
+      "subject": "shoni",
+      "en": {
+        "stem": "Today, after coming home from school, A-chan had a cough and was not her lively self. At night she complained, \"It's so hard to breathe that I can't sleep,\" and visited the emergency outpatient department together with her mother. Wheezing audible at her mouth was marked, and when asked questions she spoke haltingly, in broken-off pieces. Her vital signs at the emergency outpatient visit were body temperature 36.6 ℃, respiratory rate 36/min, heart rate 120/min and percutaneous arterial oxygen saturation (SpO2) 93 %.\nWhich is the severity of A-chan's bronchial asthma attack?",
+        "options": [
+          "Mild attack",
+          "Moderate attack",
+          "Severe attack",
+          "Respiratory failure"
+        ]
+      },
+      "why": "Japan's pediatric asthma guideline grades 発作強度 (attack severity) in four steps: 小発作 (mild attack), 中発作 (moderate attack), 大発作 (severe attack) and 呼吸不全 (respiratory failure). A-chan is conscious and answers questions, has marked 喘鳴 (wheezing), speaks 途切れ途切れ (haltingly, in broken-off pieces) and has SpO2 93 %. SpO2 of 92 to 95 % with speech broken into phrases is the moderate grade. In a mild attack the child speaks in sentences with SpO2 96 % or more; in a severe attack SpO2 is 91 % or less and speech comes one word at a time.",
+      "each": [
+        "Incorrect: In 小発作 (mild attack) wheezing is slight, the child speaks in whole sentences and SpO2 is 96 % or more.",
+        "Correct: Marked wheezing, speech broken into phrases, clear consciousness and SpO2 93 %, within 92 to 95 %, fit 中発作 (moderate attack).",
+        "Incorrect: 大発作 (severe attack) shows SpO2 91 % or less, speech one word at a time or impossible, marked retractions and sometimes cyanosis.",
+        "Incorrect: In 呼吸不全 (respiratory failure) wheezing lessens or disappears, consciousness is lowered and cyanosis is present."
+      ],
+      "japan": "The grades come from the 小児気管支喘息治療・管理ガイドライン (Japanese pediatric guideline for the treatment and management of asthma) of the 日本小児アレルギー学会 (Japanese Society of Pediatric Allergy and Clinical Immunology), and the exam expects their Japanese names. SpO2 in room air: 小発作 96 % or more, 中発作 92 to 95 %, 大発作 91 % or less. Speech: sentences in 小発作, 句で区切る (broken into phrases) in 中発作, 一語区切り (one word at a time) in 大発作.",
+      "refs": [
+        { "label": "Medical Note: article on bronchial asthma in children by physicians of the National Center for Child Health and Development (table of the four attack grades with SpO2 bands)", "url": "https://medicalnote.jp/contents/150908-000007-QLIBHY" }
+      ],
+      "check": { "reviewed": false, "note": "Key not doubted, but the guideline's own severity table could not be opened in this session (the society's web PDF holds only supplementary tables). The SpO2 bands and speech criteria were confirmed on a secondary page (Medical Note). 途切れ途切れに話した is read as 句で区切る (moderate), not 一語区切り (severe); SpO2 93 % supports that reading." }
+    },
+    {
+      "id": "115A104",
+      "subject": "shoni",
+      "en": {
+        "stem": "In the emergency outpatient department a bronchodilator was given by inhalation, but because even after the inhalation her respiratory rate was 32/min and her percutaneous arterial oxygen saturation (SpO2) 94 % (room air), she was to be admitted. After admission, oxygen by nasal cannula and an intravenous drip infusion were started, and intravenous injection of a steroid 3 times a day and inhalation of a bronchodilator 4 times a day were started.\nThe next day her vital signs were body temperature 36.8 ℃, respiratory rate 22/min, heart rate 94/min and percutaneous arterial oxygen saturation (SpO2) 97 % (room air), and oxygen administration was stopped. Wheezing was heard on auscultation. A-chan began to talk with energy, saying things like \"I feel better. I'm hungry,\" and smiles were seen.\nWhich nursing care for A-chan at this time is appropriate?",
+        "options": [
+          "Encourage her to bring up sputum.",
+          "Encourage chest breathing.",
+          "Restrict her fluid intake.",
+          "Make her meals a thickened diet."
+        ]
+      },
+      "why": "The attack is settling: respiratory rate and SpO2 have recovered and she is hungry. But 喘鳴 (wheezing) is still heard on auscultation, so the airways are still narrowed and hold secretions. As an attack eases, sputum loosens and has to be cleared, so the nurse encourages 排痰 (bringing up sputum): fluids to thin it, coughing, and 腹式呼吸 (abdominal breathing). 胸式呼吸 (chest breathing) is less efficient, restricting fluids makes sputum sticky, and とろみ食 (thickened diet) is for swallowing disorders, which she does not have.",
+      "each": [
+        "Correct: Wheezing remains, so secretions are still in the airways; helping her bring up sputum keeps them open.",
+        "Incorrect: In asthma 腹式呼吸 (abdominal breathing) is taught because it moves air with less effort; 胸式呼吸 (chest breathing) is shallow and tiring.",
+        "Incorrect: Fluids are encouraged, because too little water makes sputum sticky and hard to bring up.",
+        "Incorrect: とろみ食 (thickened diet) is for people who cannot swallow safely; she swallows normally and can eat ordinary food."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115A105",
+      "subject": "shoni",
+      "en": {
+        "stem": "A-chan's cough eased, her general condition was also good, and her discharge was decided. When A-chan was asked about how things were in her life at school, she said, \"I haven't had asthma attacks lately, but in PE class I sometimes coughed or it got hard to breathe.\" For that reason the physician explained to A-chan and her mother that she should keep taking the oral antiallergic drug and inhaling the corticosteroid after discharge too.\nWhich guidance by the nurse to A-chan about her life after discharge is appropriate?",
+        "options": [
+          "\"When colds are going around, let's stay home from school.\"",
+          "\"When the cough stops, let's stop the medicine.\"",
+          "\"Even when you are not coughing, let's sit out PE class and watch.\"",
+          "\"When a cough goes on at school, let's tell your homeroom teacher.\""
+        ]
+      },
+      "why": "A-chan had coughing and breathlessness in 体育 (PE class), a sign that her asthma was not fully controlled although she thought she had no attacks. A 10-year-old can learn to notice her own symptoms and tell an adult, so 担任の先生に伝える (tell the homeroom teacher) when 咳が続く (a cough goes on) at school is self-management suited to her age and lets the school act early. Control drugs are continued even without symptoms, and the aim of treatment is to join school life, PE included, like other children.",
+      "each": [
+        "Incorrect: Colds can set off attacks, but the answer is handwashing, masks and steady medication, not missing school whenever colds go around.",
+        "Incorrect: The 抗アレルギー薬 (antiallergic drug) and inhaled steroid are long-term control drugs, continued without symptoms until the doctor reduces them.",
+        "Incorrect: With good control and a warm-up she should take part in PE; 見学 (sitting out to watch) without symptoms limits her needlessly.",
+        "Correct: Telling the 担任の先生 (homeroom teacher) about a continuing cough lets adults at school help early and builds her self-management."
+      ],
+      "japan": "In a Japanese elementary school each class has a 担任 (homeroom teacher) who is with the children most of the day, and the school has a 養護教諭 (yogo teacher, the school's health teacher) in the 保健室 (health room). For a child with asthma the doctor can fill in a 学校生活管理指導表 (school life management guidance form, the version for allergic diseases), which tells the school about care needed in exercise and what to do in an attack.",
+      "check": { "reviewed": false }
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "115A091s",
+      "en": "Mr. A (80 years old, male, care level 2) lives alone. He developed a cerebral hemorrhage and was treated at an acute-care hospital in line with a regional liaison clinical pathway. Because he has mild right hemiparesis and aphasia, he was transferred to a recovery-phase rehabilitation hospital. Mr. A wishes to be discharged to his own home. After discharge he is to attend his regular clinic as an outpatient and to use home-visit nursing and home-visit care."
+    },
+    {
+      "id": "115A094s",
+      "en": "Mr. A (56 years old, male, company employee) was diagnosed with thoracic esophageal cancer and was to undergo esophagectomy with reconstruction through a thoracotomy and laparotomy.\nAfter hearing the explanation of his condition and of the surgery, he said, looking dejected, \"I hardly even drink alcohol, and still I end up with esophageal cancer,\" and \"I want to get better soon. I also gave up the cigarettes I had been smoking, 20 a day since I was 20, once the surgery was decided.\"\nPhysical findings: height 168 cm, weight 54 kg, BMI 19.\nBlood findings: Hb 13.6 g/dL, Ht 41.4 %, platelet count 280,000/μL, prothrombin time 11 seconds, total protein 6.2 g/dL, albumin 3.8 g/dL, fasting blood glucose 102 mg/dL, HbA1c 4.8 %.\nRespiratory function findings: %VC 78 %, FEV1% 67 %."
+    },
+    {
+      "id": "115A097s",
+      "en": "Ms. A (60 years old, female, company employee) was diagnosed with diabetes mellitus 15 years ago and had been taking hypoglycemic drugs. After that, a trace amount of albumin appeared in her urine (microalbuminuria), and because her renal function gradually worsened, insulin therapy was started 10 years ago. At an outpatient visit Ms. A complained of shortness of breath on exertion; coarse crackles in the lung fields and edema of the lower limbs were found, and she was admitted for detailed examination and treatment. On admission her height was 155 cm and her weight 65 kg, an increase of 5 kg from 1 month before. Her body temperature was 36.3 ℃, respiratory rate 28/min, pulse 82/min and blood pressure 160/82 mmHg. Her blood test data were Hb 8.5 g/dL, HbA1c 8.5 %, albumin 3.1 g/dL, creatinine 3.5 mg/dL and K 4.0 mEq/L, and her estimated glomerular filtration rate (eGFR) was 15 mL/min/1.73 m²."
+    },
+    {
+      "id": "115A100s",
+      "en": "Mr. A (75 years old, male) lives with his wife (70 years old), just the two of them. During the day he often spends his time reading books. From 2 months ago, Mr. A sometimes lost his balance when standing up from a chair and sometimes said, \"There is a girl in the bedroom.\" In addition, after going to bed, the behavior of shouting \"Hey!\" in a loud voice during the night and waving his hands came to be seen continually. His wife became worried and went to a hospital with Mr. A, and he was diagnosed with early-stage dementia with Lewy bodies. Mr. A applied for certification of long-term care need and was certified as support level 1."
+    },
+    {
+      "id": "115A103s",
+      "en": "A-chan (10 years old, girl) lives with her parents, the three of them together. She was diagnosed with bronchial asthma at the age of 3. Until the age of 6 she was hospitalized for asthma attacks at least once a year, but from the age of 8 she no longer had attacks, and regular visits to the doctor were no longer needed. She is sensitized to mites and house dust."
+    }
+  ]
+}

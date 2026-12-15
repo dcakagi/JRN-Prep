@@ -1,0 +1,437 @@
+{
+  "questions": [
+    {
+      "id": "115B001",
+      "subject": "shakai",
+      "en": {
+        "stem": "In the Comprehensive Survey of Living Conditions for Reiwa 4 (2022), which is the most common symptom among men who have subjective symptoms?",
+        "options": ["Frequent urination", "Low back pain", "Stiff shoulders", "Blurred vision"]
+      },
+      "why": "In the 2022 国民生活基礎調査 (Comprehensive Survey of Living Conditions), the symptom with the highest rate among men was 腰痛 (low back pain), followed by 肩こり (stiff shoulders) and then frequent urination. 有訴者 (persons with subjective symptoms) means people living at home who report a symptom from illness or injury; inpatients are not counted. 最も多い means 'the most common'. Women had the same top two in 2022: low back pain, then stiff shoulders.",
+      "each": [
+        "Incorrect: 頻尿 (frequent urination) ranked third among men in 2022, behind low back pain and stiff shoulders.",
+        "Correct: 腰痛 (low back pain) was the most common symptom among men in 2022, as it was in 2019.",
+        "Incorrect: 肩こり (stiff shoulders) ranked second among men; it was also second among women in 2022.",
+        "Incorrect: 目のかすみ (blurred vision) is not in the men's top five; it ranked fourth among women."
+      ],
+      "japan": "国民生活基礎調査 (Comprehensive Survey of Living Conditions) is run by the Ministry of Health, Labour and Welfare; the health questions are asked in the large-scale survey held every three years (2019, 2022). 2022 results: 有訴者率 (rate of persons with symptoms) 276.5 per 1,000 population; men 246.7, women 304.2. Men's order: 腰痛, 肩こり, 頻尿. Women's order: 腰痛, 肩こり, 手足の関節が痛む (joint pain in hands and feet). In 2019 women's first was 肩こり, so read the survey year in the stem. 通院者率 (rate of persons attending outpatient care) was highest for 高血圧症 (hypertension) in both sexes.",
+      "refs": [
+        { "label": "厚生労働省 2022(令和4)年 国民生活基礎調査の概況 III 世帯員の健康状況 (PDF)", "url": "https://www.mhlw.go.jp/toukei/saikin/hw/k-tyosa/k-tyosa22/dl/04.pdf" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B002",
+      "subject": "shakai",
+      "en": {
+        "stem": "Which one carries out the certification of need for long-term care?",
+        "options": ["Municipality", "Clinic", "Prefecture", "Long-Term Care Insurance Appeal Board"]
+      },
+      "why": "要介護認定 (certification of need for long-term care) is made by the 市町村 (municipality), which is the insurer of Long-Term Care Insurance. The person applies to the municipality; it surveys the applicant, obtains the attending physician's opinion, and asks its 介護認定審査会 (certification committee) to review and judge. The municipality then certifies and notifies the person. Do not confuse that committee with the 介護保険審査会 (appeal board), which sits in each prefecture and hears requests for review of decisions.",
+      "each": [
+        "Correct: The 市町村 (municipality, including Tokyo's special wards) is the insurer and makes the certification, based on its certification committee's judgment.",
+        "Incorrect: A 診療所 (clinic) gives medical care; the attending physician only writes an opinion that is used in the review.",
+        "Incorrect: The 都道府県 (prefecture) designates service providers and hosts the appeal board, but does not certify care need.",
+        "Incorrect: The 介護保険審査会 (appeal board) hears requests for review of decisions; it is easily confused with the 介護認定審査会."
+      ],
+      "japan": "介護保険法 (Long-Term Care Insurance Act). Insurer: 市町村 and 特別区 (municipalities and Tokyo's special wards). Flow: application to the municipality, 認定調査 (survey of the applicant), 主治医意見書 (attending physician's written opinion), a first judgment by computer, then review by the 介護認定審査会; the municipality decides, in principle within 30 days of the application, and the certification takes effect from the day of application. Levels: 要支援 1 and 2 (support needed) and 要介護 1 to 5 (care needed).",
+      "refs": [
+        { "label": "介護保険法 (Long-Term Care Insurance Act), e-Gov law data (JSON): Articles 3, 14, 19, 27, 183, 184", "url": "https://laws.e-gov.go.jp/api/2/law_data/409AC0000000123?response_format=json" },
+        { "label": "厚生労働省老健局 介護保険制度の概要 (令和7年7月, PDF): 要介護認定の仕組み", "url": "https://www.mhlw.go.jp/content/001512842.pdf" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B003",
+      "subject": "shakai",
+      "en": {
+        "stem": "In the long-term care insurance system, which is the highest co-payment rate?",
+        "options": ["10 percent", "30 percent", "50 percent", "70 percent"]
+      },
+      "why": "Users of Long-Term Care Insurance services pay 1割 (10 percent) of the cost in principle. First-insured persons, aged 65 and over, whose income is above a set level pay 20 percent, and those with especially high income pay 3割 (30 percent). So the highest 自己負担割合 (co-payment rate) is 30 percent. 割 is a unit meaning one tenth, so the options read 1, 3, 5 and 7 tenths. 最も高い means 'the highest'.",
+      "each": [
+        "Incorrect: 1割 (10 percent) is the standard, lowest rate, paid by most users and by all second-insured persons aged 40 to 64.",
+        "Correct: 3割 (30 percent) is the highest rate, applied to people aged 65 and over with especially high income.",
+        "Incorrect: No 5割 (50 percent) co-payment exists in Long-Term Care Insurance.",
+        "Incorrect: 7割 (70 percent) is not a co-payment rate; it is the share the insurance pays for a person on the 30 percent rate."
+      ],
+      "japan": "介護保険法 (Long-Term Care Insurance Act). The 2割 rate began in August 2015 and the 3割 rate in August 2018; both apply only to 第1号被保険者 (first-insured persons, aged 65 and over) above income thresholds. A monthly ceiling, 高額介護サービス費 (high-cost long-term care service benefit), limits the amount paid. Meals and room charges in facilities are outside the percentage and are paid separately, while 居宅介護支援 (care planning by a care manager) is paid in full by the insurance. Compare medical insurance, where the usual co-payment for working-age adults is 3割.",
+      "refs": [
+        { "label": "厚生労働省 平成29年版厚生労働白書 図表3-1-20 介護保険における現役世代並みの所得のある者の利用者負担割合の見直し", "url": "https://www.mhlw.go.jp/wp/hakusyo/kousei/17/backdata/01-03-01-20.html" },
+        { "label": "厚生労働省老健局 介護保険制度の概要 (令和7年7月, PDF): 利用者負担", "url": "https://www.mhlw.go.jp/content/001512842.pdf" },
+        { "label": "介護保険法 (Long-Term Care Insurance Act), e-Gov law data (JSON): Articles 41, 49-2, 51", "url": "https://laws.e-gov.go.jp/api/2/law_data/409AC0000000123?response_format=json" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B004",
+      "subject": "kiso",
+      "en": {
+        "stem": "Which supports the exercise of a patient's right to receive sufficient explanation about treatment and to decide for themselves?",
+        "options": ["Rapport", "Caring", "Coping", "Informed consent"]
+      },
+      "why": "インフォームド・コンセント (informed consent) means that the patient receives 十分な説明 (sufficient explanation) of the condition, the treatment, its risks and the alternatives, understands it, and then agrees or refuses of their own will. It is the process that puts 自己決定 (self-determination) and the right to know into practice. 権利の行使 means 'exercise of a right'; 支える means 'supports'. The other three options are katakana loanwords for different concepts.",
+      "each": [
+        "Incorrect: ラポール (rapport) is the relationship of mutual trust between the patient and the health professional.",
+        "Incorrect: ケアリング (caring) is concern for the person and the helping relationship regarded as the core of nursing.",
+        "Incorrect: コーピング (coping) is a person's effort to deal with stress.",
+        "Correct: インフォームド・コンセント (informed consent) is explanation followed by the patient's own agreement, which supports self-determination."
+      ],
+      "japan": "医療法 (Medical Care Act) says that physicians, nurses and other providers of medical care must try to give appropriate explanations and gain the understanding of the person receiving care; this is the legal footing of informed consent in Japan. The Japanese phrase 説明と同意 (explanation and consent) is used for the same idea.",
+      "refs": [
+        { "label": "医療法 (Medical Care Act), e-Gov law data (JSON): Article 1-4, paragraph 2", "url": "https://laws.e-gov.go.jp/api/2/law_data/323AC0000000205?response_format=json" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B005",
+      "subject": "shakai",
+      "en": {
+        "stem": "Which is a duty of the prefectural nurse center that is provided for in the Act on Promotion of Securing Nurses and Other Nursing Personnel?",
+        "options": ["Home-visit nursing services", "Issuing nurse licence certificates", "Free job placement for nurses and other nursing personnel", "Training of nurses pertaining to specified acts"]
+      },
+      "why": "The 看護師等の人材確保の促進に関する法律 lists the work of the 都道府県ナースセンター (prefectural nurse center), and one item is to run 無料の職業紹介 (free job placement) for nurses and other nursing personnel. The center exists to secure the nursing workforce: surveys, training, information and advice, job placement and public awareness. 規定されている業務 means 'the duties provided for in the law'. 看護師等 covers public health nurses, midwives, nurses and assistant nurses.",
+      "each": [
+        "Incorrect: The center gives training about 訪問看護 (home-visit nursing) but does not make the visits; home-visit nursing stations do.",
+        "Incorrect: The 看護師免許証 (nurse licence certificate) is issued by the Minister of Health, Labour and Welfare.",
+        "Correct: 無料の職業紹介 (free job placement) for nursing personnel is listed among the center's duties in the Act.",
+        "Incorrect: 特定行為研修 (training for specified acts) is given by training institutions designated by the Minister, under a different law."
+      ],
+      "japan": "看護師等の人材確保の促進に関する法律 (Act on Promotion of Securing Nurses and Other Nursing Personnel, 1992). The prefectural governor may designate one 都道府県ナースセンター per prefecture; the prefectural nursing associations are the bodies designated. Its listed work: surveys of staffing and of job seekers, training including home-visit nursing, information and advice for nurses and for hospitals, free job placement, support for employment, and public awareness. Since October 2015, nurses who leave work are asked to notify the center (a duty to make an effort, with no penalty) so that it can support their return. A 中央ナースセンター (central nurse center), designated by the Minister, coordinates the prefectural centers. Licences and specified-act training come under the 保健師助産師看護師法 (Act on Public Health Nurses, Midwives and Nurses).",
+      "refs": [
+        { "label": "看護師等の人材確保の促進に関する法律, e-Gov law data (JSON): Articles 2, 14, 15, 16-3, 20", "url": "https://laws.e-gov.go.jp/api/2/law_data/404AC0000000086?response_format=json" },
+        { "label": "厚生労働省 看護師等免許保持者の届出制度 (ナースセンターとは)", "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000095486.html" },
+        { "label": "保健師助産師看護師法, e-Gov law data (JSON): Articles 12, 37-2", "url": "https://laws.e-gov.go.jp/api/2/law_data/323AC0000000203?response_format=json" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B006",
+      "subject": "jintai",
+      "en": {
+        "stem": "Which is correct as the location of the foramen ovale of the fetus?",
+        "options": ["Between the right ventricle and the left ventricle", "Between the right atrium and the left atrium", "Between the pulmonary artery and the aorta", "Between the umbilical vein and the inferior vena cava"]
+      },
+      "why": "The 卵円孔 (foramen ovale) is an opening in the atrial septum, between the 右心房 (right atrium) and the 左心房 (left atrium). The fetal lungs do not exchange gas, so oxygen-rich blood returning from the placenta through the inferior vena cava passes from the right atrium through this opening into the left atrium and on to the body. After birth, pressure in the left atrium rises and the opening closes. 胎児 means 'fetus'; 位置 means 'location'.",
+      "each": [
+        "Incorrect: Between the ventricles is the interventricular septum; it has no opening in normal fetal circulation.",
+        "Correct: The 卵円孔 (foramen ovale) lies in the atrial septum between the right and left atria.",
+        "Incorrect: The 動脈管 (ductus arteriosus, also called Botallo's duct) connects the pulmonary artery and the aorta.",
+        "Incorrect: The 静脈管 (ductus venosus, also called Arantius' duct) connects the umbilical vein and the inferior vena cava."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B007",
+      "subject": "shoni",
+      "en": {
+        "stem": "In the Japanese version of the Denver Developmental Screening Test, which is the standard age in months at which 90% of infants hold their head steady?",
+        "options": ["1 month", "4 months", "7 months", "10 months"]
+      },
+      "why": "首がすわる (the neck becomes steady, that is, head control) is reached at 3 to 4 months of age, and on the 日本版デンバー式発達スクリーニング検査 (Japanese version of the Denver Developmental Screening Test) about 90 percent of infants pass this item by 4 months. 月齢 means 'age in months'; 乳児 means 'infant'. The test shows for each item the ages at which 25, 50, 75 and 90 percent of children can do it, so the 90 percent age is the late end of the normal range.",
+      "each": [
+        "Incorrect: At 1 month an infant lying prone lifts the head only briefly; the neck is not yet steady.",
+        "Correct: By 4 months about 90 percent of infants hold the head steady.",
+        "Incorrect: Around 7 months is the time of sitting alone, well after head control.",
+        "Incorrect: Around 10 months infants crawl and pull themselves up to stand."
+      ],
+      "japan": "The test is the Japanese standardisation of the Denver test; its current edition is called DENVER II (デンバー発達判定法). It screens four areas: personal-social, fine motor-adaptive, language and gross motor. In Japan head control is checked at the health check-up for infants aged 3 to 4 months, which most municipalities offer. Milestones often asked: 寝返り (rolling over) 5 to 6 months, ひとりすわり (sitting alone) about 7 months, つかまり立ち (pulling to stand) 9 to 10 months, ひとり歩き (walking alone) 12 to 15 months.",
+      "check": { "reviewed": false, "note": "Writer's note: the exact 90 percent passage age for 首がすわる was not checked against the DENVER II chart itself; the explanation follows the key (4 months) and the standard teaching of 3 to 4 months. No doubt about the key." }
+    },
+    {
+      "id": "115B008",
+      "subject": "seijin",
+      "en": {
+        "stem": "Which is a physical change of middle adulthood?",
+        "options": ["Decrease in residual volume", "Improvement in flexibility", "Decline in basal metabolism", "Improvement in the accommodative power of visual function"]
+      },
+      "why": "In 壮年期 (the prime or middle adult years, roughly the 30s to 50s in many nursing textbooks) the body begins a slow decline. Muscle mass falls and with it 基礎代謝 (basal metabolism), so 基礎代謝の低下 (decline in basal metabolism) is the answer. If eating habits stay the same, weight rises and lifestyle-related diseases follow. The other options state the wrong direction: residual volume increases, flexibility falls and the eye's accommodation weakens. 身体的変化 means 'physical change'.",
+      "each": [
+        "Incorrect: 残気量 (residual volume) increases with age as the lungs lose elasticity; it is vital capacity that decreases.",
+        "Incorrect: 柔軟性 (flexibility) declines with age; 向上 means 'improvement'.",
+        "Correct: 基礎代謝 (basal metabolism) declines (低下) as muscle mass decreases with age.",
+        "Incorrect: 調節力 (accommodation) of the eye weakens; presbyopia usually appears from the 40s."
+      ],
+      "japan": "Japanese nursing texts divide 成人期 (adulthood) into 青年期 (young adulthood), 壮年期 (the prime or middle adult years) and 向老期 (the years approaching old age). The age limits differ between textbooks, so learn the features of each stage and not exact ages. Health policy for this age group includes 特定健康診査 (specific health check-ups) aimed at metabolic syndrome, for people aged 40 to 74.",
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B009",
+      "subject": "ronen",
+      "en": {
+        "stem": "Which is crystallized intelligence?",
+        "options": ["Memorizing words of a foreign language.", "Doing mental arithmetic within a time limit.", "Learning how to use a new personal computer.", "Thinking of a shortcut from a frequently used hospital to one's home."]
+      },
+      "why": "結晶性知能 (crystallized intelligence) is ability built from accumulated experience, knowledge and judgment; it is kept, or even grows, into old age. Working out a 近道 (shortcut) on a route one uses often (よく利用する) draws on stored knowledge of the area. Its opposite is 流動性知能 (fluid intelligence): speed, memorizing and adapting to new things, which declines with age. The other three options are all new learning or timed processing.",
+      "each": [
+        "Incorrect: 暗記 (memorizing) new foreign words is rote memory of new material: fluid intelligence.",
+        "Incorrect: 暗算 (mental arithmetic) within a time limit tests processing speed: fluid intelligence.",
+        "Incorrect: Learning to use a new computer is adapting to a new situation: fluid intelligence.",
+        "Correct: Finding a shortcut on a familiar route uses accumulated experience and knowledge: crystallized intelligence."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B010",
+      "subject": "kiso",
+      "en": {
+        "stem": "Which is appropriate in team medical care?",
+        "options": ["As for goals, the physician's policy is given priority.", "Goals are shared among the team members.", "The team leader is fixed as a nurse.", "The team is made up of people with equal years of experience."]
+      },
+      "why": "チーム医療 (team medical care) means that several professions, with the patient and family at the centre, share information and a common 目標 (goal), and each contributes its own expertise as an equal partner. So 目標を共有する (to share the goal) among the members is the appropriate statement. The leader and the mix of members change with the patient's problem; nothing is fixed by profession or seniority. 適切なのはどれか asks 'Which is appropriate?'.",
+      "each": [
+        "Incorrect: Goals are set together around the patient's wishes; the physician's policy does not automatically take priority (優先).",
+        "Correct: Members share (共有) the same goal and information so that every profession's care points the same way.",
+        "Incorrect: The leader is not fixed (固定) as a nurse; whoever suits the patient's problem and situation leads.",
+        "Incorrect: A team mixes professions and levels of experience; equal years of experience (経験年数) is not required."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B011",
+      "subject": "jintai",
+      "en": {
+        "stem": "Which is the site where the feeding center is located?",
+        "options": ["Medulla oblongata", "Cerebellum", "Pituitary gland", "Hypothalamus"]
+      },
+      "why": "The 摂食中枢 (feeding center, also called the hunger center) lies in the 視床下部 (hypothalamus), in its lateral area; the 満腹中枢 (satiety center) lies in the ventromedial nucleus of the hypothalamus. When blood glucose falls, the feeding center is stimulated and hunger is felt. The hypothalamus also holds the centers for body temperature, water balance, and autonomic and endocrine control. 部位 means 'site'; 存在する means 'exists' or 'is located'.",
+      "each": [
+        "Incorrect: The 延髄 (medulla oblongata) holds the respiratory, cardiovascular, swallowing and vomiting centers.",
+        "Incorrect: The 小脳 (cerebellum) coordinates movement and balance.",
+        "Incorrect: The 下垂体 (pituitary gland) secretes hormones under hypothalamic control; it has no feeding center.",
+        "Correct: The 視床下部 (hypothalamus) contains both the feeding center and the satiety center."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B012",
+      "subject": "jintai",
+      "en": {
+        "stem": "Among the spinal nerves, which is the number of pairs of cervical nerves?",
+        "options": ["1 pair", "5 pairs", "8 pairs", "12 pairs"]
+      },
+      "why": "The 脊髄神経 (spinal nerves) number 31 pairs: 頸神経 (cervical nerves) 8, thoracic 12, lumbar 5, sacral 5 and coccygeal 1. There are 8 cervical pairs although there are only 7 cervical vertebrae, because the first cervical nerve leaves above the first cervical vertebra and the eighth leaves below the seventh. 対 is the counter for pairs, so 8対 is '8 pairs'.",
+      "each": [
+        "Incorrect: 1 pair is the number of the 尾骨神経 (coccygeal nerve).",
+        "Incorrect: 5 pairs is the number of 腰神経 (lumbar nerves) and also of 仙骨神経 (sacral nerves).",
+        "Correct: There are 8 pairs of 頸神経 (cervical nerves), C1 to C8.",
+        "Incorrect: 12 pairs is the number of 胸神経 (thoracic nerves), and also of 脳神経 (cranial nerves)."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B013",
+      "subject": "jintai",
+      "en": {
+        "stem": "Which is the sensory speech center?",
+        "options": ["Visual area", "Somatosensory area", "Broca's area", "Wernicke's area"]
+      },
+      "why": "The 感覚性言語中枢 (sensory speech center) is Wernicke's area, in the posterior part of the superior temporal gyrus of the dominant hemisphere, usually the left. It understands heard and written language. Damage causes 感覚性失語 (sensory aphasia): speech is fluent but makes little sense, and the person cannot understand words. Its counterpart is the 運動性言語中枢 (motor speech center), Broca's area, in the frontal lobe. 野 means an 'area' of the cortex.",
+      "each": [
+        "Incorrect: The 視覚野 (visual area) in the occipital lobe receives visual input.",
+        "Incorrect: The 体性感覚野 (somatosensory area) in the postcentral gyrus of the parietal lobe receives touch, pain and temperature.",
+        "Incorrect: Broca's area is the 運動性言語中枢 (motor speech center); damage causes non-fluent motor aphasia.",
+        "Correct: Wernicke's area in the temporal lobe is the sensory speech center, for understanding language."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B014",
+      "subject": "shippei",
+      "en": {
+        "stem": "Which is correct about atrial fibrillation?",
+        "options": ["P waves are seen on the electrocardiogram.", "The excitation of the atria is regular.", "Thrombi form easily within the atria.", "It is a disorder of excitation conduction of the atrioventricular node."]
+      },
+      "why": "In 心房細動 (atrial fibrillation) the atria quiver with rapid, chaotic excitation and do not contract effectively, so blood stagnates, especially in the left atrial appendage, and a 血栓 (thrombus) forms easily. The thrombus can travel to the brain and cause cardiogenic cerebral embolism, which is why anticoagulants are given. On the ECG there are no P waves; fine f waves appear and the R-R intervals are irregular. 形成しやすい means 'tends to form'.",
+      "each": [
+        "Incorrect: P波 (P waves) disappear; fine irregular f waves take their place on the baseline.",
+        "Incorrect: Atrial 興奮 (excitation) is rapid and irregular (不規則), not regular (規則的).",
+        "Correct: Stagnant blood in the atrium easily forms a 血栓 (thrombus), a cause of cerebral embolism.",
+        "Incorrect: A conduction disorder of the 房室結節 (atrioventricular node) describes atrioventricular block, not atrial fibrillation."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B015",
+      "subject": "shippei",
+      "en": {
+        "stem": "Which is correct as an explanation of oliguria in an adult?",
+        "options": ["The urinary stream is interrupted.", "The force of the urine stream is weak.", "The urine volume per day is 400 mL or less.", "The number of urinations per day is 4 or fewer."]
+      },
+      "why": "乏尿 (oliguria) is defined by 尿量 (urine volume): in an adult, 400 mL or less in a day. Below about that volume the kidneys cannot excrete the day's waste products. 無尿 (anuria) is 100 mL or less a day; 多尿 (polyuria) is 2,500 mL or more a day (some texts say 3,000 mL). The other options describe how the urine is passed or how often, not how much. 以下 means 'that number or less'.",
+      "each": [
+        "Incorrect: An interrupted stream is 尿線途絶 (interruption of the urinary stream), a voiding symptom, not a urine volume.",
+        "Incorrect: A weak stream is 尿勢低下 (weak urinary stream), a voiding symptom seen in lower urinary tract obstruction.",
+        "Correct: 乏尿 (oliguria) is a daily urine volume of 400 mL or less.",
+        "Incorrect: The number of urinations (排尿回数) is about frequency, not volume; frequent urination is called 頻尿."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B016",
+      "subject": "shippei",
+      "en": {
+        "stem": "Which is the item that evaluates glomerular filtration function?",
+        "options": ["Amylase", "Troponin", "γ-GTP (γ-GT)", "Creatinine clearance"]
+      },
+      "why": "クレアチニンクリアランス (creatinine clearance, Ccr) is the volume of plasma that the kidneys clear of creatinine per minute. Creatinine is filtered at the glomerulus and hardly reabsorbed, so Ccr approximates the 糸球体濾過量 (glomerular filtration rate, GFR) and evaluates 糸球体濾過機能 (glomerular filtration function). It falls as kidney function declines. 評価する means 'to evaluate'; 項目 means 'test item'. The other three are markers of other organs.",
+      "each": [
+        "Incorrect: アミラーゼ (amylase) is an enzyme of the pancreas and salivary glands; it rises in pancreatitis.",
+        "Incorrect: トロポニン (troponin) is a marker of myocardial injury, used for myocardial infarction.",
+        "Incorrect: γ-GTP is a hepatobiliary enzyme; it rises with alcohol intake and cholestasis.",
+        "Correct: クレアチニンクリアランス (creatinine clearance) approximates the glomerular filtration rate."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B017",
+      "subject": "shippei",
+      "en": {
+        "stem": "Which is the blood test data used for the diagnosis of gout?",
+        "options": ["Uric acid", "Urea nitrogen", "Serum bilirubin", "Glycohemoglobin"]
+      },
+      "why": "痛風 (gout) is acute arthritis caused by urate crystals deposited in a joint, on a background of 高尿酸血症 (hyperuricemia). The blood test that matters is therefore 尿酸 (uric acid); hyperuricemia is a serum uric acid level above 7.0 mg/dL. Uric acid is the end product of purine metabolism. 診断に用いる means 'used for diagnosis'. Watch the similar-looking 尿素窒素 (urea nitrogen), which is a different substance.",
+      "each": [
+        "Correct: 尿酸 (uric acid) is raised in the hyperuricemia that underlies gout.",
+        "Incorrect: 尿素窒素 (blood urea nitrogen, BUN) reflects kidney function and protein breakdown.",
+        "Incorrect: 血清ビリルビン (serum bilirubin) is a test for jaundice: liver and biliary disease, and hemolysis.",
+        "Incorrect: グリコヘモグロビン (glycated hemoglobin, HbA1c) reflects blood glucose over the past 1 to 2 months; it is for diabetes."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B018",
+      "subject": "kiso",
+      "en": {
+        "stem": "In interview techniques with a patient, which is a closed question?",
+        "options": ["\"How are you feeling?\"", "\"Is there no pain in your back?\"", "\"What kind of things are you anxious about?\"", "\"What did your family say?\""]
+      },
+      "why": "A 閉じた質問 (closed question) can be answered with yes or no, or with one short fact. Option 2 ends in ないですか ('is there none?'), so the patient only answers yes or no. It suits checking a specific fact quickly, or a patient who can hardly speak. The other three are 開かれた質問 (open questions): they use question words such as いかが (how) and どのような (what kind of), and let the patient answer freely about feelings, worries or events.",
+      "each": [
+        "Incorrect: いかがですか (how is it?) lets the patient describe their mood freely: an open question.",
+        "Correct: The patient can answer only yes or no, so this is a closed question.",
+        "Incorrect: どのようなこと (what kind of things) asks the patient to explain in their own words: an open question.",
+        "Incorrect: 何と (what) asks for a free account of what the family said: an open question."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B019",
+      "subject": "kiso",
+      "en": {
+        "stem": "Which is an analysis of information in the nursing process?",
+        "options": ["State of being prone to infection", "Degree of pain", "Feeling of difficulty breathing", "White blood cell value"]
+      },
+      "why": "In the 看護過程 (nursing process), assessment has two parts: collecting 情報 (information, the data) and 分析 (analysis), which interprets the data and judges what it means. 易感染状態 (a state of being prone to infection) cannot be observed or measured directly; it is a judgment the nurse reaches by interpreting data such as a low white blood cell count. The other three are the data themselves: what the patient reports or what is measured.",
+      "each": [
+        "Correct: 易感染状態 (infection-prone state) is a judgment reached by interpreting data, so it is analysis.",
+        "Incorrect: 痛みの程度 (degree of pain) is information collected from the patient, for example with a pain scale.",
+        "Incorrect: 呼吸困難感 (feeling of difficulty breathing) is subjective information reported by the patient.",
+        "Incorrect: 白血球の値 (white blood cell count) is objective information: a laboratory value not yet interpreted."
+      ],
+      "japan": "Japanese nursing records call the patient's own words 主観的情報 (subjective information, S) and observations or test values 客観的情報 (objective information, O); the nurse's interpretation is アセスメント (assessment, A). Options 2 to 4 are S or O information; option 1 is the result of assessment.",
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B020",
+      "subject": "kiso",
+      "en": {
+        "stem": "Patterns of respiration are shown in the figure.\nWhich is Cheyne-Stokes respiration?",
+        "options": ["①", "②", "③", "④"]
+      },
+      "why": "チェーン-ストークス呼吸 (Cheyne-Stokes respiration) is a cycle in which the breaths grow gradually deeper, then gradually shallower, and are followed by 無呼吸 (apnea); the cycle then repeats. Tracing ③ shows exactly this: spindle-shaped groups of waves that swell and shrink, separated by a flat line. It is seen in severe heart failure, brain disease and near death. 呼吸のパターン means 'pattern of breathing'; 図 means 'figure'.",
+      "each": [
+        "Incorrect: ① shows regular waves of even, moderate depth with no pauses: normal breathing.",
+        "Incorrect: ② shows groups of equal-depth breaths that start and stop abruptly, with apnea between them: ビオー呼吸 (Biot's respiration).",
+        "Correct: ③ shows depth rising and falling gradually, then apnea, repeating: Cheyne-Stokes respiration.",
+        "Incorrect: ④ shows regular, abnormally deep breaths with no pause: クスマウル呼吸 (Kussmaul respiration), seen in metabolic acidosis."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B021",
+      "subject": "kiso",
+      "en": {
+        "stem": "Which is appropriate as a site for giving an intramuscular injection?",
+        "options": ["Deltoid muscle", "Gluteus maximus muscle", "Biceps brachii muscle", "Biceps femoris muscle"]
+      },
+      "why": "For 筋肉内注射 (intramuscular injection) a site is chosen where the muscle is thick and large nerves and vessels are few. The standard sites are the 三角筋 (deltoid muscle) of the upper arm and the 中殿筋 (gluteus medius) of the buttock. Read the kanji carefully: option 2 is 大殿筋 (gluteus maximus), not 中殿筋. The sciatic nerve runs deep to the gluteus maximus, so that muscle is avoided. 部位 means 'site'.",
+      "each": [
+        "Correct: The 三角筋 (deltoid) is a standard site, injected about three fingerbreadths below the acromion.",
+        "Incorrect: The 大殿筋 (gluteus maximus) covers the sciatic nerve and large vessels; the buttock site is the 中殿筋 (gluteus medius).",
+        "Incorrect: The 上腕二頭筋 (biceps brachii) on the front of the upper arm lies beside the brachial artery and median nerve.",
+        "Incorrect: The 大腿二頭筋 (biceps femoris) at the back of the thigh lies near the sciatic nerve; the thigh site is the 外側広筋 (vastus lateralis)."
+      ],
+      "japan": "Japanese textbooks locate the buttock site by named landmark methods: クラークの点 (Clark's point), ホッホシュテッターの部位 (von Hochstetter's site) and 四分三分法 (the four-and-three division method). All of them aim at the 中殿筋 (gluteus medius). The deltoid site is described as 肩峰から三横指下 (three fingerbreadths below the acromion).",
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B022",
+      "subject": "kiso",
+      "en": {
+        "stem": "Which is correct for oral suctioning of an adult?",
+        "options": ["Suctioning is performed with aseptic technique.", "Suctioning is performed for a suction time of 25 seconds or more.", "Suction pressure is not applied during insertion.", "A suction pressure of 100 kPa is taken as the guide."]
+      },
+      "why": "In 口腔内吸引 (oral suctioning) the catheter is inserted with the suction closed off, by bending or pinching the catheter, so that 吸引圧 (suction pressure) is not applied on the way in (挿入時). Suction during insertion pulls the tip onto the mucosa and injures it, and removes air needlessly. Pressure is applied once the tip is in place, and the catheter is withdrawn while it is rotated. Each pass is short, about 10 to 15 seconds at most, at around 20 kPa (150 mmHg) or less.",
+      "each": [
+        "Incorrect: The mouth is not sterile; oral and nasal suction use clean technique. 無菌操作 (aseptic technique) is for tracheal suction.",
+        "Incorrect: Long suction causes hypoxia and mucosal injury; one pass is about 10 to 15 seconds at most, not 25 seconds or more (以上).",
+        "Correct: The catheter is inserted without suction pressure; suction is applied after insertion, while withdrawing.",
+        "Incorrect: 100 kPa is about one atmosphere, far too strong; the guide (目安) is around 20 kPa (150 mmHg)."
+      ],
+      "japan": "Japanese textbooks and the gauges on suction units give pressure in kPa, not mmHg: 20 kPa is 150 mmHg.",
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B023",
+      "subject": "kiso",
+      "en": {
+        "stem": "Which is the body position that prevents the base of the tongue from falling back?",
+        "options": ["Supine position", "Knee-chest position", "Lateral position", "Pelvis-high position (Trendelenburg position)"]
+      },
+      "why": "舌根沈下 (falling back of the tongue base) happens when consciousness is lost: the tongue muscles relax and, in the supine position, gravity drops the tongue against the back of the pharynx and blocks the airway. In the 側臥位 (lateral position) gravity pulls the tongue forward and to the side, so the airway stays open, and vomit or saliva drains out of the mouth. This is the idea of the recovery position. 防止する means 'to prevent'; 体位 means 'body position'.",
+      "each": [
+        "Incorrect: In the 仰臥位 (supine position) the relaxed tongue falls backward and obstructs the airway.",
+        "Incorrect: The 膝胸位 (knee-chest position) is used for rectal examination and for correcting fetal or uterine position, not for the airway.",
+        "Correct: In the 側臥位 (lateral position) the tongue falls forward and the airway stays open.",
+        "Incorrect: The 骨盤高位 (pelvis-high position) is supine with the pelvis raised; the tongue still falls back."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B024",
+      "subject": "kiso",
+      "en": {
+        "stem": "In the manual muscle test (MMT), which is the grade at which muscle strength is strongest?",
+        "options": ["1", "4", "5", "6", "10"]
+      },
+      "why": "The 徒手筋力テスト (manual muscle test, MMT) rates 筋力 (muscle strength) in six 段階 (grades) from 0 to 5. Grade 5, normal, is the strongest: full range of movement against gravity and against strong resistance. Grade 3, fair, is the key line: full movement against gravity but with no added resistance. Grade 0 is no muscle contraction at all. Grades 6 and 10 do not exist. 一番強い means 'the strongest'.",
+      "each": [
+        "Incorrect: Grade 1 (trace) is a visible or palpable muscle contraction with no joint movement, almost the weakest.",
+        "Incorrect: Grade 4 (good) moves against gravity and moderate resistance, one step below the strongest.",
+        "Correct: Grade 5 (normal) moves fully against gravity and strong resistance; it is the top grade.",
+        "Incorrect: There is no grade 6; the scale ends at 5.",
+        "Incorrect: There is no grade 10; MMT is a scale from 0 to 5, not a 10-point scale."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B025",
+      "subject": "kiso",
+      "en": {
+        "stem": "Which is done with priority for a patient who is having a generalized convulsive seizure?",
+        "options": ["Securing the airway", "Arranging the surrounding environment", "Securing a peripheral intravenous line", "Attaching an electrocardiogram monitor", "Prevention of bite wounds to the tongue and lips"]
+      },
+      "why": "During a 全身性けいれん発作 (generalized convulsive seizure) the patient is unconscious, breathing is disturbed, and saliva, vomit or the tongue can block the airway, so lack of oxygen is the immediate danger to life. 気道確保 (securing the airway) therefore comes first: turn the face or body to the side, loosen clothing, and give suction and oxygen as needed. 優先して行う means 'to do with priority'. Removing dangerous objects, a venous line for anticonvulsants and monitoring follow. Nothing is forced into the mouth.",
+      "each": [
+        "Correct: 気道確保 (securing the airway) prevents suffocation and aspiration, the most urgent threats to life.",
+        "Incorrect: 環境整備 (arranging the surroundings) to prevent injury is needed, but it ranks after keeping the airway open.",
+        "Incorrect: A 末梢静脈路 (peripheral venous line) is needed to give anticonvulsants, but it follows airway and breathing.",
+        "Incorrect: An 心電図モニター (ECG monitor) only gives information for observation; it does not remove the immediate danger.",
+        "Incorrect: Forcing objects into the mouth to prevent 咬傷 (bite wounds) is not recommended; it risks broken teeth, vomiting and airway obstruction."
+      ],
+      "check": { "reviewed": false }
+    }
+  ],
+  "scenarios": []
+}

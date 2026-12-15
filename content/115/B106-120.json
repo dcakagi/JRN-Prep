@@ -1,0 +1,424 @@
+{
+  "questions": [
+    {
+      "id": "115B106",
+      "subject": "shoni",
+      "en": {
+        "stem": "Which is a condition of A-chan that should be watched for after the surgery?",
+        "options": [
+          "Clubbed fingers",
+          "Click sign",
+          "Gowers sign",
+          "Volkmann contracture"
+        ]
+      },
+      "why": "A child who falls on an outstretched hand and has elbow pain shows the typical picture of 上腕骨顆上骨折 (supracondylar fracture of the humerus). Swelling, damage to the brachial artery or a tight ギプス (cast) can cut off blood flow to the forearm muscles; the muscles die, scar and shorten, leaving Volkmann拘縮 (Volkmann contracture), a permanent flexion deformity of the wrist and fingers. So after surgery the nurse watches the fingers for pain, pallor, numbness, loss of movement and a weak pulse. 術後に注意すべき means 'to be watched for after surgery'.",
+      "each": [
+        "Incorrect: ばち指 (clubbed fingers) develops slowly with chronic hypoxia, as in cyanotic heart disease or chronic lung disease; it is not a complication of a fracture.",
+        "Incorrect: クリックサイン (click sign) is the click felt when an infant's hip is examined for developmental dysplasia (congenital dislocation) of the hip.",
+        "Incorrect: Gowers徴候 (Gowers sign) is rising from the floor by pushing the hands up along the legs, seen in Duchenne muscular dystrophy.",
+        "Correct: Volkmann拘縮 is ischemic contracture of the forearm muscles after a fracture near the elbow or a tight cast; check circulation, sensation and movement of the fingers."
+      ],
+      "refs": [
+        {
+          "label": "MSD Manual Professional, Japanese edition: 上腕骨遠位端骨折 (distal humeral fractures: common in children, risk of forearm compartment syndrome and Volkmann ischemic contracture)",
+          "url": "https://www.msdmanuals.com/ja-jp/professional/22-%E5%A4%96%E5%82%B7%E3%81%A8%E4%B8%AD%E6%AF%92/%E9%AA%A8%E6%8A%98/%E4%B8%8A%E8%85%95%E9%AA%A8%E9%81%A0%E4%BD%8D%E7%AB%AF%E9%AA%A8%E6%8A%98"
+        }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B107",
+      "subject": "shoni",
+      "en": {
+        "stem": "Day 1 after surgery. A-chan said to the nurse, \"Last night I had my mother feed me. I have a little brother, and looking after him is hard work. I don't want to cause trouble for my mother.\"\nWhich is the most appropriate thing for the nurse to say to A-chan?",
+        "options": [
+          "\"Let's practise eating with your left hand.\"",
+          "\"You are the big sister, so let's try hard.\"",
+          "\"The nurse will feed you.\"",
+          "\"You don't have to worry about your mother.\""
+        ]
+      },
+      "why": "A-chan is 7, in 学童期 (school age), when children want to do things themselves and gain confidence from managing. Her words 迷惑をかけたくない (I do not want to cause trouble) express that wish, together with concern for her mother. The reply that accepts her feeling and turns it into something she can do is to practise eating with the free left hand while her 利き腕 (dominant arm) is in a cast. 最も適切 means 'the most appropriate'.",
+      "each": [
+        "Correct: It takes up her wish to manage by herself and offers a concrete skill she can practise with the free hand, supporting self-care and confidence.",
+        "Incorrect: お姉ちゃんだから (because you are the big sister) presses her to endure in a role, when she is already holding back her own needs.",
+        "Incorrect: Being fed by the nurse lightens the mother's load but keeps A-chan dependent; it does not answer her wish to manage by herself.",
+        "Incorrect: 気にしなくていい (you need not worry) brushes aside the concern she has just voiced instead of accepting it."
+      ],
+      "japan": "In Japanese hospitals a parent often stays with a young child or comes in at mealtimes (付き添い), so a mother who also has a toddler at home carries a heavy load. お姉ちゃん (big sister) is how the eldest girl is addressed in the family, and お姉ちゃんだから (because you are the big sister) is a common way of asking her to put up with things.",
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B108",
+      "subject": "shoni",
+      "en": {
+        "stem": "Two months after the surgery, A-chan was readmitted, together with her mother, for surgery to remove the fixation hardware. Her mother said, \"The last surgery happened so suddenly that I don't remember it well. A doesn't seem to remember it well either, and she says, 'I'm scared of the surgery.'\"\nWhich is the most appropriate reply by the nurse to the mother?",
+        "options": [
+          "\"A-chan managed to do her best last time, so she will be fine.\"",
+          "\"I will give you, her mother, the preoperative orientation.\"",
+          "\"Please explain to her yourself, as her mother, that the surgery is necessary.\"",
+          "\"I will explain to A-chan so that she can approach the surgery positively.\""
+        ]
+      },
+      "why": "The frightened person is the child, and she is frightened because she does not know what will happen: the first operation was an emergency and neither she nor her mother remembers it. A 7-year-old can understand a concrete explanation, so the nurse explains to A-chan herself, in words and with tools suited to her age. This is プレパレーション (preparation), and it lets the child face the 手術 (surgery) with her own understanding and agreement. 抜釘術 is surgery to remove the fixation hardware.",
+      "each": [
+        "Incorrect: 大丈夫ですよ (she will be fine) is empty reassurance; neither of them remembers last time, and A-chan's fear is left untouched.",
+        "Incorrect: An orientation for the mother informs the mother only; A-chan, who is frightened and is the one having surgery, still gets no explanation.",
+        "Incorrect: It hands the task to a mother who says she remembers little, and covers only that surgery is needed, not what will happen.",
+        "Correct: The nurse explains directly to A-chan at her level so that she understands and can take part willingly; this is preparation of the child."
+      ],
+      "japan": "プレパレーション (preparation: explaining a procedure to a child beforehand in a way suited to the child's development) and インフォームド・アセント (informed assent: the child's own agreement, alongside the parent's consent) are set terms in Japanese pediatric nursing and appear regularly in this exam.",
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B109",
+      "subject": "bosei",
+      "en": {
+        "stem": "Which is correct as an assessment of Ms. A on admission?",
+        "options": [
+          "There are signs of infection.",
+          "These are prodromal (false) labor pains.",
+          "She is in the second stage of labor.",
+          "She is in the period of term birth."
+        ]
+      },
+      "why": "正期産 (term birth) is birth from 37 weeks 0 days to 41 weeks 6 days of pregnancy, and 40 weeks 5 days lies within it. The other options do not fit the data. Labor is taken to have begun when contractions come regularly at intervals of 10 minutes or less, so her 陣痛 (labor pains) every 5 to 7 minutes are true labor. With 子宮口 (the cervix) dilated 3 cm she is in 分娩第1期 (the first stage of labor). Temperature 36.9℃ and pulse 80 show no infection.",
+      "each": [
+        "Incorrect: 感染徴候 (signs of infection) would be fever or a fast pulse; 36.9℃ and 80/min are normal, and the membranes are intact.",
+        "Incorrect: 前駆陣痛 (prodromal labor pains) are irregular and fade away; hers are regular, every 5 to 7 minutes, and the cervix is opening.",
+        "Incorrect: 分娩第2期 (second stage) runs from full dilatation, about 10 cm, to the birth of the baby; at 3 cm she is in the first stage.",
+        "Correct: 40 weeks 5 days is within 正期産 (term), which is 37 weeks 0 days to 41 weeks 6 days."
+      ],
+      "japan": "Japanese obstetrics, following 日本産科婦人科学会 (Japan Society of Obstetrics and Gynecology), calls birth at 22 weeks 0 days to 36 weeks 6 days 早産 (preterm), 37 weeks 0 days to 41 weeks 6 days 正期産 (term) and 42 weeks 0 days or later 過期産 (post-term). 分娩開始 (onset of labor) is the time when contractions come at intervals of 10 minutes or less, or six or more times an hour. 初産婦 is a woman giving birth for the first time; 経産婦 has given birth before. 未破水 means the membranes have not ruptured.",
+      "refs": [
+        {
+          "label": "日本産科婦人科学会 (Japan Society of Obstetrics and Gynecology): 早産・切迫早産 (defines term birth as 37 to 41 weeks and preterm birth as 22 to 36 weeks)",
+          "url": "https://www.jsog.or.jp/citizen/5708/"
+        }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B110",
+      "subject": "bosei",
+      "en": {
+        "stem": "On the same day (40 weeks 5 days of pregnancy), at 20:30, Ms. A gave birth to a girl by normal delivery. The birth weight was 2,850 g, and the Apgar score was 8 at 1 minute and 9 at 5 minutes. On day 2 of life the weight was 2,680 g, temperature 37.3℃, respiratory rate 38/min, heart rate 138/min. At a diaper change, a viscous, blood-stained discharge was seen on the vulva.\nWhich is correct as an assessment of the infant's condition?",
+        "options": [
+          "She has tachycardia.",
+          "She has tachypnea.",
+          "She has neonatal menstruation.",
+          "She has gone beyond the range of physiological weight loss."
+        ]
+      },
+      "why": "A sticky, blood-stained discharge from the vagina of a newborn girl in the first days of life is 新生児月経 (neonatal menstruation, also called pseudomenstruation). Maternal hormones that reached the fetus are withdrawn at birth, and the lining of the baby's uterus is shed; it stops by itself. Everything else is normal: heart rate 138 and respiratory rate 38 are not fast, and the weight is down 170 g, about 6 percent of 2,850 g, within 生理的体重減少 (physiological weight loss). 日齢2 means day 2 of life.",
+      "each": [
+        "Incorrect: 頻脈 (tachycardia) in a newborn means a heart rate above about 160/min; 138/min is normal.",
+        "Incorrect: 多呼吸 (tachypnea) in a newborn means 60 breaths/min or more; the normal rate is 40 to 60, and 38/min is not fast.",
+        "Correct: 新生児月経 is bleeding caused by the withdrawal of maternal hormones after birth; it is physiological and stops without treatment.",
+        "Incorrect: The loss is 170 g, about 6 percent of birth weight; 生理的体重減少 of up to about 10 percent in the first days is normal."
+      ],
+      "japan": "日齢 (age in days) counts the day of birth as day 0, so 日齢2 is two days after the day of birth. In Japan mother and baby usually stay in hospital for several days after a normal birth, so these daily checks of weight, vital signs and jaundice are made on the maternity ward.",
+      "refs": [
+        {
+          "label": "MSD Manual Professional, Japanese edition: 新生児の身体診察 (normal newborn heart rate 100 to 160/min, respiratory rate 40 to 60/min; blood-stained vaginal discharge, pseudomenstruation, is normal)",
+          "url": "https://www.msdmanuals.com/ja-jp/professional/19-小児科/新生児および乳児のケア/新生児の身体診察"
+        }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B111",
+      "subject": "bosei",
+      "en": {
+        "stem": "Ms. A's infant is at day 4 of life. There is no abnormality in the infant's vital signs. A transcutaneous bilirubin test was above the physiological range, and after examination by a doctor hyperbilirubinemia was diagnosed. It was decided to place the infant in an incubator and to start treatment with a stand-type phototherapy unit.\nWhich explanation to Ms. A is appropriate?",
+        "options": [
+          "\"We will stop breast milk.\"",
+          "\"Rooming-in of mother and infant can continue.\"",
+          "\"She will be treated wearing thin clothing.\"",
+          "\"She will be treated wearing an eye mask.\""
+        ]
+      },
+      "why": "光線療法 (phototherapy) shines light on the skin to change unconjugated bilirubin into a form that dissolves in water and can be excreted. The strong light may harm the retina, so the baby's eyes are covered with an アイマスク (eye mask) during treatment. For the widest exposure of skin she lies naked except for a diaper. Because she is in a 保育器 (incubator) under a stand-type lamp, she is cared for away from her mother's room, so 母児同室 (rooming-in) is interrupted. Breast milk continues.",
+      "each": [
+        "Incorrect: Breast milk is continued; good feeding increases stools and urine, which carry bilirubin out. The light is interrupted for feeds, or expressed milk is given.",
+        "Incorrect: An incubator with a stand-type lamp is used in the nursery, so 母児同室 (rooming-in) cannot continue during treatment.",
+        "Incorrect: Clothing blocks the light. The baby is naked except for a diaper so that as much skin as possible is exposed.",
+        "Correct: The eyes are covered with an eye mask to protect the retina from the strong light."
+      ],
+      "japan": "経皮ビリルビン検査 (transcutaneous bilirubin test) is a screening test with a meter pressed on the baby's skin, with no blood taken, used routinely on Japanese maternity wards. スタンド型 is a lamp on a stand placed over the incubator. 母児同室 (mother and baby in the same room) is the arrangement after birth in many Japanese hospitals.",
+      "refs": [
+        {
+          "label": "MSD Manual Professional, Japanese edition: 新生児高ビリルビン血症 (how phototherapy makes unconjugated bilirubin excretable)",
+          "url": "https://www.msdmanuals.com/ja-jp/professional/19-小児科/新生児における代謝-電解質-および中毒性障害/新生児高ビリルビン血症"
+        }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B112",
+      "subject": "seishin",
+      "en": {
+        "stem": "Which is appropriate for the nurse to say during the treatment?",
+        "options": [
+          "\"Let's think about your partner's feelings.\"",
+          "\"It was so painful that you wanted to die, wasn't it.\"",
+          "\"A reply to an e-mail is not something that can be sent right away, you know.\"",
+          "\"Even if it is painful, let's stop hurting yourself.\""
+        ]
+      },
+      "why": "A has just said 消えてしまいたい (I want to disappear): this is 希死念慮 (a wish to die). The first step is to receive the feeling as it is, naming the pain behind her words and showing that she has been heard. Such acceptance and empathy make it possible to go on to ask about suicide risk. Persuasion, correction or prohibition, however reasonable, is heard as rejection by a person with ボーダーラインパーソナリティ症 (borderline personality disorder), whose core fear is 見捨てられ (being abandoned).",
+      "each": [
+        "Incorrect: It takes the partner's side and implies A is at fault; she feels criticised, not heard.",
+        "Correct: It reflects her pain and her wish to die without judging; this acceptance and empathy lets her go on talking.",
+        "Incorrect: It corrects her with a general argument while she is in crisis, and denies her feeling of being abandoned.",
+        "Incorrect: Telling her to stop the リストカット (wrist cutting) forbids her way of coping without hearing the distress behind it."
+      ],
+      "japan": "The exam now prints the newer Japanese diagnostic names, in which 症 replaces 障害, and gives the older name in 〈 〉: ボーダーラインパーソナリティ症 is the former 境界性パーソナリティ障害. リストカット (wrist cutting) is the everyday word for this form of 自傷行為 (self-harm). 意識清明 means fully conscious.",
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B113",
+      "subject": "seishin",
+      "en": {
+        "stem": "Because Ms. A remained agitated, she was examined by a psychiatrist and was admitted. After admission she spoke to Nurse B, the nurse in charge of her, again and again. Late at night on day 3 of admission, she asked Nurse B, \"My partner is not answering the phone, so I want you to call in my place.\" When Nurse B told her that this could not be dealt with right away, she appealed to several nurses, \"I want B taken off as the nurse in charge of me.\" Nurse B says, \"Because I was busy, I made Ms. A angry.\"\nWhich are appropriate as responses by the nursing team? Choose two.",
+        "options": [
+          "Reduce the number of patients Nurse B is in charge of.",
+          "Change the nurse in charge in accordance with Ms. A's wish.",
+          "Contact the partner and ask them to telephone Ms. A.",
+          "Share the feelings of the nurses in the team at a conference.",
+          "Tell Ms. A that staff will listen to her at a fixed time during the daytime."
+        ]
+      },
+      "why": "In ボーダーラインパーソナリティ症 the patient idealises a carer, then rejects that carer when a wish is refused, and may turn staff against one another: 操作 (manipulation). The team keeps one consistent stance with clear limits, 限界設定 (limit setting). It does not give in to demands made late at night, and instead promises a fixed time by day when she will be heard. Nurse B feels to blame, so the nurses share such feelings in a カンファレンス (team conference) and stay united. 2つ選べ means 'choose two'.",
+      "each": [
+        "Incorrect: Nurse B's workload is not the cause. Making B more available rewards the demand and deepens A's dependence on one nurse.",
+        "Incorrect: Changing the 担当 (nurse in charge) on demand teaches that pressure works, and the pattern repeats with the next nurse.",
+        "Incorrect: Acting as go-between gives in to the demand and draws staff into A's relationship with her partner.",
+        "Correct: Sharing feelings such as Nurse B's guilt at a conference supports the nurse and keeps the team's response consistent.",
+        "Correct: A fixed daytime hour to talk is limit setting: it gives structure and assures A she will be heard, without rejecting her."
+      ],
+      "japan": "担当看護師 is the nurse assigned to one patient for the stay (a primary nurse); 担当から外す means to take that nurse off the patient. カンファレンス is the ward team's case meeting. 深夜 means late at night; in the three-shift system 深夜勤 is the late-night shift, when few nurses are on duty.",
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B114",
+      "subject": "seishin",
+      "en": {
+        "stem": "One week after admission, Ms. A had swings of mood, became irritable in the evenings, and repeatedly made aggressive remarks in a loud voice to other inpatients who were watching television in the hall. When a nurse spoke to her, she said, \"The loud sound of the television sounded like my father's voice. When I was a child, my father drank alcohol every night and became violent, so I was frightened.\"\nWhich response by the nurse to Ms. A is appropriate?",
+        "options": [
+          "Instruct her not to shout at other patients.",
+          "Tell her not to recall painful past experiences.",
+          "Suggest practising getting used to a loud television during the daytime.",
+          "Give positive feedback on her having put her feelings into words."
+        ]
+      },
+      "why": "So far A has shown distress through 行動化 (acting out): cutting her wrist, shouting. This time, when the nurse asked, she explained in words what had frightened her. 言語化 (putting feelings into words) is exactly the skill that replaces acting out, so the nurse reinforces it: 肯定的にフィードバックする means 'to give positive feedback'. Being heard without blame also builds the trust needed to work later on her anger and on ways to cope with triggers.",
+      "each": [
+        "Incorrect: 指導する (to instruct) about the shouting just after she has opened up is heard as blame and ignores what she explained.",
+        "Incorrect: Memories do not stop on request; saying so rejects what she has confided and ends the conversation.",
+        "Incorrect: Deliberate exposure to something that recalls trauma is not for a nurse to suggest casually; it can hurt her again.",
+        "Correct: Praising her for expressing fear in words, not in behaviour, strengthens a healthier way of coping."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B115",
+      "subject": "seishin",
+      "en": {
+        "stem": "Which is appropriate as the clinic nurse's assessment of Mr. A's situation?",
+        "options": [
+          "He has anticipatory anxiety.",
+          "His depressive symptoms are getting worse.",
+          "There is a carry-over (hangover) effect of the hypnotic.",
+          "His stress about work is increasing."
+        ]
+      },
+      "why": "Fear that another attack will come, felt at a time when no attack is happening, is 予期不安 (anticipatory anxiety), a central feature of パニック症 (panic disorder). A's own words are its definition: また発作が起きるのではないか (an attack may happen again). The fear then leads him to avoid going out. Nothing in the case shows depressed mood, next-day effects of the 睡眠薬 (hypnotic), or more work stress; his workplace has in fact arranged support.",
+      "each": [
+        "Correct: Worrying in advance that an attack will come again is 予期不安 (anticipatory anxiety); it is what keeps him at home.",
+        "Incorrect: No うつ症状 (depressive symptoms) such as low mood or loss of interest are described; the antidepressant was prescribed for panic disorder.",
+        "Incorrect: 持ち越し効果 (carry-over effect) is drowsiness or unsteadiness the next day, mainly with long-acting hypnotics; his is short-acting, and he reports fear.",
+        "Incorrect: Support at work has been arranged, and what stops him is fear of an attack, not the work itself."
+      ],
+      "japan": "パニック症〈パニック障害〉: the exam prints the newer Japanese name, with the older one in 〈 〉. Antidepressants (SSRIs) are a standard drug treatment for panic disorder, so 抗うつ薬 in a case does not by itself mean depression. 精神科クリニック is an outpatient psychiatric clinic. 異動 is a transfer to another department inside the same company, decided by the employer.",
+      "refs": [
+        {
+          "label": "厚生労働省 (Ministry of Health, Labour and Welfare), こころもメンテしよう: 不安障害 (panic attacks, panic disorder and 予期不安, anticipatory anxiety)",
+          "url": "https://www.mhlw.go.jp/kokoro/parent/mental/know/know_02.html"
+        }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B116",
+      "subject": "seishin",
+      "en": {
+        "stem": "One month later, Mr. A again had a panic attack on the train on his way to work, and came to the clinic. When the nurse listened to him, he said, \"At that time I felt as if my breathing would stop. When I think it may happen again, I am too frightened to get on the train. It is interfering with my work too. I want to keep commuting by train.\"\nWhich is the most appropriate response to Mr. A by the nurse who was consulted?",
+        "options": [
+          "Consider a different commuting route to the destination.",
+          "Educate him with correct knowledge about the effects of antidepressants.",
+          "Introduce a place where he can talk with people who have the same symptoms.",
+          "Practise, together with the nurse, ways of coping that assume situations in which an attack is likely to occur."
+        ]
+      },
+      "why": "A states his own goal: 電車での通勤は続けたい (I want to keep commuting by train). What stops him is fear of the next attack. The fitting help is behavioural: with the nurse he rehearses what to do when an attack threatens, for example slow breathing and relaxation, and then approaches the train in small steps. Having a 対処法 (way of coping) ready gives a sense of control and lowers 予期不安 (anticipatory anxiety). 最も適切 means 'the most appropriate'.",
+      "each": [
+        "Incorrect: Changing the route is 回避 (avoidance); it goes against his own wish and lets the fear spread to other situations.",
+        "Incorrect: Drug education is useful, but it gives him no way to face the train, which is what he is asking about.",
+        "Incorrect: A peer group may support him, but it does not directly deal with his immediate, concrete problem of boarding the train.",
+        "Correct: Rehearsing coping for likely situations builds confidence that he can get through an attack, and supports his own goal."
+      ],
+      "japan": "In Japanese cities most company employees commute by train, so fear of trains strikes directly at working life. Avoiding places where an attack might occur is 広場恐怖 (agoraphobia). The ministry's mental health site describes behaviour therapy for a person too anxious to ride trains as increasing little by little what the person can do: going as far as the station, passing the ticket gate, riding one stop.",
+      "refs": [
+        {
+          "label": "厚生労働省 (Ministry of Health, Labour and Welfare), こころもメンテしよう: 不安障害 (behaviour therapy in small steps for a person who cannot ride trains)",
+          "url": "https://www.mhlw.go.jp/kokoro/parent/mental/know/know_02.html"
+        }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B117",
+      "subject": "seishin",
+      "en": {
+        "stem": "Mr. A's panic attacks disappeared and his insomnia also improved, so he finished taking the hypnotic. Mr. A asked the nurse, \"My hands and feet have always been cold and I had trouble falling asleep, so I am worried about the hypnotic being stopped. Is there anything I can work out for myself?\" When the nurse asked about his earlier sleep, his sleeping time was 7 hours, from 23:00 to 6:00.\nWhich guidance by the nurse on self-care for Mr. A's sleep is appropriate?",
+        "options": [
+          "\"Try to sleep until noon on your days off.\"",
+          "\"Take a short sleep after you get home.\"",
+          "\"It is good to soak in a rather hot bath before going to bed.\"",
+          "\"It is good to lie down in bed once you have become sleepy.\""
+        ]
+      },
+      "why": "Sleep teaching in Japan follows the health ministry's sleep guidelines, which say 眠くなってから寝床に入り、起きる時刻は遅らせない (go to bed when you are sleepy, and do not get up later). Lying in bed awake and trying hard to sleep raises tension and worsens 寝つき (falling asleep). The other options harm sleep: sleeping until noon shifts the body clock, an evening nap uses up sleepiness, and a 熱め (rather hot) bath just before bed stimulates the body. His 7 hours is an adequate length.",
+      "each": [
+        "Incorrect: Sleeping until noon on 休日 (days off) delays the body clock, so falling asleep that night and waking on work days become harder.",
+        "Incorrect: Sleeping in the evening after work lowers the sleepiness he needs at 23:00 and delays falling asleep.",
+        "Incorrect: A hot bath just before bed raises body temperature too far and stimulates the body; a lukewarm bath 1 to 2 hours before bed is advised.",
+        "Correct: Going to bed only when sleepy avoids lying awake and tense in bed; it is one of the ministry's sleep rules."
+      ],
+      "japan": "厚生労働省 (Ministry of Health, Labour and Welfare) issued 健康づくりのための睡眠指針2014 (Sleep Guidelines for Health Promotion 2014), with twelve rules, and in February 2024 its successor, 健康づくりのための睡眠ガイド2023. Both advise going to bed when sleepy. The 2023 guide recommends a bath about 1 to 2 hours before bedtime and warns that very hot water can hinder falling asleep. A nightly soak in a deep bath is a Japanese habit, so bath advice is part of sleep teaching.",
+      "refs": [
+        {
+          "label": "厚生労働省 健康局: 健康づくりのための睡眠指針2014, March 2014 (rule 10: go to bed when sleepy; lukewarm bath; sleeping late on days off shifts the body clock)",
+          "url": "https://www.mhlw.go.jp/content/001208251.pdf"
+        },
+        {
+          "label": "厚生労働省: 健康づくりのための睡眠ガイド2023, February 2024 (bath about 1 to 2 hours before bed; very hot water can hinder sleep; go to bed when sleepiness comes)",
+          "url": "https://www.mhlw.go.jp/content/001305530.pdf"
+        }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B118",
+      "subject": "togo",
+      "en": {
+        "stem": "At 1 p.m., a lightning strike temporarily stopped the supply of power to the hospital, but it switched to in-house power generation immediately afterwards, and the medical devices are working normally. Four patients are in the ICU, and all of them are using infusion pumps. Ms. A (65 years old, female) is being given a sedative and is on a mechanical ventilator. Mr. B (78 years old, male) keeps calling loudly for his family. The other patients are looking around the ICU with worried expressions.\nWhich response by the ICU nurse at this time is appropriate?",
+        "options": [
+          "Transfer Mr. B to a general ward.",
+          "Speak to the patients who are fully conscious.",
+          "Remove Ms. A's ventilator and give assisted breathing by hand.",
+          "Switch the infusion lines of those using infusion pumps to gravity drip."
+        ]
+      },
+      "why": "The decisive phrase is 医療機器は正常に作動している (the medical devices are working normally): 自家発電 (in-house power generation) took over at once, so no device needs to be changed. What the power cut has shaken is the patients' sense of safety. The awake patients look worried and Mr. B is calling out, so the nurse speaks to those who are 意識が清明 (fully conscious), explains what happened and that the equipment is running. Unnecessary manual ventilation or gravity drips would only create new risks.",
+      "each": [
+        "Incorrect: Mr. B's shouting shows anxiety, not readiness to leave the ICU; a 転棟 (ward transfer) during a power incident adds danger.",
+        "Correct: Explaining the situation and reassuring the awake patients eases their fear; the devices need no action because they are working normally.",
+        "Incorrect: The ventilator is running on generator power. Ventilating by hand is for when it stops; removing it now makes her breathing less stable.",
+        "Incorrect: The pumps are working. 自然滴下 (gravity drip) loses precise control of flow, which is dangerous for the drugs given in an ICU."
+      ],
+      "japan": "災害対策本部 (disaster response headquarters) is the command post a hospital sets up under its disaster plan. Hospitals keep 自家発電 (in-house generators) for power cuts; the ministry's requirements for a 災害拠点病院 (disaster base hospital) include generators of about 60 percent of normal capacity and about three days of fuel. The scenario does not say whether this hospital is one. Typhoons hit Japan every year, mainly from summer to autumn.",
+      "refs": [
+        {
+          "label": "厚生労働省 医政局長通知 医政発0228第1号, 28 February 2023: 災害拠点病院指定要件の一部改正について (generator of about 60 percent of normal capacity, about three days of fuel)",
+          "url": "https://www.mhlw.go.jp/content/10800000/001064197.pdf"
+        }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B119",
+      "subject": "togo",
+      "en": {
+        "stem": "Under the influence of the heavy rain from this typhoon, a large-scale landslide disaster occurred. A nurse who had been dispatched from the hospital and was making rounds in the evacuation shelter was concerned about Ms. C (66 years old, female), who seemed to have no energy, and spoke to her every day. On day 3 after the disaster struck, Ms. C stopped the nurse who was making rounds in the shelter and talked. Ms. C had been at home with her daughter when the landslide happened, and she regretted that she had evacuated outdoors first. She is grieving: \"My daughter's whereabouts are still unknown. When it becomes quiet, I remember that moment and my tears will not stop.\"\nWhich response by the nurse to Ms. C at this time is appropriate?",
+        "options": [
+          "Ask about her sleep and her eating.",
+          "Urge her to forget about her daughter soon.",
+          "Encourage her by saying that her daughter will be found if she waits.",
+          "Suggest that she start something new with a friend from her neighborhood for a change of mood."
+        ]
+      },
+      "why": "On day 3 after the disaster, with her daughter's 行方 (whereabouts) unknown, Ms. C's tears, vivid memories and self-blame are a normal acute stress reaction. The nurse listens without judging and checks how far the reaction is affecting body and daily life. 睡眠と食事 (sleep and eating) are basic needs, and trouble with them shows whether she needs more support or referral. Psychological first aid warns against judging what survivors feel, giving false reassurance or making promises that cannot be kept.",
+      "each": [
+        "Correct: Asking about sleep and eating assesses her physical state and how severe the stress reaction is, and shows concrete concern.",
+        "Incorrect: Her daughter is still missing; 忘れる (to forget) is impossible, and urging it denies her feelings.",
+        "Incorrect: 励ます (to encourage) with a promise nobody can keep is false reassurance, and it destroys trust if the outcome is bad.",
+        "Incorrect: On day 3, with her daughter missing, she has no room for new activities; the suggestion brushes her grief aside."
+      ],
+      "japan": "A 避難所 (evacuation shelter) is opened by the municipality, typically in a school gymnasium or public hall. When the 災害救助法 (Disaster Relief Act) is applied, relief, which includes setting up shelters and medical care, is carried out by the prefectural governor, who may delegate part of it to mayors. Post-disaster mental health support is called こころのケア; the ministry's site carries the Japanese edition of the WHO guide to サイコロジカル・ファーストエイド (psychological first aid, PFA). 発災 means the moment the disaster struck.",
+      "refs": [
+        {
+          "label": "WHO: 心理的応急処置 (サイコロジカル・ファーストエイド: PFA) フィールド・ガイド, Japanese edition hosted by 厚生労働省 (help with basic needs; do not judge feelings or give promises that cannot be kept)",
+          "url": "https://www.mhlw.go.jp/content/000805675.pdf"
+        },
+        {
+          "label": "内閣府 (Cabinet Office, disaster management): 災害救助法の概要, fiscal 2020 (who carries out relief; kinds of relief, including shelters and medical care)",
+          "url": "https://www.bousai.go.jp/taisaku/kyuujo/pdf/siryo1-1.pdf"
+        }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B120",
+      "subject": "togo",
+      "en": {
+        "stem": "Because of the landslide disaster the restoration of houses is delayed, and it was explained to the evacuees that life in evacuation will be needed for still longer. Five days have passed since the shelter was opened, and among the evacuees, out of anxiety about not being able to go home and the stress of unfamiliar shelter life, quarrels were breaking out over the order for meal distribution and for the laundry area. That afternoon, Mr. D (72 years old, male) was shouting, \"How many times do I have to tell you!\" When the shelter nurse came closer, the nurse could see that Mr. D's expression was stiff and that he was irritated.\nWhich response by the nurse to Mr. D at this time is appropriate?",
+        "options": [
+          "With several people, guide him to a quiet environment.",
+          "Caution him in a loud voice to calm down.",
+          "Slowly use touching from behind him.",
+          "Explain that other people are also putting up with things, so Mr. D should put up with them too."
+        ]
+      },
+      "why": "Mr. D is shouting, his face is stiff and he is 苛立っている (irritated): signs that anger may turn into violence. The response is de-escalation, lowering stimulation and keeping everyone safe. Staff go 複数人で (as several people), never alone, and lead him away from the crowd to 静かな環境 (a quiet environment), where he can calm down and be listened to. A loud voice, a touch he cannot see coming, or a lecture on patience would each raise his arousal.",
+      "each": [
+        "Correct: Several staff make the approach safe, and a quiet place away from onlookers lowers stimulation so that he can calm down and talk.",
+        "Incorrect: A loud, scolding voice is felt as a challenge and escalates anger; staff speak in a low, calm voice.",
+        "Incorrect: タッチング (touch) from behind startles an agitated person and may provoke a blow; stay where he can see you, at a distance.",
+        "Incorrect: Telling him to 我慢する (put up with it) like everyone else dismisses his frustration and feeds the anger."
+      ],
+      "japan": "Shelter life in Japan usually means many families sharing one large room such as a gymnasium, with little privacy and queues for meals, toilets and washing; friction grows as the stay lengthens. 我慢 (putting up with hardship without complaint) is a strong social expectation, which makes option 4 sound natural, but it is not a nursing response to anger. タッチング is the nursing term for therapeutic touch such as a hand on the shoulder or back.",
+      "refs": [
+        {
+          "label": "WHO: 心理的応急処置 (サイコロジカル・ファーストエイド: PFA) フィールド・ガイド, Japanese edition hosted by 厚生労働省 (find a quiet place to talk; do not touch a person unless sure it is appropriate)",
+          "url": "https://www.mhlw.go.jp/content/000805675.pdf"
+        }
+      ],
+      "check": { "reviewed": false }
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "115B106s",
+      "en": "A-chan (7 years old, girl) lives in a household of four with her parents and her younger brother (2 years old). On her way home from school she fell and put her right hand on the ground. At dinner time her mother felt that something was different about A-chan, and when she asked her, A-chan said, \"I fell over and my elbow hurts,\" so they went to the emergency outpatient department. As a result, a fracture of the humerus on the right side, which is her dominant arm, was found, so she was admitted, immediately underwent internal fixation under general anesthesia, and was immobilized in a cast."
+    },
+    {
+      "id": "115B109s",
+      "en": "Ms. A (37 years old, primipara) is at 40 weeks 5 days of pregnancy, and the course of her pregnancy has been going well. Uterine contractions every 15 minutes began at 6 a.m., and since 9 a.m. she has had labor pains at intervals of 5 to 7 minutes. She was admitted at 10 a.m., and her vital signs on admission were: temperature 36.9℃, pulse 80/min, blood pressure 134/86 mmHg. The cervix was 3 cm dilated and the membranes had not ruptured."
+    },
+    {
+      "id": "115B112s",
+      "en": "Ms. A (26 years old, female) has cut her wrists repeatedly since about the time she was a high-school student, and has received a diagnosis of borderline personality disorder. She kept sending e-mails to her partner, who has recently become busy at work, saying, \"I want a reply right now. Are you going to abandon me?\", and the partner, on coming home, found Ms. A bleeding from her wrist. Ms. A, who attended the emergency outpatient department of a general hospital accompanied by her partner, was fully conscious and had no nerve injury, and she said to the nurse who treated her wrist, \"I want to disappear. There is no point in being alive.\""
+    },
+    {
+      "id": "115B115s",
+      "en": "Mr. A (27 years old, male, company employee) lives alone. He was recently transferred from the clerical department to the sales department. With new human relationships and unfamiliar work, his tension did not ease even after he got home, and days on which he could not sleep continued. On a morning in the third week after the transfer, when he got into the elevator at his company, he had a panic attack starting from difficulty breathing and palpitations. After that, insomnia and panic attacks kept appearing, so two months after the transfer he visited a psychiatric clinic and was diagnosed with panic disorder. His doctor prescribed a short-acting hypnotic and an antidepressant. In addition, with the cooperation of his workplace, he was to receive support with the work he is not good at. Two days after the visit, Mr. A telephoned the clinic and said, \"I end up thinking that an attack may happen again, and I cannot leave the house.\""
+    },
+    {
+      "id": "115B118s",
+      "en": "On receiving a forecast that a large typhoon would make a direct hit, the hospital set up a disaster response headquarters at 9 a.m. The hospital also received a request from the city in which it is located to dispatch nurses to an evacuation shelter, and it was to respond to this."
+    }
+  ]
+}

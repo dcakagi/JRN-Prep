@@ -1,0 +1,603 @@
+{
+  "questions": [
+    {
+      "id": "115B066",
+      "subject": "bosei",
+      "en": {
+        "stem": "Which is correct about stagnation mastitis?",
+        "options": [
+          "Breastfeeding is continued.",
+          "There are few subjective symptoms.",
+          "It is caused by infection.",
+          "It often develops immediately after delivery."
+        ]
+      },
+      "why": "うっ滞性乳腺炎 (stagnation mastitis) is inflammation caused by milk that stays in the breast, 乳汁うっ滞 (milk stasis), without bacterial infection. The treatment is to get the milk out, so 授乳を継続する (breastfeeding is continued), with a good latch, frequent feeds and expressing what is left. The breast is swollen, hard, warm and painful, so the mother notices it. It appears some days after birth, once milk production rises, not 分娩直後 (immediately after delivery). The infected form is 化膿性乳腺炎 (suppurative mastitis).",
+      "each": [
+        "Correct: Emptying the breast relieves the stasis. Stopping feeds makes it worse and can lead on to infection.",
+        "Incorrect: 自覚症状が乏しい means few symptoms the patient notices. She feels swelling, hardness, heat and pain in the breast.",
+        "Incorrect: 感染 (infection) defines 化膿性乳腺炎 (suppurative mastitis). Stagnation mastitis comes from retained milk, without bacteria.",
+        "Incorrect: Little milk is made right after delivery. Stasis appears some days later, when secretion increases and drainage cannot keep up."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B067",
+      "subject": "bosei",
+      "en": {
+        "stem": "Ms. A is on postpartum day 2. At present the uterine fundus is at the level of the umbilicus, and is large and soft. She has no lower abdominal pain, but the discharge of lochia is heavy.\nWhich nursing care is appropriate for Ms. A?",
+        "options": [
+          "Keep her on bed rest.",
+          "Refrain from direct breastfeeding.",
+          "Apply a hot compress to the lower abdomen.",
+          "Massage the uterine fundus."
+        ]
+      },
+      "why": "On 産褥2日 (postpartum day 2) the 子宮底 (uterine fundus) should be firm and already below the umbilicus. A fundus at 臍高 (the level of the umbilicus) that is large and soft, with heavy 悪露 (lochia) and no afterpains, means the uterus is contracting poorly: 子宮復古不全 (subinvolution). The nursing action is to make it contract, by circular massage of the fundus, 輪状マッサージ. Early walking, emptying the bladder, breastfeeding and cooling the lower abdomen also promote contraction.",
+      "each": [
+        "Incorrect: 安静臥床 (bed rest) lets lochia pool in the uterus and slows involution. Early walking promotes contraction and drainage.",
+        "Incorrect: Suckling releases oxytocin, which contracts the uterus. 控える means to refrain from; breastfeeding should be encouraged instead.",
+        "Incorrect: 温罨法 (hot compress) relaxes the uterine muscle and may increase bleeding. A cold compress, 冷罨法, is what promotes contraction.",
+        "Correct: Massaging the soft fundus stimulates the muscle to contract, which firms the uterus and reduces bleeding."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B068",
+      "subject": "seishin",
+      "en": {
+        "stem": "Which is correct about hospitalization under the Act on Mental Health and Welfare for Persons with Mental Disorders (Mental Health and Welfare Act)?",
+        "options": [
+          "Emergency hospitalization requires the consent of the patient's guardian or the like.",
+          "A patient admitted by voluntary hospitalization can request improvement of treatment.",
+          "Emergency involuntary hospitalization by order of the governor requires the judgment of two designated mental health physicians.",
+          "Involuntary hospitalization by order of the governor must be switched to another form of hospitalization within 72 hours."
+        ]
+      },
+      "why": "Under 精神保健福祉法 any person in a psychiatric hospital, whatever the form of admission, or the family may ask the prefectural governor for discharge or for 処遇改善 (improvement of treatment). So a patient in 任意入院 (voluntary hospitalization) can make the request too. 応急入院 (emergency hospitalization) exists for the case where the family's consent cannot be obtained. 緊急措置入院 needs one 精神保健指定医 (designated mental health physician) and lasts at most 72 hours. 措置入院 needs two physicians who agree, and has no 72-hour limit.",
+      "each": [
+        "Incorrect: 応急入院 is for urgent cases where the family's consent cannot be obtained. One designated physician examines; the limit is 72 hours.",
+        "Correct: Article 38-4 lets any inpatient, voluntary ones included, or the family request discharge or better treatment from the governor.",
+        "Incorrect: 緊急措置入院 skips the normal procedure because of urgency. One designated physician is enough, for at most 72 hours.",
+        "Incorrect: The 72-hour limit belongs to 緊急措置入院 and 応急入院. 措置入院 continues while the danger to self or others remains."
+      ],
+      "japan": "精神保健及び精神障害者福祉に関する法律 (Mental Health and Welfare Act) has five forms of admission. 任意入院: the patient consents. 医療保護入院: a family member, or the mayor, consents after one designated physician's examination. 応急入院: family consent cannot be obtained, 72 hours. 措置入院: ordered by the prefectural governor when two designated physicians agree there is a risk of harm to self or others (自傷他害). 緊急措置入院: one physician, 72 hours. A 精神保健指定医 is a physician designated by the Minister of Health, Labour and Welfare. Requests under Article 38-4 are examined by the 精神医療審査会 (psychiatric review board).",
+      "refs": [
+        { "label": "e-Gov 法令検索: 精神保健及び精神障害者福祉に関する法律 (第21条, 第29条, 第29条の2, 第33条の6, 第38条の4)", "url": "https://laws.e-gov.go.jp/law/325AC0100000123" },
+        { "label": "国立精神・神経医療研究センター こころの情報サイト: 精神科の入院制度", "url": "https://kokoro.ncnp.go.jp/support_hospitalizatio.php" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B069",
+      "subject": "seishin",
+      "en": {
+        "stem": "Mr. A (40 years old, male) was diagnosed with schizophrenia several years ago. Recently he quit his job and lives alone while using home-visit nursing. He confided to the visiting nurse, \"I have been lonely since I became ill. I would like to talk with people who are having the same kind of experience about how I should live from now on.\"\nIn supporting Mr. A, which person has high priority as someone to collaborate with?",
+        "options": [
+          "Certified public psychologist",
+          "Adult guardian",
+          "Peer supporter",
+          "Manager of a continuous employment support office"
+        ]
+      },
+      "why": "The deciding words are 同じような体験をしている人と話してみたい (I would like to talk with people who are having the same kind of experience). That is peer support. A ピアサポーター (peer supporter) is a person who has lived with mental illness and uses that experience to support others; talking with one eases 孤独 (loneliness) and shows a model of recovery. 優先度が高い asks who has high priority, so the others, useful in other situations, do not answer the wish Mr. A expressed.",
+      "each": [
+        "Incorrect: A 公認心理師 (certified public psychologist) gives psychological assessment and counselling as a professional, not as someone sharing the experience.",
+        "Incorrect: A 成年後見人 (adult guardian) manages property and contracts for a person who lacks capacity to judge. Mr. A shows no such need.",
+        "Correct: A peer supporter has the same kind of illness experience and can talk with him about how to live with it.",
+        "Incorrect: 就労継続支援 (continuous employment support) offers a place to work. He asked for people to talk with, not for work."
+      ],
+      "japan": "ピアサポーター: in Japanese mental health care, people with lived experience of mental illness support others in hospital discharge support, community support offices and self-help groups. 公認心理師 is the national licence for psychologists. 成年後見制度 (adult guardianship) is set by the Civil Code (民法). 就労継続支援 is a welfare service under 障害者総合支援法 for people for whom ordinary employment is difficult.",
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B070",
+      "subject": "togo",
+      "en": {
+        "stem": "Which information is for evaluating structure in the quality of nursing services?",
+        "options": [
+          "Turnover rate of nurses",
+          "Methods of patient education",
+          "Number of adverse events that occurred",
+          "Satisfaction of patients and families with care"
+        ]
+      },
+      "why": "Donabedian's model looks at quality from three sides: ストラクチャー (structure, 構造), プロセス (process, 過程) and アウトカム (outcome, 結果). Structure is the conditions under which care is given: staffing, qualifications, equipment, organization and working environment. 看護師の離職率 (turnover rate of nurses) describes the workforce and the organization, so it is structure information. How patients are taught is process. Adverse events and satisfaction are results of care, so they are outcome.",
+      "each": [
+        "Correct: Turnover shows how stable the nursing workforce and its working conditions are, a structural condition of care.",
+        "Incorrect: 患者教育の方法 (methods of patient education) is what nurses actually do when giving care, which is process.",
+        "Incorrect: 有害事象の発生数 (number of adverse events) is a result of the care given, which is outcome.",
+        "Incorrect: 満足度 (satisfaction) of patients and families is also a result of care, which is outcome."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B071",
+      "subject": "togo",
+      "en": {
+        "stem": "Which is correct as a purpose of nursing procedures?",
+        "options": [
+          "Judging priorities",
+          "Promoting individualized nursing",
+          "Reducing the burden of nursing work",
+          "Maintaining the standard of nursing care"
+        ]
+      },
+      "why": "看護手順 (nursing procedures) are a hospital's written steps for each nursing technique: what is needed, the order of actions and the points to watch. Their purpose is 標準化 (standardization): whoever performs the technique, the patient receives care that is safe and of the same level. That is 看護ケアの水準の保持 (maintaining the standard of nursing care). Individual needs and priorities are handled in each patient's 看護計画 (nursing care plan), not in the procedure.",
+      "each": [
+        "Incorrect: 優先度の判断 (judging priorities) is made by assessing each patient in the nursing process, not by a procedure manual.",
+        "Incorrect: Procedures standardize care. 個別的な看護 (individualized nursing) comes from each patient's care plan, which adapts the standard.",
+        "Incorrect: Work may become more efficient as a side effect, but 負担の軽減 (reducing the burden) is not why procedures are written.",
+        "Correct: Written steps let every nurse give care of a fixed, safe level, whoever is on duty."
+      ],
+      "japan": "Japanese hospitals keep two sets of documents: 看護基準 (nursing standards: what care is provided for a given condition or situation) and 看護手順 (nursing procedures: how each technique is carried out, step by step). The exam asks about both under nursing management.",
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B072",
+      "subject": "togo",
+      "en": {
+        "stem": "Which is appropriate as a measure to prevent medication accidents carried out by a hospital's medical safety manager?",
+        "options": [
+          "Review the work process of medication administration.",
+          "Pursue the responsibility of the staff member who caused the accident.",
+          "Create a medication administration manual for each ward.",
+          "Share within the hospital the personal information of the patient involved in the accident."
+        ]
+      },
+      "why": "A 医療安全管理者 (medical safety manager) works for the whole hospital with authority delegated by its director: gathering incident reports, analysing them and planning prevention. Accidents are treated as failures of the system, not of one person, so the right measure is to 見直す (review) the 業務プロセス (work process) of 与薬 (medication administration) and remove its weak points. Blaming staff stops reporting, rules that differ from ward to ward create new errors, and the patient's identity is not needed for learning.",
+      "each": [
+        "Correct: Analysing the workflow from order to administration finds where errors arise and fixes the system.",
+        "Incorrect: 責任を追及する (to pursue responsibility, to blame) makes staff hide incidents. Safety management looks for causes, not culprits.",
+        "Incorrect: 病棟ごと (ward by ward) manuals make practice differ inside one hospital. The safety manager standardizes across the organization.",
+        "Incorrect: Cases are shared for learning with the patient made anonymous. 個人情報 (personal information) must be protected."
+      ],
+      "japan": "医療安全管理者: Japanese hospitals appoint a medical safety manager. The Ministry of Health, Labour and Welfare's guideline (医療安全管理者の業務指針, revised March 2020) gives the duties: taking part in building the safety system for the whole organization, staff education and training, collecting and analysing information, planning countermeasures, responding to accidents and fostering a safety culture. Among the analysis methods it names is work-flow (process) analysis.",
+      "refs": [
+        { "label": "厚生労働省: 医療安全管理者の業務指針および養成のための研修プログラム作成指針 (令和2年3月改定)", "url": "https://www.mhlw.go.jp/content/10800000/000898761.pdf" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B073",
+      "subject": "togo",
+      "en": {
+        "stem": "Which is appropriate as an activity of nurses carried out in the subacute phase of a disaster?",
+        "options": [
+          "Inspection of disaster supplies",
+          "Preparation of a disaster response manual",
+          "Care for acute stress disorder (ASD)",
+          "Intervention for post-traumatic stress disorder (PTSD)"
+        ]
+      },
+      "why": "The disaster cycle runs 急性期 (acute phase), 亜急性期 (subacute phase), 慢性期 (chronic phase, recovery and reconstruction) and 静穏期 (quiet phase, preparedness). The subacute phase covers roughly the weeks after the first week, up to about one month, when many people live in evacuation shelters. 急性ストレス障害 (acute stress disorder) is the stress reaction seen within the first month after the trauma, so its care belongs here. PTSD is diagnosed when symptoms last beyond one month. Supplies and manuals are preparedness.",
+      "each": [
+        "Incorrect: 点検 (inspection) of stockpiled supplies is done before a disaster strikes, in the 静穏期 (preparedness phase).",
+        "Incorrect: 整備 (preparing and keeping up to date) the response manual is also preparedness work for the quiet phase.",
+        "Correct: ASD appears within the first month after the event, which overlaps the subacute phase, so nurses watch for it and give care.",
+        "Incorrect: PTSD is diagnosed only when symptoms continue for more than one month, so intervention belongs to the chronic phase."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B074",
+      "subject": "togo",
+      "en": {
+        "stem": "Ms. A (34 years old, female) and her husband are both foreign nationals. They came to Japan 10 years ago, have a status of residence, and are enrolled in National Health Insurance. Ms. A has been diagnosed as 9 weeks pregnant and plans to give birth in Japan.\nWhich explanation to Ms. A is correct?",
+        "options": [
+          "\"A birth registration in Japan is not necessary.\"",
+          "\"The notification of pregnancy is made to the embassy.\"",
+          "\"The lump-sum allowance for childbirth and childcare is paid at the time of childbirth.\"",
+          "\"You cannot receive public funding for prenatal health checkups.\""
+        ]
+      },
+      "why": "Japan's maternal and child health services and health insurance go by residence and insurance membership, not nationality. Ms. A is insured under 国民健康保険 (National Health Insurance), so she receives the 出産育児一時金 (lump-sum allowance for childbirth and childcare). As a resident she makes her 妊娠の届出 (notification of pregnancy) to her municipality, receives the 母子健康手帳 (maternal and child health handbook) and vouchers that pay for 妊婦健康診査 (prenatal health checkups) from public funds, and must file a 出生届 (birth registration).",
+      "each": [
+        "Incorrect: Every birth in Japan must be registered at a municipal office within 14 days, whatever the parents' nationality.",
+        "Incorrect: Pregnancy is notified to the municipality where she lives, which issues the handbook. The embassy is for registering the child with the home country.",
+        "Correct: Members of health insurance, National Health Insurance included, receive the lump sum when they give birth.",
+        "Incorrect: Municipalities give women who have notified their pregnancy vouchers for publicly funded checkups; foreign residents are included."
+      ],
+      "japan": "母子保健法 (Maternal and Child Health Act): a pregnant woman notifies the mayor of her municipality and is given the 母子健康手帳. 戸籍法 (Family Register Act): a birth is registered within 14 days; a notification concerning a foreign national is filed where the person filing lives. 出産育児一時金: 500,000 yen, or 488,000 yen for a birth outside the 産科医療補償制度 (obstetric compensation system); normal delivery is not treated as illness, so health insurance does not cover it as medical care. A child of two foreign parents does not get Japanese nationality by being born in Japan, so the parents also register the birth with their own country's embassy or consulate.",
+      "refs": [
+        { "label": "出入国在留管理庁: 生活・就労ガイドブック 第4章 出産・子育て", "url": "https://www.moj.go.jp/isa/content/930004719.pdf" },
+        { "label": "e-Gov 法令検索: 母子保健法 (第15条, 第16条)", "url": "https://laws.e-gov.go.jp/law/340AC0000000141" },
+        { "label": "e-Gov 法令検索: 戸籍法 (第25条, 第49条)", "url": "https://laws.e-gov.go.jp/law/322AC0000000224" },
+        { "label": "e-Gov 法令検索: 国民健康保険法 (第58条)", "url": "https://laws.e-gov.go.jp/law/333AC0000000192" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B075",
+      "subject": "jintai",
+      "en": {
+        "stem": "Which cell has two or more nuclei?",
+        "options": [
+          "Monocyte",
+          "Neutrophil",
+          "Nerve cell",
+          "Oocyte",
+          "Skeletal muscle cell"
+        ]
+      },
+      "why": "A 骨格筋細胞 (skeletal muscle cell, also called a muscle fibre) is formed when many precursor cells fuse into one long cell, so it is 多核 (multinucleated): many 核 (nuclei) lie just under the cell membrane. The other cells listed have one nucleus each. The trap is the 好中球 (neutrophil). Its nucleus is a 分葉核 (segmented nucleus): one nucleus pinched into several lobes that stay joined by thin strands, not several separate nuclei.",
+      "each": [
+        "Incorrect: A 単球 (monocyte) has one large nucleus, often kidney-shaped or horseshoe-shaped.",
+        "Incorrect: A neutrophil's nucleus looks like several pieces, but the lobes are connected. It is one segmented nucleus.",
+        "Incorrect: A 神経細胞 (nerve cell) has a single nucleus in its cell body.",
+        "Incorrect: A 卵母細胞 (oocyte) has a single large nucleus.",
+        "Correct: Skeletal muscle fibres are made by fusion of cells and contain many nuclei."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B076",
+      "subject": "jintai",
+      "en": {
+        "stem": "Which is correct about the ejection of blood from the heart?",
+        "options": [
+          "It is greater than the venous return.",
+          "It is greater in the left heart than in the right heart.",
+          "The left and right arterial valves close at the same time.",
+          "The atrioventricular valves open partway through atrial diastole.",
+          "Ventricular systole begins with the opening of the arterial valves."
+        ]
+      },
+      "why": "The atria contract only briefly, just before the ventricles. For the rest of the cycle they are relaxed: 心房拡張期 (atrial diastole). During that time the ventricles first contract, with the 房室弁 (atrioventricular valves) shut, and then relax; when ventricular pressure falls below atrial pressure the valves open and filling begins. So they open 途中で (partway through) atrial diastole. 動脈弁 (arterial valves) means the aortic and pulmonary valves. Output equals 静脈還流量 (venous return) and is equal on both sides.",
+      "each": [
+        "Incorrect: The heart pumps out what returns to it. Cardiac output equals venous return.",
+        "Incorrect: The two sides are connected in series, so left and right outputs are equal. Only the pressures differ.",
+        "Incorrect: The aortic valve closes slightly before the pulmonary valve, which is why the second heart sound can split.",
+        "Correct: The atria are still relaxed when the ventricles finish relaxing and the atrioventricular valves open.",
+        "Incorrect: Ventricular systole starts when the atrioventricular valves close. Pressure rises with all valves shut before the arterial valves open."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B077",
+      "subject": "jintai",
+      "en": {
+        "stem": "The process of spermatogenesis is shown in the figure.\nAt which point do the chromosomes go from diploid (2n) to haploid (n)?",
+        "options": ["①", "②", "③", "④", "⑤"]
+      },
+      "why": "The figure reads 始原生殖細胞 (primordial germ cell), ① 精祖細胞 (spermatogonium), ② 一次精母細胞 (primary spermatocyte), ③ 二次精母細胞 (secondary spermatocyte), ④ 精子細胞 (spermatid), ⑤ 精子 (sperm). ③ and ④ are the two divisions of 減数分裂 (meiosis), which follow a single DNA replication. The ministry's answer is ④: only after the second division does each cell hold one single, unduplicated set of chromosomes, the n of the spermatid. Take care: many textbooks count the chromosome number as already halved at ③, the first division.",
+      "each": [
+        "Incorrect: Primordial germ cells become spermatogonia by 体細胞分裂 (mitosis). The cells stay diploid, 2n.",
+        "Incorrect: A spermatogonium grows into a primary spermatocyte and copies its DNA. It is still 2n.",
+        "Incorrect: Not the ministry's answer. The first meiotic division separates paired homologous chromosomes; each still has two chromatids. Many textbooks put the halving here.",
+        "Correct: The second meiotic division separates the sister chromatids, giving four spermatids, each with one single set, n.",
+        "Incorrect: This step only changes the shape: head, acrosome and tail form. The chromosomes are already n."
+      ],
+      "check": { "reviewed": false, "note": "Doubt about the key. By the usual definition the chromosome number is halved at the first meiotic division (③ in the figure: primary spermatocyte 2n, secondary spermatocyte n with two chromatids per chromosome), which would make ③ the answer. The ministry's key is ④, which fits only if 2n and n are read as DNA amount, or as sets of unduplicated chromosomes. The ministry published no correction notice for this question. The explanation gives the key's reading and warns the reader that textbooks differ." }
+    },
+    {
+      "id": "115B078",
+      "subject": "shippei",
+      "en": {
+        "stem": "Which is a symptom of superior vena cava syndrome?",
+        "options": [
+          "Hemoptysis",
+          "Upper arm pain",
+          "Ptosis",
+          "Facial edema",
+          "Pleural effusion"
+        ]
+      },
+      "why": "The 上大静脈 (superior vena cava) returns blood from the head, neck and arms to the right atrium. When it is compressed or blocked, most often by lung cancer or a mediastinal tumor, blood backs up in that territory: うっ血 (congestion). The result is 顔面浮腫 (facial edema), swelling of the neck and arms, distended neck veins and visible collateral veins on the chest. 上腕痛 (upper arm pain) and 眼瞼下垂 (ptosis) point instead to a tumor at the apex of the lung.",
+      "each": [
+        "Incorrect: 喀血 (hemoptysis) comes from bleeding in the airway or lung itself, for example from the tumor, not from blocked venous return.",
+        "Incorrect: 上腕痛 (upper arm pain) is typical of a Pancoast tumor invading the brachial plexus.",
+        "Incorrect: 眼瞼下垂 (ptosis) is part of Horner syndrome, from invasion of the cervical sympathetic nerves.",
+        "Correct: Blocked venous return from the head causes swelling of the face and neck.",
+        "Incorrect: 胸水貯留 (pleural effusion) may accompany the causative cancer, but it is not the sign that characterizes this syndrome."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B079",
+      "subject": "kiso",
+      "en": {
+        "stem": "In the healing process of a wound, in which is granulation tissue formed?",
+        "options": [
+          "Inflammatory phase",
+          "Hemostasis phase",
+          "Bleeding phase",
+          "Maturation phase",
+          "Proliferative phase"
+        ]
+      },
+      "why": "Wound healing passes through bleeding and clotting (止血期, hemostasis), 炎症期 (inflammatory phase), 増殖期 (proliferative phase) and 成熟期 (maturation phase, remodelling). 肉芽組織 (granulation tissue), the red, moist, grainy tissue that fills a wound, is made of new capillaries and of collagen laid down by fibroblasts. Both multiply in the 増殖期, which is where the phase gets its name. After that the wound contracts and epithelium covers it.",
+      "each": [
+        "Incorrect: In the 炎症期 neutrophils and macrophages clear bacteria and dead tissue. This prepares the wound but does not yet build granulation.",
+        "Incorrect: In the 止血期 platelets and fibrin form a clot that stops the bleeding.",
+        "Incorrect: 出血期 is the moment of injury and bleeding, before any repair tissue exists.",
+        "Incorrect: In the 成熟期 collagen is remodelled and the red scar turns pale and firm. Granulation has already been replaced.",
+        "Correct: Fibroblasts and new capillaries proliferate and fill the defect with granulation tissue."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B080",
+      "subject": "seijin",
+      "en": {
+        "stem": "Which is correct about the symptoms of acute renal failure?",
+        "options": [
+          "Joint pain",
+          "Tachypnea",
+          "Increased appetite",
+          "Decreased visual acuity",
+          "Restless, crawling feeling in the legs"
+        ]
+      },
+      "why": "In 急性腎不全 (acute renal failure) the kidneys suddenly stop excreting acid, water and wastes. Acid accumulates, 代謝性アシドーシス (metabolic acidosis), and the lungs compensate by blowing off carbon dioxide with fast, deep breathing. Retained water can also cause pulmonary edema. Both produce 頻呼吸 (tachypnea). Uremia brings nausea and loss of appetite, not more appetite. The remaining choices are problems of long-standing 慢性腎不全 (chronic renal failure), which take months or years to appear.",
+      "each": [
+        "Incorrect: 関節痛 (joint pain) is not a feature. Bone and joint problems belong to long-term chronic kidney disease.",
+        "Correct: Rapid breathing compensates for metabolic acidosis and also follows fluid overload in the lungs.",
+        "Incorrect: Uremic toxins cause nausea, vomiting and loss of appetite, the opposite of 食欲増進 (increased appetite).",
+        "Incorrect: 視力低下 (decreased visual acuity) relates to retinopathy in long-standing diabetes or hypertension with chronic kidney disease.",
+        "Incorrect: 足のムズムズ is the creeping feeling of restless legs syndrome, a complaint of chronic renal failure and dialysis patients."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B081",
+      "subject": "shakai",
+      "en": {
+        "stem": "Which is correct about community transition support under the Act on Providing Comprehensive Support for the Daily Life and Life in Society of Persons with Disabilities (Comprehensive Support for Persons with Disabilities Act)?",
+        "options": [
+          "Support is given on the premise of employment.",
+          "It provides response and visits in emergencies.",
+          "It promotes the discharge of long-term inpatients.",
+          "Application for a mental health and welfare handbook is required.",
+          "It is for persons with mental disorders who live alone."
+        ]
+      },
+      "why": "地域移行支援 (community transition support) is for people who are still inside an institution: residents of 障害者支援施設 (support facilities for persons with disabilities) and people with mental disorders in psychiatric hospitals. It helps them find housing and prepare for life outside, so it promotes the 退院 (discharge) of 長期入院患者 (long-term inpatients). Its partner, 地域定着支援 (community settlement support), is for people already living alone in the community: a constant line of contact, with consultation and visits in emergencies. Options 2 and 5 describe that service.",
+      "each": [
+        "Incorrect: 就労 (employment) is not a condition. Work-directed services are separate ones, such as 就労移行支援 (employment transition support).",
+        "Incorrect: Constant contact with response and visits in emergencies is 地域定着支援, for people already living in the community.",
+        "Correct: It supports people in psychiatric hospitals or institutions to move to life in the community.",
+        "Incorrect: No 精神障害者保健福祉手帳 (mental disability certificate) is needed. The person applies to the municipality for the service itself.",
+        "Incorrect: People living alone at home are the target of 地域定着支援, not of transition support."
+      ],
+      "japan": "障害者総合支援法 divides 相談支援 (consultation support) into basic, community and plan consultation. 地域相談支援 (community consultation support) consists of 地域移行支援 and 地域定着支援. The person gets a decision from the municipality, which pays the benefit, and the service is given by a provider designated by the prefectural governor. Moving long-stay psychiatric inpatients to community life (地域移行) is a standing policy goal in Japan, so this pair of services is a regular exam topic.",
+      "refs": [
+        { "label": "e-Gov 法令検索: 障害者の日常生活及び社会生活を総合的に支援するための法律 (第5条第19項, 第21項, 第22項)", "url": "https://laws.e-gov.go.jp/law/417AC0000000123" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B082",
+      "subject": "shippei",
+      "en": {
+        "stem": "Which are risk factors for varix of the lower extremity? Choose two.",
+        "options": [
+          "Trauma",
+          "Smoking",
+          "Advanced age",
+          "Surgery",
+          "Pregnancy"
+        ]
+      },
+      "why": "下肢静脈瘤 (varix of the lower extremity, varicose veins) forms when the 弁 (valves) of the superficial leg veins fail, blood flows backward and the veins stretch and bulge. With 高齢 (advanced age) the vein walls and valves weaken. In 妊娠 (pregnancy) hormones relax the vein wall, blood volume rises and the enlarged uterus presses on the pelvic veins. Other known factors are female sex, heredity, long hours of standing work and obesity. Trauma and surgery are risk factors for deep vein thrombosis instead.",
+      "each": [
+        "Incorrect: 外傷 (trauma) is a classic trigger of deep vein thrombosis, not of ordinary varicose veins.",
+        "Incorrect: 喫煙 (smoking) is a major risk for arterial disease such as arteriosclerosis obliterans, not an established cause of varicose veins.",
+        "Correct: Valves and vein walls degenerate with age, so varicose veins become more common in older people.",
+        "Incorrect: 手術 (surgery), with the bed rest that follows, raises the risk of deep vein thrombosis.",
+        "Correct: Hormonal relaxation of the veins, greater blood volume and pressure from the uterus raise venous pressure in the legs."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B083",
+      "subject": "shippei",
+      "en": {
+        "stem": "Which are correct about anal fistula in a patient with no underlying disease? Choose two.",
+        "options": [
+          "It is a congenital disease.",
+          "Malignant tumor can develop.",
+          "Surgical treatment is the rule.",
+          "It is a varix of the superior and inferior rectal veins.",
+          "Weakness of the pelvic floor muscles is the cause."
+        ]
+      },
+      "why": "痔瘻 (anal fistula) is an acquired tunnel between the anal canal and the skin. Bacteria enter an anal crypt, infect an anal gland and form a 肛門周囲膿瘍 (perianal abscess); after it drains, the track remains. It does not close by itself, so 手術療法が原則 (surgical treatment is the rule). A fistula left for many years can give rise to cancer, so 悪性腫瘍の発生 (development of a malignant tumor) is correct. 基礎疾患のない (with no underlying disease) sets aside the fistulas of Crohn disease, which are managed differently.",
+      "each": [
+        "Incorrect: It is acquired, the end result of infection of an anal gland, not 先天性 (congenital).",
+        "Correct: A long-standing fistula can become cancerous, one reason it is not left untreated.",
+        "Correct: The track does not heal by itself or with drugs, so it is opened or removed by surgery.",
+        "Incorrect: A 静脈瘤 (varix) of the rectal veins describes 痔核 (hemorrhoids), a different disease.",
+        "Incorrect: Weak 骨盤底筋群 (pelvic floor muscles) lead to rectal prolapse or incontinence, not to a fistula."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B084",
+      "subject": "shippei",
+      "en": {
+        "stem": "Which are correct about acute pancreatitis? Choose two.",
+        "options": [
+          "The basic treatment is surgery.",
+          "The initial symptom is upper abdominal pain.",
+          "Administration of analgesics is contraindicated.",
+          "The blood amylase level falls.",
+          "Contrast-enhanced CT is important for judging severity."
+        ]
+      },
+      "why": "In 急性膵炎 (acute pancreatitis) activated pancreatic enzymes digest the gland itself. It begins with sudden, severe 上腹部痛 (upper abdominal pain), often passing through to the back. Enzymes leak into the blood, so amylase and lipase rise. Treatment is conservative: fasting, large-volume fluid infusion and reliable pain relief. 重症度判定 (judging severity) in Japan uses prognostic factors and the grade on 造影CT (contrast-enhanced CT), which shows how far the inflammation extends and whether part of the pancreas fails to enhance.",
+      "each": [
+        "Incorrect: Basic treatment is conservative: fasting, fluids, pain relief. Invasive procedures are for complications such as infected necrosis.",
+        "Correct: Sudden upper abdominal pain, often radiating to the back, is the typical first symptom.",
+        "Incorrect: The pain is severe and must be relieved. Analgesics are given; they are not 禁忌 (contraindicated).",
+        "Incorrect: Blood amylase and lipase rise, not fall (低下), because enzymes escape from the injured pancreas.",
+        "Correct: Contrast CT shows the spread of inflammation and non-enhancing areas, and its grade is part of the severity criteria."
+      ],
+      "japan": "Japan has national criteria, 急性膵炎重症度判定基準, drawn up by a Ministry of Health, Labour and Welfare research group. They have two parts: nine 予後因子 (prognostic factors, one point each) and a 造影CT Grade of 1 to 3, based on how far inflammation spreads outside the pancreas and how much of the gland does not enhance. Three or more points, or CT Grade 2 or higher, is 重症 (severe).",
+      "refs": [
+        { "label": "岩手県: 重症急性膵炎 (急性膵炎の診断基準, 重症度判定基準)", "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/003/060/3juusyoukyuuseisuien.pdf" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B085",
+      "subject": "shakai",
+      "en": {
+        "stem": "Which are correct about the community-based integrated care system? Choose two.",
+        "options": [
+          "It includes facility-based services.",
+          "It includes the activities of senior citizens' clubs, neighborhood associations and the like in the community.",
+          "It assumes as its unit a daily living area within roughly 60 minutes.",
+          "The core body responsible for coordinating services is the prefecture.",
+          "It aims for the same services to be received regardless of local characteristics."
+        ]
+      },
+      "why": "The 地域包括ケアシステム (community-based integrated care system) lets older people go on living in their own area by providing housing, medical care, long-term care, prevention and daily living support together. Its long-term care part has home services and also 施設・居住系サービス (facility and residential services). Its living support counts on 老人クラブ (senior citizens' clubs), 自治会 (neighborhood associations), volunteers and NPOs. The unit is a 日常生活圏域 (daily living area) where services arrive within about 30 minutes, and each area builds the system to fit local conditions.",
+      "each": [
+        "Correct: Special nursing homes, health facilities for the elderly and group homes appear in the ministry's own picture of the system.",
+        "Correct: Mutual help among residents, such as senior clubs and neighborhood associations, carries living support and prevention.",
+        "Incorrect: The unit is an area where needed services arrive within about 30 minutes, concretely a junior high school district.",
+        "Incorrect: Consultation and coordination are done by the 地域包括支援センター (community general support center), set up by municipalities, and by care managers.",
+        "Incorrect: The system is built 地域の特性に応じて (according to local characteristics). It is not meant to be uniform across the country."
+      ],
+      "japan": "Defined in law (地域における医療及び介護の総合的な確保の促進に関する法律, the act on comprehensively securing medical and long-term care in the community) as a system securing medical care, long-term care, prevention, housing and support for independent daily living for older people. The Ministry of Health, Labour and Welfare set 2025, when the baby-boom generation is 75 or older, as its target. 市町村 (municipalities), the insurers of long-term care insurance, are at the centre, with prefectures in support. 地域包括支援センター are established by municipalities under 介護保険法 (Long-Term Care Insurance Act).",
+      "refs": [
+        { "label": "厚生労働省: 地域包括ケアシステム (地域包括ケアシステムの姿)", "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/chiiki-houkatsu/dl/link1-4.pdf" },
+        { "label": "厚生労働省: 地域包括ケアシステム", "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/chiiki-houkatsu/" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B086",
+      "subject": "shakai",
+      "en": {
+        "stem": "Which are correct about welfare commissioners? Choose two.",
+        "options": [
+          "They also serve as child welfare commissioners.",
+          "The term of office is 5 years.",
+          "They are commissioned by the Minister of Health, Labour and Welfare.",
+          "They are placed on the basis of the Social Welfare Act.",
+          "About 500,000 are active nationwide."
+        ]
+      },
+      "why": "民生委員 (welfare commissioners) are unpaid local volunteers placed in every municipality under 民生委員法 (Welfare Commissioners Act). They are recommended by the prefectural governor and 委嘱 (commissioned) by the Minister of Health, Labour and Welfare. Under 児童福祉法 (Child Welfare Act) every welfare commissioner is at the same time a 児童委員 (child welfare commissioner); 兼ねる means to hold both posts. The 任期 (term of office) is three years, and roughly 220,000 serve nationwide.",
+      "each": [
+        "Correct: The Child Welfare Act says that welfare commissioners are assigned as child welfare commissioners.",
+        "Incorrect: The term is 3 years, and all commissioners are re-appointed nationwide at the same time.",
+        "Correct: The minister commissions them on the recommendation of the prefectural governor.",
+        "Incorrect: The basis is 民生委員法 (Welfare Commissioners Act), not 社会福祉法 (Social Welfare Act).",
+        "Incorrect: About 220,000 were commissioned at the December 2025 re-appointment, against a fixed number of about 240,000. Not 500,000."
+      ],
+      "japan": "民生委員 are residents who, in a spirit of social service, take consultations from neighbours in need, such as older people living alone, families in poverty and parents raising children, and connect them with the welfare office and services. They receive no salary. 主任児童委員 (chief child welfare commissioners) are named from among them by the minister. Figures from the Ministry of Health, Labour and Welfare for the nationwide re-appointment of 1 December 2025: fixed number 240,971, commissioned 220,880.",
+      "refs": [
+        { "label": "e-Gov 法令検索: 民生委員法 (第5条, 第10条)", "url": "https://laws.e-gov.go.jp/law/323AC0000000198" },
+        { "label": "e-Gov 法令検索: 児童福祉法 (第16条)", "url": "https://laws.e-gov.go.jp/law/322AC0000000164" },
+        { "label": "厚生労働省: 令和7年度民生委員・児童委員の一斉改選結果", "url": "https://www.mhlw.go.jp/stf/newpage_68263.html" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B087",
+      "subject": "ronen",
+      "en": {
+        "stem": "Which are correct as changes in the urinary system of older people that accompany aging? Choose two.",
+        "options": [
+          "Increased urine-concentrating ability",
+          "Decreased frequency of urination",
+          "Decreased bladder contractility",
+          "Thickening of the basement membrane of the renal tubules",
+          "Increased glomerular filtration rate (GFR)"
+        ]
+      },
+      "why": "With 加齢 (aging), kidney and bladder functions fall; almost nothing rises. The bladder muscle weakens, so 膀胱収縮力の低下 (decreased bladder contractility) leaves residual urine. In the kidney, nephrons are lost, glomeruli harden, and the 基底膜 (basement membrane) of the tubules thickens, 肥厚, while the tubules atrophy. As a result GFR and concentrating ability decline, and with a smaller bladder capacity urination becomes more frequent. Watch the direction words: 亢進 and 増加 mean increase, 低下 and 減少 mean decrease.",
+      "each": [
+        "Incorrect: 尿濃縮力 (urine-concentrating ability) falls with age, so older people pass dilute urine and become dehydrated easily.",
+        "Incorrect: 排尿回数 (frequency of urination) increases, especially at night, because bladder capacity shrinks.",
+        "Correct: The bladder muscle weakens, emptying is incomplete and residual urine increases.",
+        "Correct: A thickened tubular basement membrane, with tubular atrophy, is a structural change of the aging kidney.",
+        "Incorrect: 糸球体濾過量 (GFR) decreases as nephrons are lost, which matters when doses of drugs are decided."
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B088",
+      "subject": "shoni",
+      "en": {
+        "stem": "Which are correct about the morphological and physiological characteristics of early childhood? Choose two.",
+        "options": [
+          "Chest circumference is larger than head circumference.",
+          "The anterior fontanelle closes at around 3 years of age.",
+          "The deciduous teeth have all erupted by around 5 years of age.",
+          "The heart rate per minute decreases compared with infancy.",
+          "The water requirement per body weight is greater than in infancy."
+        ]
+      },
+      "why": "幼児期 (early childhood) runs from age 1 to school entry. At birth 頭囲 (head circumference) is larger than 胸囲 (chest circumference); the two are about equal around age 1, and after that the chest is larger. As the heart grows, each beat pumps more, so 心拍数 (heart rate) falls with age. Water needed per kilogram also falls with age. The 大泉門 (anterior fontanelle) closes at about 1 year 6 months, and the 20 乳歯 (deciduous teeth) are complete at about 2 and a half to 3 years.",
+      "each": [
+        "Correct: The chest overtakes the head from about age 1, so in early childhood chest circumference is the larger.",
+        "Incorrect: The 大泉門 closes at about 1 year 6 months. One still open at 3 years would be abnormal.",
+        "Incorrect: All 20 乳歯 have erupted, 生えそろう, by about 2 and a half to 3 years, not 5.",
+        "Correct: Heart rate is highest in the newborn and infant and falls steadily through childhood.",
+        "Incorrect: Infants need the most water per kilogram. The requirement per body weight decreases with age."
+      ],
+      "japan": "Japanese law and textbooks divide childhood as 新生児 (newborn, the first 28 days), 乳児 (infant, under 1 year), 幼児 (from 1 year until entering elementary school) and 学童 (school age). The first three are defined in 母子保健法 (Maternal and Child Health Act). The exam expects these age bands.",
+      "refs": [
+        { "label": "e-Gov 法令検索: 母子保健法 (第6条)", "url": "https://laws.e-gov.go.jp/law/340AC0000000141" }
+      ],
+      "check": { "reviewed": false }
+    },
+    {
+      "id": "115B089",
+      "subject": "seishin",
+      "en": {
+        "stem": "In mental health activities in the workplace, which are secondary prevention? Choose two.",
+        "options": [
+          "Conduct training on mental health for staff.",
+          "Listen to staff opinions in order to create a workplace environment that is easy to work in.",
+          "Provide a return-to-work program to a staff member on leave due to depression.",
+          "Refer a staff member who complains of mental health problems to a medical institution.",
+          "Hold an interview with a person who was found to be highly stressed in the stress check."
+        ]
+      },
+      "why": "Prevention has three levels. 一次予防 (primary prevention) keeps problems from arising: education and a better workplace. 二次予防 (secondary prevention) is 早期発見 (early detection) and early response once signs appear. 三次予防 (tertiary prevention) supports return to work and prevents relapse. Referring a worker who complains of 不調 (being unwell) to a medical institution, and interviewing a person screened as 高ストレス (highly stressed), both pick up a problem early and act on it, so they are secondary.",
+      "each": [
+        "Incorrect: 研修 (training) for staff builds knowledge and self-care before problems arise, which is primary prevention.",
+        "Incorrect: Improving the 職場環境 (workplace environment) reduces the sources of stress, which is primary prevention.",
+        "Incorrect: A 職場復帰 (return-to-work) program for a worker on sick leave is rehabilitation, which is tertiary prevention.",
+        "Correct: A worker who already has symptoms is linked to early diagnosis and treatment.",
+        "Correct: Screening found high stress, and the interview is early detection and early response."
+      ],
+      "japan": "ストレスチェック制度 (stress check system) under 労働安全衛生法 (Industrial Safety and Health Act): employers have workers' psychological burden tested, and a worker judged highly stressed who asks for it receives 面接指導 (an interview with a physician). The ministry's manual defines the three levels as above. It also says the system as a whole aims mainly at primary prevention; this question classes the follow-up interview of a high-stress worker as secondary prevention.",
+      "refs": [
+        { "label": "厚生労働省: 労働安全衛生法に基づくストレスチェック制度実施マニュアル", "url": "https://www.mhlw.go.jp/content/11300000/001671531.pdf" },
+        { "label": "e-Gov 法令検索: 労働安全衛生法 (第66条の10)", "url": "https://laws.e-gov.go.jp/law/347AC0000000057" }
+      ],
+      "check": { "reviewed": false, "note": "No doubt about the key, but note for the reviewer: the ministry's stress check manual says the system's main purpose is primary prevention and describes the physician interview as a way to prevent mental health problems before they arise. The key classes option 5 as secondary (early detection and response). Options 1, 2 and 3 are plainly primary, primary and tertiary, so 4 and 5 are the only possible pair." }
+    },
+    {
+      "id": "115B090",
+      "subject": "seishin",
+      "en": {
+        "stem": "Which are appropriate as roles of a nurse who specializes in liaison psychiatric nursing? Choose two.",
+        "options": [
+          "Instruct the nursing manager to transfer staff between departments.",
+          "Change the prescription for a patient who shows delirium.",
+          "Provide consultation on request from multiple professions.",
+          "Provide psychological care to a patient with a physical illness who complains of strong anxiety.",
+          "Make the decision on physical restraint for a patient with a physical illness."
+        ]
+      },
+      "why": "リエゾン (liaison) means linking. A liaison psychiatric nurse works in a general hospital and connects psychiatric knowledge with the care of patients who have 身体疾患 (physical illness). The two core roles are direct 心理的ケア (psychological care) for patients and families with anxiety, depression or delirium, and コンサルテーション (consultation) for nurses and other professions who ask for help with such patients, including support for the mental health of staff. The nurse advises; prescribing, restraint decisions and personnel matters belong to others.",
+      "each": [
+        "Incorrect: The liaison nurse may advise on staff mental health but has no authority to 指示 (instruct) a 部署異動 (transfer between departments).",
+        "Incorrect: Changing a 処方 (prescription) is the physician's act. The nurse assesses the delirium, proposes care and consults the physician.",
+        "Correct: Consultation at the request of nurses, physicians and other staff is a central liaison role.",
+        "Correct: Direct psychological care for physically ill patients in distress is the other central role.",
+        "Incorrect: Whether 身体的拘束 (physical restraint) is used is decided by the physician and care team. The liaison nurse helps find alternatives."
+      ],
+      "japan": "In Japan this role is usually held by a 精神看護専門看護師 (certified nurse specialist in psychiatric mental health nursing), certified by the Japanese Nursing Association after a master's course. The roles of a 専門看護師 (certified nurse specialist) are practice, consultation, coordination, ethical coordination, education and research. Many general hospitals also have a 精神科リエゾンチーム (psychiatric liaison team) in which such a nurse works with a psychiatrist and other staff.",
+      "check": { "reviewed": false }
+    }
+  ],
+  "scenarios": []
+}
