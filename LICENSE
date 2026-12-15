@@ -2,6 +2,8 @@ MIT License
 
 Copyright (c) 2026 dcakagi
 
+Built on JLPT Prep (https://github.com/dcakagi/JLPT-Prep), by the same author.
+
 Portions of the scheduler, answer checking and build setup are adapted from
 kanly (https://github.com/stared/kanly), Copyright (c) 2026 Piotr Migdał,
 released under the MIT License. Files adapted from it say so at the top.
